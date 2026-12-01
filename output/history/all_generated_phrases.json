@@ -31085,7 +31085,399 @@
       "transliteration": "Ra i-kyaku ni wa, te-nu gu-i o yo-u-i shi-ma-su.",
       "category": "Cultural Traditions",
       "generated_at": "2026-11-29T18:58:43.187427"
+    },
+    {
+      "english": "We can be messy together.",
+      "japanese": "一緒にグチャっとしても大丈夫。",
+      "transliteration": "issho ni guchya tto shite mo daijoubu",
+      "category": "Friendship",
+      "generated_at": "2026-11-30T23:50:58.937736"
+    },
+    {
+      "english": "Thanks for choosing friendship with me.",
+      "japanese": "私を友だちにしてくれてありがとう。",
+      "transliteration": "watashi o tomodachi ni shite kurete arigatou",
+      "category": "Friendship",
+      "generated_at": "2026-11-30T23:50:58.937736"
+    },
+    {
+      "english": "When life shifts, call me.",
+      "japanese": "状況が変わっても、連絡してね。",
+      "transliteration": "joushou ga kawatte mo, renraku shite ne",
+      "category": "Friendship",
+      "generated_at": "2026-11-30T23:50:58.937736"
+    },
+    {
+      "english": "I won’t judge, I’ll just listen.",
+      "japanese": "ジャッジせず、ただ聞くよ。",
+      "transliteration": "jaji sesu, tada kiku yo",
+      "category": "Friendship",
+      "generated_at": "2026-11-30T23:50:58.937736"
+    },
+    {
+      "english": "Let’s stay close through the busy days.",
+      "japanese": "忙しい日が続いても、近くにいよう。",
+      "transliteration": "isogashii hi ga tsuzuite mo, chikaku ni iroou",
+      "category": "Friendship",
+      "generated_at": "2026-11-30T23:50:58.937736"
+    },
+    {
+      "english": "Even small checks mean a lot.",
+      "japanese": "ちょっとした連絡でも、うれしい。",
+      "transliteration": "chotto shita renraku demo, ureshii",
+      "category": "Friendship",
+      "generated_at": "2026-11-30T23:50:58.937736"
+    },
+    {
+      "english": "I trust you with my worries.",
+      "japanese": "悩みはあなたに話していいんだ。",
+      "transliteration": "nayami wa anata ni hanashite iin da",
+      "category": "Friendship",
+      "generated_at": "2026-11-30T23:50:58.937736"
+    },
+    {
+      "english": "I want to see my history.",
+      "japanese": "取引履歴を確認したいです。",
+      "transliteration": "torihiki rireki o kakunin shitai desu",
+      "category": "Banking & Money",
+      "generated_at": "2026-11-30T23:50:58.937736"
+    },
+    {
+      "english": "Can you explain this fee calmly?",
+      "japanese": "この手数料を落ち着いて説明してもらえますか。",
+      "transliteration": "kono tesuryou o ochitsuite setsumei shite moraemasu ka",
+      "category": "Banking & Money",
+      "generated_at": "2026-11-30T23:50:58.937736"
+    },
+    {
+      "english": "I need to update my address.",
+      "japanese": "住所を更新しないといけません。",
+      "transliteration": "jusho o kohshin shinai to ikemasen",
+      "category": "Banking & Money",
+      "generated_at": "2026-11-30T23:50:58.937736"
+    },
+    {
+      "english": "I’m setting a weekly spending check.",
+      "japanese": "週に一回、支出を確認することにします。",
+      "transliteration": "shuu ni ikkai, shishutsu o kakunin suru koto ni shimasu",
+      "category": "Banking & Money",
+      "generated_at": "2026-11-30T23:50:58.937736"
+    },
+    {
+      "english": "Where do I deposit cash safely?",
+      "japanese": "現金はどこに入金すれば安全ですか。",
+      "transliteration": "genkin wa doko ni nyuukin sureba anzen desu ka",
+      "category": "Banking & Money",
+      "generated_at": "2026-11-30T23:50:58.937736"
+    },
+    {
+      "english": "I’d like paper statements, please.",
+      "japanese": "紙の明細書をお願いします。",
+      "transliteration": "kami no meisaisho o onegaishimasu",
+      "category": "Banking & Money",
+      "generated_at": "2026-11-30T23:50:58.937736"
+    },
+    {
+      "english": "Is my bank app face ID ready?",
+      "japanese": "この銀行アプリは顔認証に対応していますか。",
+      "transliteration": "kono ginkou apuri wa kao ninshou ni taiou shiteimasu ka",
+      "category": "Banking & Money",
+      "generated_at": "2026-11-30T23:50:58.937736"
+    },
+    {
+      "english": "Hi, how do you like to be called?",
+      "japanese": "こんにちは、呼び方はどうしますか。",
+      "transliteration": "KON-NI-CHI-wa, yo-bi-KA-ta wa do o-shi-ma-su ka.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-11-30T23:50:58.937736"
+    },
+    {
+      "english": "It’s great to meet you in person.",
+      "japanese": "会えてうれしいです。",
+      "transliteration": "AE-TE U-RE-SHII DESU.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-11-30T23:50:58.937736"
+    },
+    {
+      "english": "Thanks for taking a moment to talk.",
+      "japanese": "お時間を少しもらえて、ありがとう。",
+      "transliteration": "O-JI-KAN-o su-ko-shi mo-ra-e-te, A-RI-GA-TO.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-11-30T23:50:58.937736"
+    },
+    {
+      "english": "I’m glad you reached out to me.",
+      "japanese": "声をかけてくれてありがとうございます。",
+      "transliteration": "KOE-o KA-KE-te ku-re-te a-ri-GA-to-u go-zai-MA-SU.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-11-30T23:50:58.937736"
+    },
+    {
+      "english": "May I join you for a quick chat?",
+      "japanese": "少しだけ一緒にお話ししてもいいですか。",
+      "transliteration": "SU-ko-shi DA-ke is-sho ni o-ha-na-shi shi-te mo i-i DESU ka.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-11-30T23:50:58.937736"
+    },
+    {
+      "english": "I’m happy we bumped into each other.",
+      "japanese": "偶然会えてよかったです。",
+      "transliteration": "GUU-ZEN AE-te yo-ka-tta DESU.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-11-30T23:50:58.937736"
+    },
+    {
+      "english": "I’m really looking forward to today.",
+      "japanese": "今日の時間、楽しみにしていました。",
+      "transliteration": "KYO-u no ji-KAN, ta-no-shi-mi ni shi-te i-ma-shi-ta.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-11-30T23:50:58.937736"
+    },
+    {
+      "english": "Balance your day, not just your schedule",
+      "japanese": "スケジュールだけじゃなく、気持ちも整えよう",
+      "transliteration": "SUKEジュールダケじゃなく、KIMOCHI mo TOTAEOu",
+      "category": "Balance",
+      "generated_at": "2026-11-30T23:50:58.937736"
+    },
+    {
+      "english": "Keep your weight centered, gently",
+      "japanese": "重心を、やさしく真ん中に保って",
+      "transliteration": "JUSHIN o, YASASHIKU MANNNAKA ni TAMOTTE",
+      "category": "Balance",
+      "generated_at": "2026-11-30T23:50:58.937736"
+    },
+    {
+      "english": "Slow steps, smooth balance, no rush",
+      "japanese": "焦らず、ゆっくり足を運んでバランス",
+      "transliteration": "ASIRAZU, YUKKURI ASHI o HAKONDE BARANSU",
+      "category": "Balance",
+      "generated_at": "2026-11-30T23:50:58.937736"
+    },
+    {
+      "english": "Even in rain, stay steady",
+      "japanese": "雨でも、ふらつかずに踏ん張ってね",
+      "transliteration": "AME demo, FURAZU ni FUMBA TTE ne",
+      "category": "Balance",
+      "generated_at": "2026-11-30T23:50:58.937736"
+    },
+    {
+      "english": "Balance rest and effort today",
+      "japanese": "今日は休む分も、がんばる分も決めて",
+      "transliteration": "KYOU wa YASUMU BUN mo, GANBARU BUN mo KIMETE",
+      "category": "Balance",
+      "generated_at": "2026-11-30T23:50:58.937736"
+    },
+    {
+      "english": "Try one mindful minute right now",
+      "japanese": "今すぐ、1分だけ呼吸を数えてバランス",
+      "transliteration": "IMA SUGU, IPPUN dake KOKYU o KAZAETE BARANSU",
+      "category": "Balance",
+      "generated_at": "2026-11-30T23:50:58.937736"
+    },
+    {
+      "english": "Give your phone a break",
+      "japanese": "スマホから目を離して、心を戻そう",
+      "transliteration": "SUMAHO kara ME o HANASHITE, KOKORO o MODOSOU",
+      "category": "Balance",
+      "generated_at": "2026-11-30T23:50:58.937736"
+    },
+    {
+      "english": "I can wait, and still move forward.",
+      "japanese": "待っても、前に進める。",
+      "transliteration": "MA TTE mo, MAE ni SU SUME RU.",
+      "category": "Patience",
+      "generated_at": "2026-11-30T23:50:58.937736"
+    },
+    {
+      "english": "When it drags, I stay steady.",
+      "japanese": "時間がかかっても、落ち着いている。",
+      "transliteration": "JI KA N ga KA KA TTE mo, O CHI TSU I TE i RU.",
+      "category": "Patience",
+      "generated_at": "2026-11-30T23:50:58.937736"
+    },
+    {
+      "english": "I slow down, not my goals.",
+      "japanese": "目標は止めないで、スピードだけ落とす。",
+      "transliteration": "MO KU HYO wa TO ME nai de, SU PI DO dake O TO SU.",
+      "category": "Patience",
+      "generated_at": "2026-11-30T23:50:58.937736"
+    },
+    {
+      "english": "I breathe, and choose calm again.",
+      "japanese": "深呼吸して、また穏やかに戻る。",
+      "transliteration": "SHIN KO KYU SHI TE, MA TA O DA YA ka ni MO DO RU.",
+      "category": "Patience",
+      "generated_at": "2026-11-30T23:50:58.937736"
+    },
+    {
+      "english": "Small delays are part of the plan.",
+      "japanese": "ちょっとした遅れも、計画の一部だ。",
+      "transliteration": "CHOT TO SHI TA O KU RE mo, KEI KA KU no I BU da.",
+      "category": "Patience",
+      "generated_at": "2026-11-30T23:50:58.937736"
+    },
+    {
+      "english": "I won’t rush my future.",
+      "japanese": "未来を急がせない。",
+      "transliteration": "MI RA I o I SO GA SE nai.",
+      "category": "Patience",
+      "generated_at": "2026-11-30T23:50:58.937736"
+    },
+    {
+      "english": "I wait, then try again.",
+      "japanese": "待ってから、またやってみる。",
+      "transliteration": "MA TTE ka ra, MA TA YA TTE MI RU.",
+      "category": "Patience",
+      "generated_at": "2026-11-30T23:50:58.937736"
+    },
+    {
+      "english": "I sketch first, judge later, okay?",
+      "japanese": "まず描いてから、あとで判断するよ。",
+      "transliteration": "MAZU KAITEKARA, ATODE HANNDAN SURU YO.",
+      "category": "Creativity",
+      "generated_at": "2026-11-30T23:50:58.937736"
+    },
+    {
+      "english": "I change one detail, not my whole plan.",
+      "japanese": "細部を一つ変えるだけでいい。",
+      "transliteration": "SAIBU O HITOTSU KAERU DAK E DE II.",
+      "category": "Creativity",
+      "generated_at": "2026-11-30T23:50:58.937736"
+    },
+    {
+      "english": "Today I remix, not reinvent everything.",
+      "japanese": "今日は作り直さず、混ぜていく。",
+      "transliteration": "KYOU WA TSUKURI NAOSAZU, MAZETE IKU.",
+      "category": "Creativity",
+      "generated_at": "2026-11-30T23:50:58.937736"
+    },
+    {
+      "english": "I try a new angle, right now.",
+      "japanese": "今すぐ、見方を変えてみる。",
+      "transliteration": "IMA SUGU, MIKATA O KAETE MIRU.",
+      "category": "Creativity",
+      "generated_at": "2026-11-30T23:50:58.937736"
+    },
+    {
+      "english": "I invite constraints, they spark ideas.",
+      "japanese": "制限を味方にすると、アイデアが湧く。",
+      "transliteration": "SEIGEN O MIKATA NI SURU TO, AIDEA GA WAKU.",
+      "category": "Creativity",
+      "generated_at": "2026-11-30T23:50:58.937736"
+    },
+    {
+      "english": "I listen to sounds, then translate.",
+      "japanese": "音を聞いて、言葉に変えてみる。",
+      "transliteration": "OTO O KIITE, KOTOB A NI KAETE MIRU.",
+      "category": "Creativity",
+      "generated_at": "2026-11-30T23:50:58.937736"
+    },
+    {
+      "english": "I let my body lead the idea.",
+      "japanese": "体の感覚から、ひらめきを拾う。",
+      "transliteration": "KARADA NO KANKAKU KARA, HIRAMEKI O HIROU.",
+      "category": "Creativity",
+      "generated_at": "2026-11-30T23:50:58.937736"
+    },
+    {
+      "english": "I m not ready for a label",
+      "japanese": "ラベルはまだつけたくないんだ",
+      "transliteration": "RABERU wa mada tsuketaku nai n da",
+      "category": "Dating & Romance",
+      "generated_at": "2026-11-30T23:50:58.937736"
+    },
+    {
+      "english": "What s your ideal first date?",
+      "japanese": "理想の初デートってどんな感じ？",
+      "transliteration": "RISOU no hatsu DEE-TO tte donna kanji",
+      "category": "Dating & Romance",
+      "generated_at": "2026-11-30T23:50:58.937736"
+    },
+    {
+      "english": "Can I pay for tonight?",
+      "japanese": "今夜、私が払っていい？",
+      "transliteration": "Kon'ya, watashi ga haratte ii",
+      "category": "Dating & Romance",
+      "generated_at": "2026-11-30T23:50:58.937736"
+    },
+    {
+      "english": "You make me feel safe",
+      "japanese": "あなたといると安心する",
+      "transliteration": "Anata to iru to anshin suru",
+      "category": "Dating & Romance",
+      "generated_at": "2026-11-30T23:50:58.937736"
+    },
+    {
+      "english": "I miss you, even today",
+      "japanese": "今日でもあなたが恋しい",
+      "transliteration": "Kyou demo anata ga koishii",
+      "category": "Dating & Romance",
+      "generated_at": "2026-11-30T23:50:58.937736"
+    },
+    {
+      "english": "Let s try something spontaneous",
+      "japanese": "思いつきで、ちょっと出かけない？",
+      "transliteration": "Omoitsuki de, chotto dekakenai",
+      "category": "Dating & Romance",
+      "generated_at": "2026-11-30T23:50:58.937736"
+    },
+    {
+      "english": "Your eyes are really charming",
+      "japanese": "あなたの目、ほんとに魅力的だね",
+      "transliteration": "Anata no me, honto ni miryokuteki da ne",
+      "category": "Dating & Romance",
+      "generated_at": "2026-11-30T23:50:58.937736"
+    },
+    {
+      "english": "I need to ask about my prescription",
+      "japanese": "処方せんについて確認したいです。",
+      "transliteration": "Shohōsen ni tsuite kakunin shitai desu.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-11-30T23:50:58.937736"
+    },
+    {
+      "english": "Can you check the dosage for me?",
+      "japanese": "この量で合っていますか、確認できますか。",
+      "transliteration": "Kono ryou de atteimasu ka, kakunin dekimasu ka.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-11-30T23:50:58.937736"
+    },
+    {
+      "english": "Is this medicine right for my age?",
+      "japanese": "年齢的に、この薬は大丈夫ですか。",
+      "transliteration": "Nenrei teki ni, kono kusuri wa daijōbu desu ka.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-11-30T23:50:58.937736"
+    },
+    {
+      "english": "I have questions about side effects.",
+      "japanese": "副作用のことを、もう少し聞かせてください。",
+      "transliteration": "Fukusayō no koto o, mō sukoshi kikasete kudasai.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-11-30T23:50:58.937736"
+    },
+    {
+      "english": "What symptoms mean I should call you?",
+      "japanese": "この症状が出たら、連絡した方がいいですか。",
+      "transliteration": "Kono shōjō ga detara, renraku shita hō ga ii desu ka.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-11-30T23:50:58.937736"
+    },
+    {
+      "english": "Do I need to stop anything now?",
+      "japanese": "今、何かをやめた方がいいですか。",
+      "transliteration": "Ima, nanika o yameta hō ga ii desu ka.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-11-30T23:50:58.937736"
+    },
+    {
+      "english": "Can we review my medication list together?",
+      "japanese": "いま飲んでいる薬を一緒に確認できますか。",
+      "transliteration": "Ima nonde iru kusuri o issho ni kakunin dekimasu ka.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-11-30T23:50:58.937736"
     }
   ],
-  "last_updated": "2026-11-29T18:58:43.187427"
+  "last_updated": "2026-11-30T23:50:58.937736"
 }
