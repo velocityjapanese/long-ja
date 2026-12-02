@@ -31477,7 +31477,399 @@
       "transliteration": "Ima nonde iru kusuri o issho ni kakunin dekimasu ka.",
       "category": "Doctor & Pharmacy",
       "generated_at": "2026-11-30T23:50:58.937736"
+    },
+    {
+      "english": "Do you have family rooms?",
+      "japanese": "ファミリールームはありますか。",
+      "transliteration": "FAMIRĪ rūmu wa arimasu ka.",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-02T08:53:05.517944"
+    },
+    {
+      "english": "Can I request a city view?",
+      "japanese": "お部屋から街が見えるのは可能ですか。",
+      "transliteration": "O heya kara machi ga mieru no wa kanō desu ka.",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-02T08:53:05.517944"
+    },
+    {
+      "english": "Is there a desk in the room?",
+      "japanese": "部屋にデスクはありますか。",
+      "transliteration": "Heya ni DESUKU wa arimasu ka.",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-02T08:53:05.517944"
+    },
+    {
+      "english": "Do you provide room slippers?",
+      "japanese": "部屋用のスリッパはありますか。",
+      "transliteration": "Heya yō no surippa wa arimasu ka.",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-02T08:53:05.517944"
+    },
+    {
+      "english": "Do I need to pay a deposit?",
+      "japanese": "デポジットは必要ですか。",
+      "transliteration": "DEPOJITTO wa hitsuyō desu ka.",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-02T08:53:05.517944"
+    },
+    {
+      "english": "What’s included in the price?",
+      "japanese": "料金には何が含まれていますか。",
+      "transliteration": "Ryōkin ni wa nani ga fukuma rete imasu ka.",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-02T08:53:05.517944"
+    },
+    {
+      "english": "Do you have late-night reception?",
+      "japanese": "夜遅くてもフロントは対応していますか。",
+      "transliteration": "Yoru osoku demo furonto wa taiō shite imasu ka.",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-02T08:53:05.517944"
+    },
+    {
+      "english": "I feel loved when you care.",
+      "japanese": "あなたの気づかいで愛されるって感じる",
+      "transliteration": "Anata no kizukai de ai-sareru tte kanjiru",
+      "category": "Love",
+      "generated_at": "2026-12-02T08:53:05.517944"
+    },
+    {
+      "english": "Let me kiss your worries away.",
+      "japanese": "あなたの不安を、キスでほどかせて",
+      "transliteration": "Anata no fuan o, KISU de hodokasete",
+      "category": "Love",
+      "generated_at": "2026-12-02T08:53:05.517944"
+    },
+    {
+      "english": "I want to be your home, too.",
+      "japanese": "あなたの帰る場所になりたい",
+      "transliteration": "Anata no kaeru basho ni naritai",
+      "category": "Love",
+      "generated_at": "2026-12-02T08:53:05.517944"
+    },
+    {
+      "english": "I love how you show up.",
+      "japanese": "あなたがちゃんと来てくれるのが愛おしい",
+      "transliteration": "Anata ga chanto kite ku reru no ga itoshii",
+      "category": "Love",
+      "generated_at": "2026-12-02T08:53:05.517944"
+    },
+    {
+      "english": "Your love makes my day softer.",
+      "japanese": "あなたの愛で一日がやわらぐ",
+      "transliteration": "Anata no ai de ichinichi ga yawaragu",
+      "category": "Love",
+      "generated_at": "2026-12-02T08:53:05.517944"
+    },
+    {
+      "english": "I’m yours, come what may.",
+      "japanese": "どんな日でも、私はあなたの味方だよ",
+      "transliteration": "Donna hi demo, watashi wa anata no mikata da yo",
+      "category": "Love",
+      "generated_at": "2026-12-02T08:53:05.517944"
+    },
+    {
+      "english": "I save my best for you.",
+      "japanese": "いちばん大事な気持ちは、いつもあなたへ",
+      "transliteration": "Ichiban daiji na kimochi wa, itsumo anata e",
+      "category": "Love",
+      "generated_at": "2026-12-02T08:53:05.517944"
+    },
+    {
+      "english": "I make room for rest, too",
+      "japanese": "休む時間もちゃんと作るんだ。",
+      "transliteration": "YASUMU JIKAN MO CHANTO TSUKARUN DA.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-02T08:53:05.517944"
+    },
+    {
+      "english": "I speak less, listen more",
+      "japanese": "言う前に、ちゃんと聞く。",
+      "transliteration": "IU MAE NI, CHANTO KIKU.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-02T08:53:05.517944"
+    },
+    {
+      "english": "I choose peace over winning",
+      "japanese": "勝ち負けより、平和を選ぶ。",
+      "transliteration": "KACHI MAKE YORI, HEIWA O ERABU.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-02T08:53:05.517944"
+    },
+    {
+      "english": "One breath, then I begin",
+      "japanese": "息をひとつ、そしたら始める。",
+      "transliteration": "IKI O HITOTSU, SOSHITARA HAJIMERU.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-02T08:53:05.517944"
+    },
+    {
+      "english": "I turn stress into steady focus",
+      "japanese": "ストレスを、集中に変える。",
+      "transliteration": "SUTOR ESU O, SHUUCHUU NI KAERU.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-02T08:53:05.517944"
+    },
+    {
+      "english": "Today, I do it messy",
+      "japanese": "今日は、ぐちゃぐちゃでもやる。",
+      "transliteration": "KYOU WA, GUCHYA GUCHYA DEMO YARU.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-02T08:53:05.517944"
+    },
+    {
+      "english": "I thank people, even briefly",
+      "japanese": "短くても、ありがとうを言う。",
+      "transliteration": "MIJIKAKUTE MO, ARIGATOU O IU.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-02T08:53:05.517944"
+    },
+    {
+      "english": "Courage, not comfort, guides you",
+      "japanese": "勇気は、安心よりもあなたを導く。",
+      "transliteration": "Yuuki wa, anshin yori mo anata o michibiku.",
+      "category": "Courage",
+      "generated_at": "2026-12-02T08:53:05.517944"
+    },
+    {
+      "english": "Say it, even if you shake",
+      "japanese": "震えても、それでも言う。",
+      "transliteration": "Furete mo, sore demo iu.",
+      "category": "Courage",
+      "generated_at": "2026-12-02T08:53:05.517944"
+    },
+    {
+      "english": "Ask twice, then speak up",
+      "japanese": "もう一度聞いてから、きちんと伝える。",
+      "transliteration": "Mou ichido kiite kara, kichinto tsutaeru.",
+      "category": "Courage",
+      "generated_at": "2026-12-02T08:53:05.517944"
+    },
+    {
+      "english": "Let silence be your strength",
+      "japanese": "沈黙を、強さに変える。",
+      "transliteration": "Chinmoku o, tsuyosa ni kaeru.",
+      "category": "Courage",
+      "generated_at": "2026-12-02T08:53:05.517944"
+    },
+    {
+      "english": "Turn away from blame, choose growth",
+      "japanese": "責めるのをやめて、成長を選ぶ。",
+      "transliteration": "Semeru no o yamete, seichou o erabu.",
+      "category": "Courage",
+      "generated_at": "2026-12-02T08:53:05.517944"
+    },
+    {
+      "english": "Do the hard thing first",
+      "japanese": "いちばん大変なことからやる。",
+      "transliteration": "Ichiban taihen na koto kara yaru.",
+      "category": "Courage",
+      "generated_at": "2026-12-02T08:53:05.517944"
+    },
+    {
+      "english": "Walk in with questions, not fear",
+      "japanese": "不安じゃなく、質問を持って入ろう。",
+      "transliteration": "Fuan janaku, shitsumon o motte hairou.",
+      "category": "Courage",
+      "generated_at": "2026-12-02T08:53:05.517944"
+    },
+    {
+      "english": "Is it going to rain soon?",
+      "japanese": "もうすぐ雨が降りそうですか。",
+      "transliteration": "mou sugu ame ga furi-sou desu ka.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-02T08:53:05.517944"
+    },
+    {
+      "english": "The air feels fresh today.",
+      "japanese": "今日は空気がすごく気持ちいいね。",
+      "transliteration": "kyo wa kuuki ga sugoku kimochi ii ne.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-02T08:53:05.517944"
+    },
+    {
+      "english": "That sunset is beautiful tonight.",
+      "japanese": "今夜の夕焼け、すごくきれいだね。",
+      "transliteration": "kon'ya no yuuyake, sugo ku kirei da ne.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-02T08:53:05.517944"
+    },
+    {
+      "english": "Is the sun out already?",
+      "japanese": "もう日が出てる？",
+      "transliteration": "mou hi ga deru ?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-02T08:53:05.517944"
+    },
+    {
+      "english": "I love this cool breeze.",
+      "japanese": "この涼しい風、気持ちいいね。",
+      "transliteration": "kono suzushii kaze, kimochi ii ne.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-02T08:53:05.517944"
+    },
+    {
+      "english": "Looks like a dry day.",
+      "japanese": "今日は乾いてる感じがするね。",
+      "transliteration": "kyo u wa kawaite iru kanji ga suru ne.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-02T08:53:05.517944"
+    },
+    {
+      "english": "Did the temperature drop today?",
+      "japanese": "今日はまた気温下がってない？",
+      "transliteration": "kyo u wa mata kion sagatte nai ?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-02T08:53:05.517944"
+    },
+    {
+      "english": "Can I pay by credit card?",
+      "japanese": "クレジットカードでも払えますか？",
+      "transliteration": "kurejitto kaado de mo haraemasu ka?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-02T08:53:05.517944"
+    },
+    {
+      "english": "What’s the price per bag?",
+      "japanese": "この袋はおいくらですか？",
+      "transliteration": "kono fukuro wa o-ikura desu ka?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-02T08:53:05.517944"
+    },
+    {
+      "english": "Do you have bulk discounts?",
+      "japanese": "まとめ買いで安くなりますか？",
+      "transliteration": "matomegai de yasukun arimasu ka?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-02T08:53:05.517944"
+    },
+    {
+      "english": "Is this price for two items?",
+      "japanese": "これは2点でこの値段ですか？",
+      "transliteration": "wa kore wa 2-ten de kono nedan desu ka?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-02T08:53:05.517944"
+    },
+    {
+      "english": "Can I exchange for a lower one?",
+      "japanese": "もっと安いのに交換できますか？",
+      "transliteration": "motto yasui no ni koka n arimasu ka?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-02T08:53:05.517944"
+    },
+    {
+      "english": "Do you offer price matching?",
+      "japanese": "他店の値段に合わせてもらえますか？",
+      "transliteration": "tan o mise no nedan ni awasete moraemasu ka?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-02T08:53:05.517944"
+    },
+    {
+      "english": "Are there extra savings today?",
+      "japanese": "今日は他にも割引ありますか？",
+      "transliteration": "kyo wa hoka ni mo waribiki arimasu ka?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-02T08:53:05.517944"
+    },
+    {
+      "english": "I can stay calm under pressure",
+      "japanese": "プレッシャーが来ても、落ち着いていられる。",
+      "transliteration": "PURESSHAA ga kitemo, OTOTI tsuite irareru.",
+      "category": "Strength",
+      "generated_at": "2026-12-02T08:53:05.517944"
+    },
+    {
+      "english": "Strength is choosing the next right thing",
+      "japanese": "強さって、次の正しい一歩を選ぶことだよ。",
+      "transliteration": "Tsuyosa tte, tsugi no tadashii IPPO o erabu koto da yo.",
+      "category": "Strength",
+      "generated_at": "2026-12-02T08:53:05.517944"
+    },
+    {
+      "english": "I set limits, and I mean it",
+      "japanese": "私は線を引く、はっきりそう決めてる。",
+      "transliteration": "Watashi wa sen o hiku, HAKKIRI sou kimeteru.",
+      "category": "Strength",
+      "generated_at": "2026-12-02T08:53:05.517944"
+    },
+    {
+      "english": "My body rests, then keeps going",
+      "japanese": "休むときは休む、それでまた進める。",
+      "transliteration": "YASUMU toki wa yasumu, SORE de mata susumeru.",
+      "category": "Strength",
+      "generated_at": "2026-12-02T08:53:05.517944"
+    },
+    {
+      "english": "I face it, one breath at a time",
+      "japanese": "怖くても向き合う、呼吸を一回ずつ。",
+      "transliteration": "KOWAKUTE mo mukiau, KOKYUU o ikkAI zutsu.",
+      "category": "Strength",
+      "generated_at": "2026-12-02T08:53:05.517944"
+    },
+    {
+      "english": "No, I won't burn out for others",
+      "japanese": "みんなのためでも、燃え尽きない。",
+      "transliteration": "MINNA no tame demo, MOE tsukinaI.",
+      "category": "Strength",
+      "generated_at": "2026-12-02T08:53:05.517944"
+    },
+    {
+      "english": "I talk myself through the hard moment",
+      "japanese": "このつらい瞬間は大丈夫って、自分に言う。",
+      "transliteration": "Kono TSURAI shunkan wa daijoubu tte, JIBUN ni iu.",
+      "category": "Strength",
+      "generated_at": "2026-12-02T08:53:05.517944"
+    },
+    {
+      "english": "How do I get to the station?",
+      "japanese": "駅まで、どう行けばいいですか。",
+      "transliteration": "eki made, DO O ikeba ii desu ka",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-02T08:53:05.517944"
+    },
+    {
+      "english": "Is there a landmark nearby?",
+      "japanese": "近くに目印はありますか。",
+      "transliteration": "chikaku ni MEJIRUSHI wa arimasu ka",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-02T08:53:05.517944"
+    },
+    {
+      "english": "What street is the entrance on?",
+      "japanese": "入口は、どの通りですか。",
+      "transliteration": "iriguchi wa, dono TOORI desu ka",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-02T08:53:05.517944"
+    },
+    {
+      "english": "Can you show me on your map?",
+      "japanese": "地図で教えてもらえますか。",
+      "transliteration": "chizu de oshiete moraemasu ka",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-02T08:53:05.517944"
+    },
+    {
+      "english": "Where's the closest crosswalk?",
+      "japanese": "いちばん近い横断歩道はどこですか。",
+      "transliteration": "ichiban chikai OUDAN hodO wa doko desu ka",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-02T08:53:05.517944"
+    },
+    {
+      "english": "Which way is the bus going?",
+      "japanese": "このバスは、どっちに行きますか。",
+      "transliteration": "kono BASU wa, docchi ni ikimasu ka",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-02T08:53:05.517944"
+    },
+    {
+      "english": "Does this road go downtown?",
+      "japanese": "この道は繁華街に行きますか。",
+      "transliteration": "kono michi wa HANAKAI gai ni ikimasu ka",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-02T08:53:05.517944"
     }
   ],
-  "last_updated": "2026-11-30T23:50:58.937736"
+  "last_updated": "2026-12-02T08:53:05.517944"
 }
