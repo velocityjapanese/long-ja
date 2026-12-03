@@ -31869,7 +31869,399 @@
       "transliteration": "kono michi wa HANAKAI gai ni ikimasu ka",
       "category": "Asking for Directions",
       "generated_at": "2026-12-02T08:53:05.517944"
+    },
+    {
+      "english": "Which exit is best for me?",
+      "japanese": "この出口が一番わかりやすいですか？",
+      "transliteration": "kono deguchi ga ichiban wakariyasui desu ka",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-03T13:02:31.056907"
+    },
+    {
+      "english": "Do I need to buy a ticket?",
+      "japanese": "切符は買う必要がありますか？",
+      "transliteration": "kippu wa kau hitsuyou ga arimasu ka",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-03T13:02:31.056907"
+    },
+    {
+      "english": "How do I find the platform signs?",
+      "japanese": "ホームの案内表示はどこですか？",
+      "transliteration": "hoomu no annai hyouji wa doko desu ka",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-03T13:02:31.056907"
+    },
+    {
+      "english": "Can I board at this stop?",
+      "japanese": "ここから乗っていいですか？",
+      "transliteration": "koko kara notte ii desu ka",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-03T13:02:31.056907"
+    },
+    {
+      "english": "When does this train arrive?",
+      "japanese": "この電車は何分後に来ますか？",
+      "transliteration": "kono densha wa nanpun go ni kimasu ka",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-03T13:02:31.056907"
+    },
+    {
+      "english": "Is there a map in English?",
+      "japanese": "英語の路線図はありますか？",
+      "transliteration": "eigo no rosenzu wa arimasu ka",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-03T13:02:31.056907"
+    },
+    {
+      "english": "Where is the waiting area?",
+      "japanese": "待合スペースはどこですか？",
+      "transliteration": "machi ai supeesu wa doko desu ka",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-03T13:02:31.056907"
+    },
+    {
+      "english": "I feel tense in my chest.",
+      "japanese": "胸がつまって、すごく緊張する。",
+      "transliteration": "MUNE ga tsumatte, SUGOKU KINCHO suru.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-03T13:02:31.056907"
+    },
+    {
+      "english": "I can tell I'm getting restless.",
+      "japanese": "そわそわしてきたのがわかる。",
+      "transliteration": "SOWA SOWA shite kita no ga wakaru.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-03T13:02:31.056907"
+    },
+    {
+      "english": "I feel a little bitter about it.",
+      "japanese": "それ、ちょっと後味が苦いんだ。",
+      "transliteration": "SORE, chotto ATOAJI ga NIGAI nda.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-03T13:02:31.056907"
+    },
+    {
+      "english": "Right now, I feel strangely empty.",
+      "japanese": "今、なんだか胸が空っぽ。",
+      "transliteration": "IMA, nanka MUNE ga KARA ppo.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-03T13:02:31.056907"
+    },
+    {
+      "english": "I'm feeling protective of my time.",
+      "japanese": "自分の時間を守りたい気持ちだ。",
+      "transliteration": "JIBUN no JIKAN wo MAMORITAI KIMOCHI da.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-03T13:02:31.056907"
+    },
+    {
+      "english": "I feel inspired, and I want to act.",
+      "japanese": "やる気が湧いてきて、すぐ動きたい。",
+      "transliteration": "YARU KI ga WAIte kite, SU GU ugoki tai.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-03T13:02:31.056907"
+    },
+    {
+      "english": "I'm oddly calm, but still worried.",
+      "japanese": "不思議と落ち着いてるのに、不安もある。",
+      "transliteration": "FUSHIGI to OCHITSUITERu no ni, FUAN mo aru.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-03T13:02:31.056907"
+    },
+    {
+      "english": "I think I'm having a heart attack",
+      "japanese": "心臓発作かもしれません",
+      "transliteration": "shiNZOU hossa KAMO SHIREMASEN",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-03T13:02:31.056907"
+    },
+    {
+      "english": "I need help with heavy bleeding",
+      "japanese": "出血が止まらないので助けてください",
+      "transliteration": "SHUKKETSU ga TOMARANAI node TASUKETE KUDASAI",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-03T13:02:31.056907"
+    },
+    {
+      "english": "My leg is swollen and painful",
+      "japanese": "足が腫れて痛いです",
+      "transliteration": "AShi ga HARETE ITAI DESU",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-03T13:02:31.056907"
+    },
+    {
+      "english": "I hit my head, I'm confused",
+      "japanese": "頭を打ちました、ぼんやりしています",
+      "transliteration": "atama o uchiMASHITA, bonn yaRI shite IMASU",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-03T13:02:31.056907"
+    },
+    {
+      "english": "I swallowed a coin, help now",
+      "japanese": "硬貨を飲み込んでしまいました、助けてください",
+      "transliteration": "KOUKA o NOMI KONDE SHIMAI MASHITA, TASUKETE KUDASAI",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-03T13:02:31.056907"
+    },
+    {
+      "english": "I think I inhaled smoke",
+      "japanese": "煙を吸い込んだ気がします",
+      "transliteration": "kemuri o KUIKONda ki ga SHIMASU",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-03T13:02:31.056907"
+    },
+    {
+      "english": "My burns are getting worse quickly",
+      "japanese": "火傷がどんどん悪くなっています",
+      "transliteration": "yaKEdo ga DON DON waruku NATTE IMASU",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-03T13:02:31.056907"
+    },
+    {
+      "english": "Collect wins, even tiny ones",
+      "japanese": "ちいさな勝ちをためていこう。",
+      "transliteration": "chiisana KATSU wo tame te ikou.",
+      "category": "Growth",
+      "generated_at": "2026-12-03T13:02:31.056907"
+    },
+    {
+      "english": "Track one change in your day",
+      "japanese": "今日の変化をひとつだけ記録しよう。",
+      "transliteration": "kyou no HENKA wo hitotsu dake kiroku shiyou.",
+      "category": "Growth",
+      "generated_at": "2026-12-03T13:02:31.056907"
+    },
+    {
+      "english": "Ask, then rewrite it better",
+      "japanese": "聞いて、すぐ言い換えてみて。",
+      "transliteration": "kiite, sugu iikaete mite.",
+      "category": "Growth",
+      "generated_at": "2026-12-03T13:02:31.056907"
+    },
+    {
+      "english": "Practice till it feels natural",
+      "japanese": "自然に言えるまで練習しよう。",
+      "transliteration": "shizen ni ieru made renshuu shiyou.",
+      "category": "Growth",
+      "generated_at": "2026-12-03T13:02:31.056907"
+    },
+    {
+      "english": "Review yesterday, adjust today",
+      "japanese": "昨日を見直して、今日を少し変えよう。",
+      "transliteration": "kinou wo minaoshite, kyou wo sukoshi kae you.",
+      "category": "Growth",
+      "generated_at": "2026-12-03T13:02:31.056907"
+    },
+    {
+      "english": "Grow with questions, not pressure",
+      "japanese": "プレッシャーじゃなくて、質問で前に進もう。",
+      "transliteration": "puresshaa janakute, shitsumon de mae ni susumou.",
+      "category": "Growth",
+      "generated_at": "2026-12-03T13:02:31.056907"
+    },
+    {
+      "english": "Say it once, then repeat with feeling",
+      "japanese": "一回言って、気持ちを乗せてもう一度。",
+      "transliteration": "ikkai itte, kimochi wo nosete mou ichido.",
+      "category": "Growth",
+      "generated_at": "2026-12-03T13:02:31.056907"
+    },
+    {
+      "english": "Let small wins count today",
+      "japanese": "今日、小さな勝ちを数えてみて。",
+      "transliteration": "kYOU, chiisa na kATchi o kAZuete mite.",
+      "category": "Happiness",
+      "generated_at": "2026-12-03T13:02:31.056907"
+    },
+    {
+      "english": "Keep promises, even tiny ones",
+      "japanese": "小さくても約束を守ると、幸せが増える。",
+      "transliteration": "chiisa kube yaKU-soku o maMORu to, shi-aWASE ga fuEru.",
+      "category": "Happiness",
+      "generated_at": "2026-12-03T13:02:31.056907"
+    },
+    {
+      "english": "Turn off noise, turn on peace",
+      "japanese": "雑音をやめて、心を静けさに向ける。",
+      "transliteration": "zaTSUON o yAMete, koKoRo o shiZUKesa ni muKeru.",
+      "category": "Happiness",
+      "generated_at": "2026-12-03T13:02:31.056907"
+    },
+    {
+      "english": "Pay attention to your breathing",
+      "japanese": "呼吸に意識を戻すと、気持ちがほどける。",
+      "transliteration": "koKYUu ni iSHIKI o moDoSu to, kiMOchi ga hoDOけru.",
+      "category": "Happiness",
+      "generated_at": "2026-12-03T13:02:31.056907"
+    },
+    {
+      "english": "Send one sincere compliment today",
+      "japanese": "今日は一言だけ、まっすぐ褒めてみよう。",
+      "transliteration": "kyOU wa hitTOko DANke, massugu HOme te mIyOyoo.",
+      "category": "Happiness",
+      "generated_at": "2026-12-03T13:02:31.056907"
+    },
+    {
+      "english": "Sit by sunlight, let it heal",
+      "japanese": "日だまりに座って、心を休ませよう。",
+      "transliteration": "hi-da maRi ni suwatte, koKoro o yaSUMaseyoo.",
+      "category": "Happiness",
+      "generated_at": "2026-12-03T13:02:31.056907"
+    },
+    {
+      "english": "Eat slowly, taste every bite",
+      "japanese": "ゆっくり噛むと、幸せが口の中に広がる。",
+      "transliteration": "yuKKUri kaMU to, shi-aWASE ga kuChi no NAka ni hiRagaru.",
+      "category": "Happiness",
+      "generated_at": "2026-12-03T13:02:31.056907"
+    },
+    {
+      "english": "Drop your shoulders, just for now",
+      "japanese": "肩の力を、いまだけ抜いて。",
+      "transliteration": "kata no chikara o, ima dake nuite.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-03T13:02:31.056907"
+    },
+    {
+      "english": "Exhale, and let the room soften",
+      "japanese": "息を吐いて、この場の空気をゆるめよう。",
+      "transliteration": "iki o haite, kono ba no kuuki o yurumeyou.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-03T13:02:31.056907"
+    },
+    {
+      "english": "Notice five things, no judgment",
+      "japanese": "五つ見つけて、ジャッジしない。",
+      "transliteration": "itsutsu mitsukete, jajj i shinai.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-03T13:02:31.056907"
+    },
+    {
+      "english": "Keep your feet, feel the ground",
+      "japanese": "足を感じて、地面とつながろう。",
+      "transliteration": "ashi o kanjite, jimen to tsunagaro u.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-03T13:02:31.056907"
+    },
+    {
+      "english": "Let your tongue relax too",
+      "japanese": "舌もゆるめて、口の中をゆっくり。",
+      "transliteration": "shita mo yurume te, kuchi no naka o yukkuri.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-03T13:02:31.056907"
+    },
+    {
+      "english": "Unclutter your mind, one thought",
+      "japanese": "頭の中を、ひとつずつ片づけよう。",
+      "transliteration": "atama no naka o, hitotsu zutsu katazukeyou.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-03T13:02:31.056907"
+    },
+    {
+      "english": "Say, I’m safe, right here",
+      "japanese": "今ここで、私は安全だよ。",
+      "transliteration": "ima koko de, watashi wa anzen da yo.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-03T13:02:31.056907"
+    },
+    {
+      "english": "My bad, I totally forgot",
+      "japanese": "ゴメン、すっかり忘れてた",
+      "transliteration": "GOMEN, sukkari wasurete ta",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-03T13:02:31.056907"
+    },
+    {
+      "english": "That was clutch, thank you",
+      "japanese": "それ助かったよ、ありがと",
+      "transliteration": "SORE tasukatta yo, ARIGATO",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-03T13:02:31.056907"
+    },
+    {
+      "english": "I’m just messing with you",
+      "japanese": "冗談だよ、からかってるだけ",
+      "transliteration": "JODAN da yo, karakatte ru dake",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-03T13:02:31.056907"
+    },
+    {
+      "english": "Don’t trip, we’ve got time",
+      "japanese": "焦らないで、大丈夫、時間あるよ",
+      "transliteration": "ASE ranai de, DAIJŌBU, JIKAN aru yo",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-03T13:02:31.056907"
+    },
+    {
+      "english": "Why are you even doing that?",
+      "japanese": "なんでそんなことしてんの",
+      "transliteration": "NANDE sonna koto SHITEN no",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-03T13:02:31.056907"
+    },
+    {
+      "english": "That’s way too expensive, dude",
+      "japanese": "それ高すぎるよ、マジで",
+      "transliteration": "SORE takasugiru yo, MAJI de",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-03T13:02:31.056907"
+    },
+    {
+      "english": "I need a quick break, seriously",
+      "japanese": "ちょっと休みたい、まじで",
+      "transliteration": "CHOTTO yasumitai, MAJI de",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-03T13:02:31.056907"
+    },
+    {
+      "english": "Absolutely, I back that idea.",
+      "japanese": "ええ、そ れには賛成です。",
+      "transliteration": "Ee, sore ni wa sansei desu.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-03T13:02:31.056907"
+    },
+    {
+      "english": "I agree, no question.",
+      "japanese": "それには、まったく異論ありません。",
+      "transliteration": "Sore ni wa, mattaku iron arimasen.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-03T13:02:31.056907"
+    },
+    {
+      "english": "You convinced me, I’m in.",
+      "japanese": "その話を聞いて、私も賛成だよ。",
+      "transliteration": "Sono hanashi o kiite, watashi mo sansei da yo.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-03T13:02:31.056907"
+    },
+    {
+      "english": "That makes me lean yes.",
+      "japanese": "それ、私は賛成寄りだな。",
+      "transliteration": "Sore, watashi wa sansei yari da na.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-03T13:02:31.056907"
+    },
+    {
+      "english": "I’m with you, and ready.",
+      "japanese": "賛成だし、すぐ動けるよ。",
+      "transliteration": "Sansei da shi, sugu ugokeru yo.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-03T13:02:31.056907"
+    },
+    {
+      "english": "Yes, but only under certain terms.",
+      "japanese": "賛成だけど、条件次第だよ。",
+      "transliteration": "Sansei dakedo, jōken shidai da yo.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-03T13:02:31.056907"
+    },
+    {
+      "english": "I’m totally against that.",
+      "japanese": "それには、反対です。",
+      "transliteration": "Sore ni wa, hantai desu.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-03T13:02:31.056907"
     }
   ],
-  "last_updated": "2026-12-02T08:53:05.517944"
+  "last_updated": "2026-12-03T13:02:31.056907"
 }

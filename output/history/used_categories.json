@@ -739,7 +739,39 @@
     {
       "category": "Asking for Directions",
       "date": "2026-12-02"
+    },
+    {
+      "category": "Public Transportation",
+      "date": "2026-12-03"
+    },
+    {
+      "category": "Feelings & Emotions",
+      "date": "2026-12-03"
+    },
+    {
+      "category": "Emergency & Health",
+      "date": "2026-12-03"
+    },
+    {
+      "category": "Growth",
+      "date": "2026-12-03"
+    },
+    {
+      "category": "Happiness",
+      "date": "2026-12-03"
+    },
+    {
+      "category": "Inner Peace",
+      "date": "2026-12-03"
+    },
+    {
+      "category": "Common Native Slang",
+      "date": "2026-12-03"
+    },
+    {
+      "category": "Agreeing & Disagreeing",
+      "date": "2026-12-03"
     }
   ],
-  "last_updated": "2026-12-02T08:53:05.537710"
+  "last_updated": "2026-12-03T13:02:31.079078"
 }
