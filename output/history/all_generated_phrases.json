@@ -32261,7 +32261,399 @@
       "transliteration": "Sore ni wa, hantai desu.",
       "category": "Agreeing & Disagreeing",
       "generated_at": "2026-12-03T13:02:31.056907"
+    },
+    {
+      "english": "Any fresh bread without nuts?",
+      "japanese": "ナッツなしの焼きたてパンはありますか。",
+      "transliteration": "NATTSU nashi no yakitate pan wa arimasu ka.",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-04T19:32:58.684196"
+    },
+    {
+      "english": "Can I get a to-go breakfast?",
+      "japanese": "朝ごはんのテイクアウトはできますか。",
+      "transliteration": "Asagohan no TEIKUauto wa dekimasu ka.",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-04T19:32:58.684196"
+    },
+    {
+      "english": "Do you have gluten-free options today?",
+      "japanese": "今日はグルテンフリーありますか。",
+      "transliteration": "Kyou wa GURUTEN furii arimasu ka.",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-04T19:32:58.684196"
+    },
+    {
+      "english": "What’s your most popular pastry?",
+      "japanese": "一番人気のスイーツは何ですか。",
+      "transliteration": "Ichiban ninki no SUITSU wa nan desu ka.",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-04T19:32:58.684196"
+    },
+    {
+      "english": "Could I add extra espresso?",
+      "japanese": "エスプレッソを追加できますか。",
+      "transliteration": "ESUPURESSO o tsuika dekimasu ka.",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-04T19:32:58.684196"
+    },
+    {
+      "english": "Do you sell bottled cold brew?",
+      "japanese": "ボトルのコールドブリューはありますか。",
+      "transliteration": "BORUTU no KORUDO buryuu wa arimasu ka.",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-04T19:32:58.684196"
+    },
+    {
+      "english": "Is the bagel fresh today?",
+      "japanese": "今日のベーグルは焼きたてですか。",
+      "transliteration": "Kyou no BEAGURU wa yakitate desu ka.",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-04T19:32:58.684196"
+    },
+    {
+      "english": "What are the options we have?",
+      "japanese": "選択肢はどんなものがありますか。",
+      "transliteration": "Sentaku chi wa donna mono ga arimasu ka.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-04T19:32:58.684196"
+    },
+    {
+      "english": "Let s set expectations clearly.",
+      "japanese": "先に期待をはっきりさせましょう。",
+      "transliteration": "Saki ni kitai o hakkiri sasemashou.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-04T19:32:58.684196"
+    },
+    {
+      "english": "What could derail this plan?",
+      "japanese": "この計画を止める原因は何でしょう。",
+      "transliteration": "Kono keikaku o tomeru genin wa nan deshou.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-04T19:32:58.684196"
+    },
+    {
+      "english": "We should decide on priorities.",
+      "japanese": "優先順位を決めましょう。",
+      "transliteration": "Yuusen jun i o kimemashou.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-04T19:32:58.684196"
+    },
+    {
+      "english": "Let s agree on success criteria.",
+      "japanese": "成功の基準を決めたいです。",
+      "transliteration": "Seikou no kijun o kimetai desu.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-04T19:32:58.684196"
+    },
+    {
+      "english": "Who needs to sign off?",
+      "japanese": "承認が必要な人は誰ですか。",
+      "transliteration": "Shounin ga hitsuyou na hito wa dare desu ka.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-04T19:32:58.684196"
+    },
+    {
+      "english": "Let s schedule a quick check-in.",
+      "japanese": "短い確認の時間を入れましょう。",
+      "transliteration": "Mijikai kakunin no jikan o iremashou.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-04T19:32:58.684196"
+    },
+    {
+      "english": "I got the last ticket, wow!",
+      "japanese": "最後のチケットが取れた、うれしい。",
+      "transliteration": "Saigo no chiketto ga toreta, ureshii.",
+      "category": "Joy",
+      "generated_at": "2026-12-04T19:32:58.684196"
+    },
+    {
+      "english": "My stomach finally settles after stress.",
+      "japanese": "ストレスで乱れてた胃が落ち着いて、ほっとした。",
+      "transliteration": "Sutoresu de midarete ta i ga ochitsuite, hotto shita.",
+      "category": "Joy",
+      "generated_at": "2026-12-04T19:32:58.684196"
+    },
+    {
+      "english": "That playlist kept me going.",
+      "japanese": "あのプレイリストが、ずっと支えてくれた。",
+      "transliteration": "Ano pureirisuto ga, zutto sasaete kureta.",
+      "category": "Joy",
+      "generated_at": "2026-12-04T19:32:58.684196"
+    },
+    {
+      "english": "A stranger said my work looked great.",
+      "japanese": "通りすがりの人に、すごく良いって言われた。",
+      "transliteration": "Toorisugari no hito ni, sugoku ii tte iwareta.",
+      "category": "Joy",
+      "generated_at": "2026-12-04T19:32:58.684196"
+    },
+    {
+      "english": "The gym playlist hit, and I moved.",
+      "japanese": "ジムの曲が来て、体が自然に動いた。",
+      "transliteration": "Jimu no kyoku ga kite, karada ga shizen ni ugokita.",
+      "category": "Joy",
+      "generated_at": "2026-12-04T19:32:58.684196"
+    },
+    {
+      "english": "I found a ten-minute calm pocket.",
+      "japanese": "たった十分の静けさが、やけに嬉しかった。",
+      "transliteration": "Tatta juppun no shizukesa ga, yakenii ureshikatta.",
+      "category": "Joy",
+      "generated_at": "2026-12-04T19:32:58.684196"
+    },
+    {
+      "english": "My new shoes feel like clouds.",
+      "japanese": "新しい靴が、ふわっと足に合って嬉しい。",
+      "transliteration": "Atarashii kutsu ga, fwatt o ashi ni atatte ureshii.",
+      "category": "Joy",
+      "generated_at": "2026-12-04T19:32:58.684196"
+    },
+    {
+      "english": "Feel your hands, then release.",
+      "japanese": "手を感じて、それからふっとゆるめて。",
+      "transliteration": "te o kanjite, sorekara futto yurumete.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-04T19:32:58.684196"
+    },
+    {
+      "english": "Soften your grip on your phone.",
+      "japanese": "スマホをつかむ手の力をゆるめよう。",
+      "transliteration": "sumaho o tsukamu te no chikara o yurumeyou",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-04T19:32:58.684196"
+    },
+    {
+      "english": "Unclench your cheeks, just now.",
+      "japanese": "ほおの力を抜いて、いま。",
+      "transliteration": "ho o no chikara o nuite, ima.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-04T19:32:58.684196"
+    },
+    {
+      "english": "Name five things you see.",
+      "japanese": "今見えているものを五つ、心の中で言おう。",
+      "transliteration": "ima miete iru mono o itsutsu, kokoro no naka de iou.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-04T19:32:58.684196"
+    },
+    {
+      "english": "Let your gaze rest, gently.",
+      "japanese": "視線をそっと休ませて。",
+      "transliteration": "shisen o sotto yasumase te.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-04T19:32:58.684196"
+    },
+    {
+      "english": "Notice your shoulders moving with breath.",
+      "japanese": "息をするとき、肩が動くのを見てみよう。",
+      "transliteration": "iki o suru toki, kata ga ugoku no o mitemiyou.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-04T19:32:58.684196"
+    },
+    {
+      "english": "Hear one breath, then pause.",
+      "japanese": "ひと呼吸だけ聞いて、少し止まろう。",
+      "transliteration": "hito kokyuu dake kiite, sukoshi tomaro.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-04T19:32:58.684196"
+    },
+    {
+      "english": "Can you spot my squat, please?",
+      "japanese": "スクワット、見てくれますか。",
+      "transliteration": "SUKUwatto, MITE kuremasu ka.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-04T19:32:58.684196"
+    },
+    {
+      "english": "I need a towel for today.",
+      "japanese": "今日、タオルは借りられますか。",
+      "transliteration": "KYOU, TAORU wa KARIRAREmasu ka.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-04T19:32:58.684196"
+    },
+    {
+      "english": "Where are the free weights?",
+      "japanese": "ダンベルってどこにありますか。",
+      "transliteration": "DANBERU tte doko ni arimasu ka.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-04T19:32:58.684196"
+    },
+    {
+      "english": "Is the pool heated?",
+      "japanese": "プールは温水ですか。",
+      "transliteration": "PUURU wa ON-sui desu ka.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-04T19:32:58.684196"
+    },
+    {
+      "english": "I want to learn proper breathing.",
+      "japanese": "呼吸のタイミング、教えてください。",
+      "transliteration": "KOKYU no TAImingu, oshiete kudasai.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-04T19:32:58.684196"
+    },
+    {
+      "english": "What’s your drop-in schedule?",
+      "japanese": "予約なしでも入れますか。",
+      "transliteration": "Yoyaku nashi demo hairemasu ka.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-04T19:32:58.684196"
+    },
+    {
+      "english": "Do you have a sauna after?",
+      "japanese": "運動後、サウナも使えますか。",
+      "transliteration": "UNDOU go, SAUNA mo tsukaemasu ka.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-04T19:32:58.684196"
+    },
+    {
+      "english": "I need this approved today",
+      "japanese": "今日、これを承認してもらえますか。",
+      "transliteration": "Kyou, kore o SHounin shite moraemasu ka.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-04T19:32:58.684196"
+    },
+    {
+      "english": "Can we switch to email?",
+      "japanese": "メールに切り替えてもいいですか。",
+      "transliteration": "Meeru ni KIRikaete mo ii desu ka.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-04T19:32:58.684196"
+    },
+    {
+      "english": "I can’t find the invoice",
+      "japanese": "請求書が見つからないんです。",
+      "transliteration": "Seikyuu-sho ga mitsukaranai n desu.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-04T19:32:58.684196"
+    },
+    {
+      "english": "I’ll update the status now",
+      "japanese": "今、進捗状況を更新します。",
+      "transliteration": "Ima, shinchoku joukyou o KOOSHIN shimasu.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-04T19:32:58.684196"
+    },
+    {
+      "english": "Who should I email this to?",
+      "japanese": "これ、誰にメールすればいいですか。",
+      "transliteration": "Kore, dare ni meeru sureba ii desu ka.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-04T19:32:58.684196"
+    },
+    {
+      "english": "I’m heading to the client site",
+      "japanese": "取引先に向かいます。",
+      "transliteration": "Torihikisaki ni MUKaimasu.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-04T19:32:58.684196"
+    },
+    {
+      "english": "Can you print two copies?",
+      "japanese": "2部、印刷してもらえますか。",
+      "transliteration": "Nibu, inshoku shite moraemasu ka.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-04T19:32:58.684196"
+    },
+    {
+      "english": "I can do hard things today",
+      "japanese": "きょう、むずかしいこともできる。",
+      "transliteration": "KYŌ, MUZUKASHII koto mo dekiru.",
+      "category": "Confidence",
+      "generated_at": "2026-12-04T19:32:58.684196"
+    },
+    {
+      "english": "My confidence grows with practice",
+      "japanese": "自信は、練習で育つ。",
+      "transliteration": "JISHIN wa, RENSŪ de sodatsu.",
+      "category": "Confidence",
+      "generated_at": "2026-12-04T19:32:58.684196"
+    },
+    {
+      "english": "I trust my body to speak",
+      "japanese": "体が言葉を連れてくると信じる。",
+      "transliteration": "KARADA ga kotoba o tsurete kuru to SHINJIRU.",
+      "category": "Confidence",
+      "generated_at": "2026-12-04T19:32:58.684196"
+    },
+    {
+      "english": "I won’t shrink in this room",
+      "japanese": "この場で小さくならない。",
+      "transliteration": "KONO ba de CHIISAKU naranai.",
+      "category": "Confidence",
+      "generated_at": "2026-12-04T19:32:58.684196"
+    },
+    {
+      "english": "I’m allowed to take the lead",
+      "japanese": "先に進むのは、私の権利。",
+      "transliteration": "SAKI ni SUSUMU no wa, watashi no KENRI.",
+      "category": "Confidence",
+      "generated_at": "2026-12-04T19:32:58.684196"
+    },
+    {
+      "english": "I can say no with kindness",
+      "japanese": "やさしく断っていい。",
+      "transliteration": "YASASHIKU kottte ii.",
+      "category": "Confidence",
+      "generated_at": "2026-12-04T19:32:58.684196"
+    },
+    {
+      "english": "I can start even with doubt",
+      "japanese": "迷っていても、始めていい。",
+      "transliteration": "MAYOTTE itemo, HAJIMETE ii.",
+      "category": "Confidence",
+      "generated_at": "2026-12-04T19:32:58.684196"
+    },
+    {
+      "english": "I learn from mistakes, quickly",
+      "japanese": "失敗から、すぐ学びます。",
+      "transliteration": "Shippai kara, sugu manabimasu.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-04T19:32:58.684196"
+    },
+    {
+      "english": "I say what I need, clearly",
+      "japanese": "自分の必要なことを、はっきり言います。",
+      "transliteration": "Jibun no hitsuyou na koto o, hakkiri iimasu.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-04T19:32:58.684196"
+    },
+    {
+      "english": "I face one hard thing today",
+      "japanese": "今日、ひとつだけ難しいことに向き合います。",
+      "transliteration": "Kyou, hitotsu dake muzukashii koto ni mukiaimasu.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-04T19:32:58.684196"
+    },
+    {
+      "english": "I ask better questions, every day",
+      "japanese": "毎日、もっと良い質問をします。",
+      "transliteration": "Mainichi, motto ii shitsumon o shimasu.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-04T19:32:58.684196"
+    },
+    {
+      "english": "I turn doubt into a plan",
+      "japanese": "迷いを、行動の計画に変えます。",
+      "transliteration": "Mayoi o, koudou no keikaku ni kaemasu.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-04T19:32:58.684196"
+    },
+    {
+      "english": "I protect my sleep, like training",
+      "japanese": "睡眠を守ります、トレーニングみたいに。",
+      "transliteration": "Suimin o mamorimasu, toreeningu mitai ni.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-04T19:32:58.684196"
+    },
+    {
+      "english": "I get curious about my reactions",
+      "japanese": "自分の反応を、面白がるように見ます。",
+      "transliteration": "Jibun no hannou o, omoshirogiru you ni mimasu.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-04T19:32:58.684196"
     }
   ],
-  "last_updated": "2026-12-03T13:02:31.056907"
+  "last_updated": "2026-12-04T19:32:58.684196"
 }
