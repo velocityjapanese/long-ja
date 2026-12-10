@@ -931,7 +931,39 @@
     {
       "category": "Courage",
       "date": "2026-12-08"
+    },
+    {
+      "category": "Strength",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "Love",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "Public Transportation",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "Emergency & Health",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "Common Native Slang",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "Happiness",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "Feelings & Emotions",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "Agreeing & Disagreeing",
+      "date": "2026-12-10"
     }
   ],
-  "last_updated": "2026-12-08T22:11:25.768543"
+  "last_updated": "2026-12-10T01:13:59.172314"
 }
