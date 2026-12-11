@@ -34613,7 +34613,399 @@
       "transliteration": "SANSEI da yo, SONO RIyu-u wa ne",
       "category": "Agreeing & Disagreeing",
       "generated_at": "2026-12-10T01:13:59.153901"
+    },
+    {
+      "english": "Notice what’s improving this week",
+      "japanese": "今週なにがよくなってるか気づく",
+      "transliteration": "ima shuu nani ga yoku natte ru ka kizuku",
+      "category": "Growth",
+      "generated_at": "2026-12-11T04:01:13.816100"
+    },
+    {
+      "english": "Keep the pace, don’t rush it",
+      "japanese": "ペースは保って、焦らない",
+      "transliteration": "peesu wa tamotte, ase ra nai",
+      "category": "Growth",
+      "generated_at": "2026-12-11T04:01:13.816100"
+    },
+    {
+      "english": "Ask, then try again right away",
+      "japanese": "聞いて、その場でまたやってみる",
+      "transliteration": "kiite, sono ba de mata yatte miru",
+      "category": "Growth",
+      "generated_at": "2026-12-11T04:01:13.816100"
+    },
+    {
+      "english": "One small upgrade after each class",
+      "japanese": "授業のあとに、ひとつだけ改善する",
+      "transliteration": "jugyou no ato ni, hitotsu dake kaikaku suru",
+      "category": "Growth",
+      "generated_at": "2026-12-11T04:01:13.816100"
+    },
+    {
+      "english": "Turn uncertainty into a clear next step",
+      "japanese": "迷いを、次の一手に変える",
+      "transliteration": "mayoi o, tsugi no hitote ni kaeru",
+      "category": "Growth",
+      "generated_at": "2026-12-11T04:01:13.816100"
+    },
+    {
+      "english": "Practice your answer out loud first",
+      "japanese": "答えは先に声に出して練習する",
+      "transliteration": "kotae wa saki ni koe ni dashite renshuu suru",
+      "category": "Growth",
+      "generated_at": "2026-12-11T04:01:13.816100"
+    },
+    {
+      "english": "Save one sentence that feels hard",
+      "japanese": "難しいと思った文を一つ保存する",
+      "transliteration": "muzukashii to omotta bun o hitotsu hozon suru",
+      "category": "Growth",
+      "generated_at": "2026-12-11T04:01:13.816100"
+    },
+    {
+      "english": "I trust my pace, today.",
+      "japanese": "わたしのペースを信じるよ、今日。",
+      "transliteration": "WATASHI no PĒSU o SHINJIRU yo, KYŌ.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-11T04:01:13.816100"
+    },
+    {
+      "english": "My mind can rest, no rush.",
+      "japanese": "気持ちは休んでいいよ、焦らなくて大丈夫。",
+      "transliteration": "KIMOCHI wa YASUNDE ii yo, ASETARANAKUTE DAIJŌBU.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-11T04:01:13.816100"
+    },
+    {
+      "english": "I let silence work for me.",
+      "japanese": "沈黙の時間が味方してくれる。",
+      "transliteration": "CHINMOKU no JIKAN ga MIKATA shite KURERU.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-11T04:01:13.816100"
+    },
+    {
+      "english": "I choose kindness for my next thought.",
+      "japanese": "次の考えは、やさしくする。",
+      "transliteration": "TSUGI no KANGAe wa, YASASHIKU suru.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-11T04:01:13.816100"
+    },
+    {
+      "english": "I’m allowed to pause right now.",
+      "japanese": "今ここで、いったん止まっていい。",
+      "transliteration": "IMA KOKO de, ITTA-n tomatte ii.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-11T04:01:13.816100"
+    },
+    {
+      "english": "I unclog my thoughts, one breath.",
+      "japanese": "考えをいったんほどく、ひと息で。",
+      "transliteration": "KANGAe o ITTA-n hodoku, HITO-IKI de.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-11T04:01:13.816100"
+    },
+    {
+      "english": "I don’t need control to be okay.",
+      "japanese": "コントロールしなくても、私は大丈夫。",
+      "transliteration": "KONTORŌRU shinakute mo, WATASHI wa DAIJŌBU.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-11T04:01:13.816100"
+    },
+    {
+      "english": "Check your posture, feel steady",
+      "japanese": "姿勢を整えて、しっかり感じてみて。",
+      "transliteration": "Shisei o totonete, SHIKKARI kanjite mite.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-11T04:01:13.816100"
+    },
+    {
+      "english": "Relax your eyes, soften your focus",
+      "japanese": "目をゆるめて、視線をやわらげよう。",
+      "transliteration": "Me o yurunete, shisen o YAWARAGE you.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-11T04:01:13.816100"
+    },
+    {
+      "english": "Let your breath lead, gently",
+      "japanese": "呼吸に任せて、ゆっくりついていこう。",
+      "transliteration": "Kokyū ni makasete, YUKKURI tsuite ikō.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-11T04:01:13.816100"
+    },
+    {
+      "english": "Feel your feet on the floor",
+      "japanese": "足の裏で床を感じてみて。",
+      "transliteration": "Ashi no ura de yuka o kanjite mite.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-11T04:01:13.816100"
+    },
+    {
+      "english": "Notice your clothes against your skin",
+      "japanese": "服の感触を、肌にくっきり気づいてね。",
+      "transliteration": "Fuku no kanshoku o, hada ni KUKKIRI kizuite ne.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-11T04:01:13.816100"
+    },
+    {
+      "english": "Slow your blink, one at a time",
+      "japanese": "まばたきを、ひとつずつゆっくり。",
+      "transliteration": "Mabataki o, HITOTSU zutsu YUKKURI.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-11T04:01:13.816100"
+    },
+    {
+      "english": "Unrush your thoughts, one word",
+      "japanese": "考えは急がなくていい、今の一言だけ。",
+      "transliteration": "Kangae wa isoganakute ii, ima no HITOKOTO dake.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-11T04:01:13.816100"
+    },
+    {
+      "english": "Do you have open gym times?",
+      "japanese": "オープンジムの時間はありますか。",
+      "transliteration": "o-pee n jimu no jikan wa a-ri-ma-su ka",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-11T04:01:13.816100"
+    },
+    {
+      "english": "Can I use the track today?",
+      "japanese": "今日、トラックは使えますか。",
+      "transliteration": "kyo-u, to-ra-ku wa tsu-ka-e-ma-su ka",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-11T04:01:13.816100"
+    },
+    {
+      "english": "Where is the spin class room?",
+      "japanese": "スピンのクラス会場はどこですか。",
+      "transliteration": "supin no ku-ra-su kaijo-u wa doko de-su ka",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-11T04:01:13.816100"
+    },
+    {
+      "english": "I want to improve my stamina.",
+      "japanese": "持久力をつけたいです。",
+      "transliteration": "ji-kyu-u-ri-oku o tsu-ke-tai de-su",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-11T04:01:13.816100"
+    },
+    {
+      "english": "How do I set my heart rate?",
+      "japanese": "心拍の設定はどうしますか。",
+      "transliteration": "shin-paku no se- te-i wa do-o shi-ma-su ka",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-11T04:01:13.816100"
+    },
+    {
+      "english": "Is there a beginner strength circuit?",
+      "japanese": "初心者向けの筋トレサーキットはありますか。",
+      "transliteration": "sho-shin-sha mu-ke no ki n-tore sa-a- kitto wa a-ri-ma-su ka",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-11T04:01:13.816100"
+    },
+    {
+      "english": "Can you show me the rowing machine?",
+      "japanese": "ローイングマシンの使い方を教えてください。",
+      "transliteration": "roo-i-n-gu ma-shin no tsu-ka-i ka-ta o o-shie-te ku-da-sai",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-11T04:01:13.816100"
+    },
+    {
+      "english": "Hearing rain, I feel safe.",
+      "japanese": "雨の音を聞くと、ほっとする。",
+      "transliteration": "Ame no oto o kiku to, HOTTO suru.",
+      "category": "Joy",
+      "generated_at": "2026-12-11T04:01:13.816100"
+    },
+    {
+      "english": "My heart warms when you arrive.",
+      "japanese": "あなたが来ると、胸があたたかくなる。",
+      "transliteration": "Anata ga kuru to, MUNE ga atatakaku naru.",
+      "category": "Joy",
+      "generated_at": "2026-12-11T04:01:13.816100"
+    },
+    {
+      "english": "I love the glow after good news.",
+      "japanese": "いい知らせのあと、胸が明るくなる。",
+      "transliteration": "Ii shirase no ato, MUNE ga akaruku naru.",
+      "category": "Joy",
+      "generated_at": "2026-12-11T04:01:13.816100"
+    },
+    {
+      "english": "That breeze feels like a reset.",
+      "japanese": "あの風が、気分を切り替えてくれる。",
+      "transliteration": "Ano kaze ga, kibun o kirikaete kureru.",
+      "category": "Joy",
+      "generated_at": "2026-12-11T04:01:13.816100"
+    },
+    {
+      "english": "I caught my smile in the mirror.",
+      "japanese": "鏡で、にっこりしてる自分を見つけた。",
+      "transliteration": "Kagami de, nikko-ri shiteru jibun o mitsuketa.",
+      "category": "Joy",
+      "generated_at": "2026-12-11T04:01:13.816100"
+    },
+    {
+      "english": "Sharing snacks makes my day brighter.",
+      "japanese": "おすそ分けのひとつで、日が明るくなる。",
+      "transliteration": "Osusowake no hitotsu de, hi ga akaruku naru.",
+      "category": "Joy",
+      "generated_at": "2026-12-11T04:01:13.816100"
+    },
+    {
+      "english": "Walking barefoot on warm tile, wow.",
+      "japanese": "あたたかい床を、裸足で歩くと幸せ。",
+      "transliteration": "Atatakai yuka o, Hadashi de aruku to SHIAWASE.",
+      "category": "Joy",
+      "generated_at": "2026-12-11T04:01:13.816100"
+    },
+    {
+      "english": "I have a quick question",
+      "japanese": "ちょっと質問いいですか",
+      "transliteration": "Chotto shitsumon ii desu ka",
+      "category": "Work & Office",
+      "generated_at": "2026-12-11T04:01:13.816100"
+    },
+    {
+      "english": "Can you review this before Friday?",
+      "japanese": "金曜日までにこれ見てくれますか",
+      "transliteration": "Kinyoubi made ni kore mite kuremasu ka",
+      "category": "Work & Office",
+      "generated_at": "2026-12-11T04:01:13.816100"
+    },
+    {
+      "english": "I will be late by 10 minutes",
+      "japanese": "10分ほど遅れます、すみません",
+      "transliteration": "Juppun hodo okuremasu, sumimasen",
+      "category": "Work & Office",
+      "generated_at": "2026-12-11T04:01:13.816100"
+    },
+    {
+      "english": "Where is the meeting room key?",
+      "japanese": "会議室の鍵はどこですか",
+      "transliteration": "Kaigishitsu no kagi wa doko desu ka",
+      "category": "Work & Office",
+      "generated_at": "2026-12-11T04:01:13.816100"
+    },
+    {
+      "english": "Let’s sync on priorities this morning",
+      "japanese": "今朝、優先順位をすり合わせましょう",
+      "transliteration": "Kesa, yuu senjun i o suri awasemashou",
+      "category": "Work & Office",
+      "generated_at": "2026-12-11T04:01:13.816100"
+    },
+    {
+      "english": "I’m ready to start now",
+      "japanese": "今から始められます",
+      "transliteration": "Ima kara hajim eraremasu",
+      "category": "Work & Office",
+      "generated_at": "2026-12-11T04:01:13.816100"
+    },
+    {
+      "english": "Could you walk me through it?",
+      "japanese": "手順を一緒に確認できますか",
+      "transliteration": "Tejun o issho ni kakunin dekimasu ka",
+      "category": "Work & Office",
+      "generated_at": "2026-12-11T04:01:13.816100"
+    },
+    {
+      "english": "I belong here, right now",
+      "japanese": "今この場に、私は属している",
+      "transliteration": "ima kono ba ni, watashi wa zoku shite iru",
+      "category": "Confidence",
+      "generated_at": "2026-12-11T04:01:13.816100"
+    },
+    {
+      "english": "I can be nervous and go",
+      "japanese": "緊張してても、進める",
+      "transliteration": "kinchou shite temo, susumeru",
+      "category": "Confidence",
+      "generated_at": "2026-12-11T04:01:13.816100"
+    },
+    {
+      "english": "My questions are power, not weakness",
+      "japanese": "質問は弱さじゃない、強さだ",
+      "transliteration": "shitsumon wa yowasa janai, tsuyosa da",
+      "category": "Confidence",
+      "generated_at": "2026-12-11T04:01:13.816100"
+    },
+    {
+      "english": "I speak from experience, not fear",
+      "japanese": "不安じゃなくて、経験から話す",
+      "transliteration": "fuan janakute, keiken kara hanasu",
+      "category": "Confidence",
+      "generated_at": "2026-12-11T04:01:13.816100"
+    },
+    {
+      "english": "I can ask, and it counts",
+      "japanese": "聞いていいんだ、ちゃんと意味がある",
+      "transliteration": "kiite ii n da, chanto imi ga aru",
+      "category": "Confidence",
+      "generated_at": "2026-12-11T04:01:13.816100"
+    },
+    {
+      "english": "I will make it work somehow",
+      "japanese": "どうにかなるように、やってみる",
+      "transliteration": "dounika naru you ni, yattemiru",
+      "category": "Confidence",
+      "generated_at": "2026-12-11T04:01:13.816100"
+    },
+    {
+      "english": "I choose calm over perfect",
+      "japanese": "完璧より、落ち着きを選ぶ",
+      "transliteration": "kanpeki yori, ochitsuki o erabu",
+      "category": "Confidence",
+      "generated_at": "2026-12-11T04:01:13.816100"
+    },
+    {
+      "english": "Let’s choose a starting point.",
+      "japanese": "まずは着手するところから決めよう。",
+      "transliteration": "Ma-zu wa chakushu suru tokoro kara ki-meyou.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-11T04:01:13.816100"
+    },
+    {
+      "english": "How much time do we really need?",
+      "japanese": "本当にどれくらい時間が必要？",
+      "transliteration": "Hon-tou ni dore-kurai jikan ga hi-tsu-yo?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-11T04:01:13.816100"
+    },
+    {
+      "english": "Let’s set a weekly review rhythm.",
+      "japanese": "毎週、進み具合を見直そう。",
+      "transliteration": "Mai-shuu, su-mi-gu-ai o mi-nao-soo.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-11T04:01:13.816100"
+    },
+    {
+      "english": "Do we have dependencies to watch?",
+      "japanese": "先に済ませる必要があることある？",
+      "transliteration": "Sa-ki ni suma-se-ru hi-tsu-yo ga aru koto aru?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-11T04:01:13.816100"
+    },
+    {
+      "english": "What resources can we count on?",
+      "japanese": "使えるリソースは何がある？",
+      "transliteration": "Tsuka-eru ri-so-su wa na-ni ga aru?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-11T04:01:13.816100"
+    },
+    {
+      "english": "Who’s the owner for each part?",
+      "japanese": "各パートの責任者は誰？",
+      "transliteration": "Ka-ku paa-to no seki-nin-sha wa da-re?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-11T04:01:13.816100"
+    },
+    {
+      "english": "Let’s write the plan in one page.",
+      "japanese": "計画を一枚にまとめよう。",
+      "transliteration": "Keikaku o ichi-mai ni matome-yoo.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-11T04:01:13.816100"
     }
   ],
-  "last_updated": "2026-12-10T01:13:59.153901"
+  "last_updated": "2026-12-11T04:01:13.816100"
 }
