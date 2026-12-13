@@ -35397,7 +35397,399 @@
       "transliteration": "JIBUN NI, CHIISANA YAKUSOKU WO SURU.",
       "category": "Motivation",
       "generated_at": "2026-12-12T03:53:35.917394"
+    },
+    {
+      "english": "Do you take credit card?",
+      "japanese": "クレジットカードは使えますか。",
+      "transliteration": "Kurejitto kaado wa tsukaemasu ka.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-13T02:33:32.221235"
+    },
+    {
+      "english": "Can I get the bill, please?",
+      "japanese": "お会計お願いします。",
+      "transliteration": "Okaikei onegaishimasu.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-13T02:33:32.221235"
+    },
+    {
+      "english": "Is service charge included?",
+      "japanese": "サービス料は含まれていますか。",
+      "transliteration": "Saabisu-ryo wa fukuma rete imasu ka.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-13T02:33:32.221235"
+    },
+    {
+      "english": "Where do I pay?",
+      "japanese": "どこでお支払いしますか。",
+      "transliteration": "Doko de o-shiharai shimasu ka.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-13T02:33:32.221235"
+    },
+    {
+      "english": "What’s the spiciest option?",
+      "japanese": "一番辛いのは何ですか。",
+      "transliteration": "Ichiban karai no wa nan desu ka.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-13T02:33:32.221235"
+    },
+    {
+      "english": "Is this gluten-free?",
+      "japanese": "これはグルテンフリーですか。",
+      "transliteration": "Kore wa GURUTEN FURII desu ka.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-13T02:33:32.221235"
+    },
+    {
+      "english": "Do you have halal dishes?",
+      "japanese": "ハラールのお料理はありますか。",
+      "transliteration": "Haraaru no oryouri wa arimasu ka.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-13T02:33:32.221235"
+    },
+    {
+      "english": "I escape into cooking videos.",
+      "japanese": "料理動画を見て、気分転換するんだ。",
+      "transliteration": "ryouri douga o mite, KIBUN TENKAN suru n da",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-13T02:33:32.221235"
+    },
+    {
+      "english": "I bake bread on Sundays.",
+      "japanese": "日曜はパンを焼くんだ。",
+      "transliteration": "nichiyou wa PAN o yaku n da",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-13T02:33:32.221235"
+    },
+    {
+      "english": "I visit the local library quietly.",
+      "japanese": "近所の図書館に、ふらっと行くよ。",
+      "transliteration": "kinjo no TOSHOKAN ni, furatto iku yo",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-13T02:33:32.221235"
+    },
+    {
+      "english": "I do crossword puzzles to relax.",
+      "japanese": "クロスワードで、リラックスする。",
+      "transliteration": "KUROSSU WAADO de, rarakKUSU suru",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-13T02:33:32.221235"
+    },
+    {
+      "english": "Gardening feels like therapy to me.",
+      "japanese": "ガーデニングは、私にとって癒やしだよ。",
+      "transliteration": "GAADENINGU wa, watashi ni totte IYASHI da yo",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-13T02:33:32.221235"
+    },
+    {
+      "english": "I go thrifting when I need a reset.",
+      "japanese": "気分を切り替えたいときは、古着屋さんに行く。",
+      "transliteration": "KIBUN o KIRIKAETAI toki wa, furugi ya-san ni iku",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-13T02:33:32.221235"
+    },
+    {
+      "english": "I clean my desk, one drawer at a time.",
+      "japanese": "机を片づけるの、引き出しひとつずつやる。",
+      "transliteration": "tsukue o KATADUKERU no, hikidashi hitotsu zutsu yaru",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-13T02:33:32.221235"
+    },
+    {
+      "english": "Thanks for taking my call today",
+      "japanese": "きょうは電話してくれて、ありがとう。",
+      "transliteration": "KYŌ wa denwa shite kurete, arigatou.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-13T02:33:32.221235"
+    },
+    {
+      "english": "I really appreciate your help right now",
+      "japanese": "いま助けてくれて、本当にありがとう。",
+      "transliteration": "IMA tasukete kurete, hontou ni arigatou.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-13T02:33:32.221235"
+    },
+    {
+      "english": "Your message brought me comfort",
+      "japanese": "あなたのメッセージが、心をほっとさせてくれた。",
+      "transliteration": "ANATA no MESSEEJI ga, kokoro o hotto sasete kureta.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-13T02:33:32.221235"
+    },
+    {
+      "english": "Thanks for listening, without judgment",
+      "japanese": "ジャッジせずに聞いてくれて、ありがとう。",
+      "transliteration": "Jajjisu sezu ni kiite kurete, arigatou.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-13T02:33:32.221235"
+    },
+    {
+      "english": "I’m grateful you stood by me",
+      "japanese": "そばで支えてくれて、ありがとう。",
+      "transliteration": "SOBA de sasaete kurete, arigatou.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-13T02:33:32.221235"
+    },
+    {
+      "english": "Thank you for the small kindnesses",
+      "japanese": "さりげない親切を、ありがとう。",
+      "transliteration": "SARIGENAI SHINSETSU o, arigatou.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-13T02:33:32.221235"
+    },
+    {
+      "english": "I appreciate you being so dependable",
+      "japanese": "いつも頼りになるあなたに、感謝します。",
+      "transliteration": "ITSUMO tayori ni naru ANATA ni, kansha shimasu.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-13T02:33:32.221235"
+    },
+    {
+      "english": "I finish, even if slow.",
+      "japanese": "ゆっくりでも、最後までやりきる。",
+      "transliteration": "YUKKURI demo, SAIGO made yari kiru.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-13T02:33:32.221235"
+    },
+    {
+      "english": "One boring step beats quitting.",
+      "japanese": "退（たい）するより、退屈な一歩を進む。",
+      "transliteration": "TAISURU yori, TAIKUTSU na IPPO o susumu.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-13T02:33:32.221235"
+    },
+    {
+      "english": "I take breaks, then continue.",
+      "japanese": "休みを入れても、また戻って続ける。",
+      "transliteration": "YASUMI o IREte mo, mata modotte tsuzukeru.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-13T02:33:32.221235"
+    },
+    {
+      "english": "I stay calm when it drags.",
+      "japanese": "うまく進まなくても、落ち着いて続ける。",
+      "transliteration": "UMAKU susumanakute mo, OCHITSUITE tsuzukeru.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-13T02:33:32.221235"
+    },
+    {
+      "english": "I trade panic for steady work.",
+      "japanese": "焦りは置いといて、淡々と作業する。",
+      "transliteration": "ASERI wa OI toite, TAN TAN to SAGYOU suru.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-13T02:33:32.221235"
+    },
+    {
+      "english": "I do it after the hard part.",
+      "japanese": "しんどいところが終わるまで、やり切る。",
+      "transliteration": "SHINDoi tokoro ga owaru made, yari kiru.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-13T02:33:32.221235"
+    },
+    {
+      "english": "I keep my rhythm, not intensity.",
+      "japanese": "勢いじゃなくて、リズムで続ける。",
+      "transliteration": "IKIOI janakute, RIZUMU de tsuzukeru.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-13T02:33:32.221235"
+    },
+    {
+      "english": "Start where you are, keep going",
+      "japanese": "いまある場所から始めて、進もう",
+      "transliteration": "ima aru basho kara hajimete, susumou",
+      "category": "Success",
+      "generated_at": "2026-12-13T02:33:32.221235"
+    },
+    {
+      "english": "Treat setbacks like data, not doom",
+      "japanese": "失敗は終わりじゃない、データとして見よう",
+      "transliteration": "shippai wa owari janai, deeta toshite miyo",
+      "category": "Success",
+      "generated_at": "2026-12-13T02:33:32.221235"
+    },
+    {
+      "english": "Ask, then act, then refine",
+      "japanese": "聞いてから動いて、また整える",
+      "transliteration": "kiite kara uguite, mata totonoeru",
+      "category": "Success",
+      "generated_at": "2026-12-13T02:33:32.221235"
+    },
+    {
+      "english": "Protect your energy like money",
+      "japanese": "お金と同じで、エネルギーも守ろう",
+      "transliteration": "okane to onaji de, enerugii mo mamorou",
+      "category": "Success",
+      "generated_at": "2026-12-13T02:33:32.221235"
+    },
+    {
+      "english": "Small steps, big confidence growth",
+      "japanese": "小さく進むほど、自信が育つ",
+      "transliteration": "chiisaku susumu hodo, jishin ga sodatsu",
+      "category": "Success",
+      "generated_at": "2026-12-13T02:33:32.221235"
+    },
+    {
+      "english": "Let your habits do the work",
+      "japanese": "やる気より、習慣に任せよう",
+      "transliteration": "yaruki yori, shukan ni makaseyou",
+      "category": "Success",
+      "generated_at": "2026-12-13T02:33:32.221235"
+    },
+    {
+      "english": "Choose the next right move",
+      "japanese": "次に正しい一手を選ぼう",
+      "transliteration": "tsugi ni tadashii hitote o erabou",
+      "category": "Success",
+      "generated_at": "2026-12-13T02:33:32.221235"
+    },
+    {
+      "english": "Hope is my daily reset.",
+      "japanese": "希望は、今日の私のリセットです。",
+      "transliteration": "Kibou wa, kyou no watashi no rISETTO desu.",
+      "category": "Hope",
+      "generated_at": "2026-12-13T02:33:32.221235"
+    },
+    {
+      "english": "I’m choosing hope over panic.",
+      "japanese": "パニックより、希望を選びます。",
+      "transliteration": "Panikku yori, kibou o erabimasu.",
+      "category": "Hope",
+      "generated_at": "2026-12-13T02:33:32.221235"
+    },
+    {
+      "english": "Even small hope still counts.",
+      "japanese": "小さな希望でも、ちゃんと効きます。",
+      "transliteration": "Chiisana kibou demo, chanto ki kimasu.",
+      "category": "Hope",
+      "generated_at": "2026-12-13T02:33:32.221235"
+    },
+    {
+      "english": "I’ll let hope soften me.",
+      "japanese": "希望に、私をやわらかくさせます。",
+      "transliteration": "Kibou ni, watashi o yawarakaku sasemasu.",
+      "category": "Hope",
+      "generated_at": "2026-12-13T02:33:32.221235"
+    },
+    {
+      "english": "Hope turns tomorrow into action.",
+      "japanese": "希望が、明日を行動に変えます。",
+      "transliteration": "Kibou ga, ashita o koudou ni kaemasu.",
+      "category": "Hope",
+      "generated_at": "2026-12-13T02:33:32.221235"
+    },
+    {
+      "english": "Hope stays, even when it hurts.",
+      "japanese": "つらくても、希望は残ります。",
+      "transliteration": "Tsurakute mo, kibou wa nokorimasu.",
+      "category": "Hope",
+      "generated_at": "2026-12-13T02:33:32.221235"
+    },
+    {
+      "english": "I breathe in hope, slowly.",
+      "japanese": "深呼吸して、希望を吸い込みます。",
+      "transliteration": "Shinkokyuu shite, kibou o suikomimasu.",
+      "category": "Hope",
+      "generated_at": "2026-12-13T02:33:32.221235"
+    },
+    {
+      "english": "I brew tea, then sit quietly",
+      "japanese": "お茶を入れてから、少し静かに座ります。",
+      "transliteration": "O-cha wo irete kara, SUKO-shi shi-zu-ka ni suwa-ri-ma-su.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-13T02:33:32.221235"
+    },
+    {
+      "english": "I jot notes before meetings",
+      "japanese": "会議の前に、メモをサッと書きます。",
+      "transliteration": "Kaigi no mae ni, ME-mo wo sa-ッ to ka-ki-ma-su.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-13T02:33:32.221235"
+    },
+    {
+      "english": "I take a short walk break",
+      "japanese": "短い休憩で、少し歩きます。",
+      "transliteration": "Mijikai kyuu-kei de, SUKO-shi a-ru-ki-ma-su.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-13T02:33:32.221235"
+    },
+    {
+      "english": "I fill out forms, one by one",
+      "japanese": "書類は、ひとつずつ埋めていきます。",
+      "transliteration": "Sho-ru-i wa, HI-to-tsu zu-tsu u-me-te i-ki-ma-su.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-13T02:33:32.221235"
+    },
+    {
+      "english": "I tidy my desk, two minutes",
+      "japanese": "机を片づけて、2分だけリセットします。",
+      "transliteration": "Tsuku-e wo ka-ta-zu-ke-te, ni-fun dake re-set-to shi-ma-su.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-13T02:33:32.221235"
+    },
+    {
+      "english": "Lunch time, I eat slowly",
+      "japanese": "昼休みは、ゆっくり食べます。",
+      "transliteration": "Hi-ru-ya-su-mi wa, YU-kkuri ta-be-ma-su.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-13T02:33:32.221235"
+    },
+    {
+      "english": "I refill water, then check my calendar",
+      "japanese": "水を足してから、カレンダーを確認します。",
+      "transliteration": "Mi-zu wo ta-shi-te ka-ra, ka-re-nda-a wo ka-kkunn shi-ma-su.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-13T02:33:32.221235"
+    },
+    {
+      "english": "I want to be useful, today.",
+      "japanese": "きょうは役に立ちたいんだ。",
+      "transliteration": "KYŌ wa YAKU ni TACHI TAI n da.",
+      "category": "Purpose",
+      "generated_at": "2026-12-13T02:33:32.221235"
+    },
+    {
+      "english": "My goal is to reduce stress.",
+      "japanese": "ストレスを減らすのが目的です。",
+      "transliteration": "SUTORESU o HERASU no ga MOKUTEKI desu.",
+      "category": "Purpose",
+      "generated_at": "2026-12-13T02:33:32.221235"
+    },
+    {
+      "english": "I practice to communicate better.",
+      "japanese": "もっと伝わるように練習してる。",
+      "transliteration": "MOTTO TSUTAWARU yō ni RENSHŪ shiteru.",
+      "category": "Purpose",
+      "generated_at": "2026-12-13T02:33:32.221235"
+    },
+    {
+      "english": "I aim to make things easier.",
+      "japanese": "相手の負担を軽くしたい。",
+      "transliteration": "AITE no FUTAN o KARUKU SHITAI.",
+      "category": "Purpose",
+      "generated_at": "2026-12-13T02:33:32.221235"
+    },
+    {
+      "english": "I choose one thing and finish.",
+      "japanese": "一つ決めて、最後までやり切る。",
+      "transliteration": "HITOTSU KIMETE, SAIGO made YAri KIRU.",
+      "category": "Purpose",
+      "generated_at": "2026-12-13T02:33:32.221235"
+    },
+    {
+      "english": "I show up to learn the truth.",
+      "japanese": "本当のことを知るために来た。",
+      "transliteration": "HONTŌ no koto o SHIRU tame ni KITA.",
+      "category": "Purpose",
+      "generated_at": "2026-12-13T02:33:32.221235"
+    },
+    {
+      "english": "I’m here to solve, not argue.",
+      "japanese": "言い合いじゃなくて解決したい。",
+      "transliteration": "Iiaiai janakute KAiketsu shitai.",
+      "category": "Purpose",
+      "generated_at": "2026-12-13T02:33:32.221235"
     }
   ],
-  "last_updated": "2026-12-12T03:53:35.917394"
+  "last_updated": "2026-12-13T02:33:32.221235"
 }
