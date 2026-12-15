@@ -1091,7 +1091,39 @@
     {
       "category": "Positive Life",
       "date": "2026-12-14"
+    },
+    {
+      "category": "Friendship",
+      "date": "2026-12-15"
+    },
+    {
+      "category": "Courage",
+      "date": "2026-12-15"
+    },
+    {
+      "category": "Cultural Traditions",
+      "date": "2026-12-15"
+    },
+    {
+      "category": "Doctor & Pharmacy",
+      "date": "2026-12-15"
+    },
+    {
+      "category": "Asking for Directions",
+      "date": "2026-12-15"
+    },
+    {
+      "category": "Hotel & Accommodation",
+      "date": "2026-12-15"
+    },
+    {
+      "category": "Banking & Money",
+      "date": "2026-12-15"
+    },
+    {
+      "category": "Creativity",
+      "date": "2026-12-15"
     }
   ],
-  "last_updated": "2026-12-14T02:17:37.089879"
+  "last_updated": "2026-12-15T08:08:54.793154"
 }
