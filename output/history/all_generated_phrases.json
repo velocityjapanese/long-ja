@@ -37357,7 +37357,399 @@
       "transliteration": "MOU ichikai yatte MANABU.",
       "category": "Growth",
       "generated_at": "2026-12-16T20:07:50.762704"
+    },
+    {
+      "english": "Do you have a stretching area?",
+      "japanese": "ストレッチする場所はありますか。",
+      "transliteration": "SUTORETCHI SURU BASHO WA ARIMASUKA.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-17T17:02:05.479949"
+    },
+    {
+      "english": "How do I join today’s class?",
+      "japanese": "今日のクラスはどうやって参加しますか。",
+      "transliteration": "KYŌ NO KURASU WA DŌYATTE SANKA SHIMASUKA.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-17T17:02:05.479949"
+    },
+    {
+      "english": "What’s the best time to go?",
+      "japanese": "一番空いている時間はいつですか。",
+      "transliteration": "ICHIBAN SUITE IRU JIKAN WA ITSUKA.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-17T17:02:05.479949"
+    },
+    {
+      "english": "Can I pay at the desk?",
+      "japanese": "受付で直接支払えますか。",
+      "transliteration": "UKETSUKE DE CHOKUSETSU SHIHARAEMASUKA.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-17T17:02:05.479949"
+    },
+    {
+      "english": "Is there a towel rental?",
+      "japanese": "タオルのレンタルはありますか。",
+      "transliteration": "TAORU NO RENTARU WA ARIMASUKA.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-17T17:02:05.479949"
+    },
+    {
+      "english": "I need to check my membership status.",
+      "japanese": "会員登録の状況を確認できますか。",
+      "transliteration": "KAIIN TOROKU NO JŌKYŌ O KAKUNIN DEKIMASUKA.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-17T17:02:05.479949"
+    },
+    {
+      "english": "Where can I get a fitness tracker?",
+      "japanese": "フィットネストラッカーは売っていますか。",
+      "transliteration": "FITTŌ NE TSUTORAKKĀ WA U TTE IMASUKA.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-17T17:02:05.479949"
+    },
+    {
+      "english": "Breathe in, then release the day",
+      "japanese": "深呼吸して、今日を手放します",
+      "transliteration": "Fukakyuu shite, kyou o tebanashimasu",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-17T17:02:05.479949"
+    },
+    {
+      "english": "I can be kind to myself",
+      "japanese": "私は自分にやさしくしていい",
+      "transliteration": "Watashi wa jibun ni yasashiku shite ii",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-17T17:02:05.479949"
+    },
+    {
+      "english": "Soften your breath, not your goals",
+      "japanese": "息をやわらげて、目標は保つ",
+      "transliteration": "Iki o yawarakete, mokuhyou wa tamotsu",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-17T17:02:05.479949"
+    },
+    {
+      "english": "Let your face be at ease",
+      "japanese": "顔の力をふっとゆるめます",
+      "transliteration": "Kao no chikara o futto yurumemasu",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-17T17:02:05.479949"
+    },
+    {
+      "english": "Unplug for one calm minute",
+      "japanese": "今だけ通知を切って、落ち着く",
+      "transliteration": "Ima dake tsuuchi o kitte, ochitsuku",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-17T17:02:05.479949"
+    },
+    {
+      "english": "Put your hand on your chest",
+      "japanese": "胸に手をあてて、落ち着きます",
+      "transliteration": "Mune ni te o atete, ochitsukimasu",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-17T17:02:05.479949"
+    },
+    {
+      "english": "Say, this is just a feeling",
+      "japanese": "これはただの感情だと、言います",
+      "transliteration": "Kore wa tada no kanjou da to, iimasu",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-17T17:02:05.479949"
+    },
+    {
+      "english": "Do you have breakfast pastries?",
+      "japanese": "朝食用のペイストリーはありますか？",
+      "transliteration": "Asagohan-yō no peisutorī wa arimasu ka?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-17T17:02:05.479949"
+    },
+    {
+      "english": "I want something not too sweet.",
+      "japanese": "甘さ控えめのものはありますか？",
+      "transliteration": "Amasa hikeme no mono wa arimasu ka?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-17T17:02:05.479949"
+    },
+    {
+      "english": "What’s your fresh bread smell today?",
+      "japanese": "今日焼きたてのパンは何がありますか？",
+      "transliteration": "Kyō yakitateno pan wa nani ga arimasu ka?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-17T17:02:05.479949"
+    },
+    {
+      "english": "Can I see the pastry ingredients?",
+      "japanese": "ペイストリーの材料を見せてもらえますか？",
+      "transliteration": "Peisutorī no zairyō o misete moraemasu ka?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-17T17:02:05.479949"
+    },
+    {
+      "english": "Is the baguette still crispy?",
+      "japanese": "バゲットはまだサクサクですか？",
+      "transliteration": "Baguetto wa mada sakusaku desu ka?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-17T17:02:05.479949"
+    },
+    {
+      "english": "Do you bake gluten-free bread?",
+      "japanese": "グルテンフリーのパンも焼いていますか？",
+      "transliteration": "Guruten furī no pan mo yaite imasu ka?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-17T17:02:05.479949"
+    },
+    {
+      "english": "I’ll take a warm bun, please.",
+      "japanese": "温かいパンをひとつください。",
+      "transliteration": "Atatakai pan o hitotsu kudasai.",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-17T17:02:05.479949"
+    },
+    {
+      "english": "Mom, can we plan Sunday dinner?",
+      "japanese": "お母さん、日曜の夕飯いっしょに決められる？",
+      "transliteration": "Okāsan, nichi-yō no yūhan issho ni kimerareru?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-17T17:02:05.479949"
+    },
+    {
+      "english": "Dad, I miss you, honestly.",
+      "japanese": "お父さん、ほんと会いたかったよ。",
+      "transliteration": "Otōsan, honto aitakatta yo.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-17T17:02:05.479949"
+    },
+    {
+      "english": "I’ll refill the water, right now.",
+      "japanese": "いま水、ついでおくね。",
+      "transliteration": "Ima mizu, tsuide oku ne.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-17T17:02:05.479949"
+    },
+    {
+      "english": "Who forgot the keys again?",
+      "japanese": "また鍵、誰が忘れたの？",
+      "transliteration": "Mata kagi, dare ga wasureta no?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-17T17:02:05.479949"
+    },
+    {
+      "english": "Let’s air out the rooms today.",
+      "japanese": "今日は部屋を換気しよう。",
+      "transliteration": "Kyō wa heya o kanki shiyō.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-17T17:02:05.479949"
+    },
+    {
+      "english": "I’m making breakfast, slow and calm.",
+      "japanese": "朝ごはん作るね、ゆっくりいこう。",
+      "transliteration": "Asagohan tsukuru ne, yukkuri ikiyō.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-17T17:02:05.479949"
+    },
+    {
+      "english": "Can we tidy before guests arrive?",
+      "japanese": "お客さん来る前に、少し片づけよう。",
+      "transliteration": "Okyaku-san kuru mae ni, sukoshi katazuke yō.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-17T17:02:05.479949"
+    },
+    {
+      "english": "I choose kindness in tough moments.",
+      "japanese": "つらいときほど、やさしさを選ぶ。",
+      "transliteration": "tsurai toki hodo, YASASHISA o erabu.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-17T17:02:05.479949"
+    },
+    {
+      "english": "I start before I feel ready.",
+      "japanese": "準備が整ってなくても、先に始める。",
+      "transliteration": "junbi ga totonotte nakute mo, SAKI ni hajimeru.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-17T17:02:05.479949"
+    },
+    {
+      "english": "I name my goal, then act.",
+      "japanese": "目標をはっきり言ってから動く。",
+      "transliteration": "mokuhyou o HAKKIRI itte kara ugoku.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-17T17:02:05.479949"
+    },
+    {
+      "english": "I make room for honest rest.",
+      "japanese": "本音で休む時間を作る。",
+      "transliteration": "honne de yasumu jikan o tsukuru.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-17T17:02:05.479949"
+    },
+    {
+      "english": "I handle one call, then breathe.",
+      "japanese": "ひとつ電話を片づけて、深呼吸する。",
+      "transliteration": "hitotsu denwa o katazukete, SHIN kokyuu suru.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-17T17:02:05.479949"
+    },
+    {
+      "english": "I ask for help without shame.",
+      "japanese": "恥ずかしがらずに、助けを頼む。",
+      "transliteration": "hazukashigazu ni, TASUKE o tanomu.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-17T17:02:05.479949"
+    },
+    {
+      "english": "I plan my day with energy.",
+      "japanese": "気力のある時間に、重要なことを入れる。",
+      "transliteration": "kiryoku no aru jikan ni, JUUYOU na koto o ireru.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-17T17:02:05.479949"
+    },
+    {
+      "english": "Save one detail, chase the why",
+      "japanese": "ひとつの きめ細かい点を残して、なぜかを追いかける",
+      "transliteration": "Hitotsu no kime-koma kai ten o nokoshite, NAZE ka o oikakeru",
+      "category": "Inspiration",
+      "generated_at": "2026-12-17T17:02:05.479949"
+    },
+    {
+      "english": "Make your own remix today",
+      "japanese": "今日は自分のリミックスでいこう",
+      "transliteration": "Kyou wa jibun no rimmikusu de ikou",
+      "category": "Inspiration",
+      "generated_at": "2026-12-17T17:02:05.479949"
+    },
+    {
+      "english": "Let silence refresh your thoughts",
+      "japanese": "少しの沈黙で、考えをリセットする",
+      "transliteration": "Sukoshi no chinmoku de, KANGAe o risa setto suru",
+      "category": "Inspiration",
+      "generated_at": "2026-12-17T17:02:05.479949"
+    },
+    {
+      "english": "Sketch a scene from memory",
+      "japanese": "記憶から一場面スケッチしてみる",
+      "transliteration": "Kioku kara ichiba men suketchi shite miru",
+      "category": "Inspiration",
+      "generated_at": "2026-12-17T17:02:05.479949"
+    },
+    {
+      "english": "Tell a story with one object",
+      "japanese": "ひとつの物で物語を作ってみる",
+      "transliteration": "Hitotsu no mono de monogatari o tsukutte miru",
+      "category": "Inspiration",
+      "generated_at": "2026-12-17T17:02:05.479949"
+    },
+    {
+      "english": "Choose one color and commit",
+      "japanese": "ひとつの色に決めて、そこから広げる",
+      "transliteration": "Hitotsu no iro ni kimete, SOKO kara hirogeru",
+      "category": "Inspiration",
+      "generated_at": "2026-12-17T17:02:05.479949"
+    },
+    {
+      "english": "Write freely for five minutes",
+      "japanese": "五分だけ、思いつくまま書いてみよう",
+      "transliteration": "Go fun dake, omoi tsuku mama kaite miyou",
+      "category": "Inspiration",
+      "generated_at": "2026-12-17T17:02:05.479949"
+    },
+    {
+      "english": "Where is the passport control desk?",
+      "japanese": "パスポートの確認はどこですか。",
+      "transliteration": "Pasupooto no kakunin wa doko desu ka.",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-17T17:02:05.479949"
+    },
+    {
+      "english": "I have a connecting flight, please help.",
+      "japanese": "乗り継ぎのため、案内してもらえますか。",
+      "transliteration": "Noritsugi no tame, annai shite moraemasu ka.",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-17T17:02:05.479949"
+    },
+    {
+      "english": "Can you check my flight status?",
+      "japanese": "フライトの状況を確認してもらえますか。",
+      "transliteration": "Furaito no jyoukyou o kakunin shite moraemasu ka.",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-17T17:02:05.479949"
+    },
+    {
+      "english": "Is this line for immigration?",
+      "japanese": "この列は入国審査ですか。",
+      "transliteration": "Kono retsu wa nyuukoku shinsa desu ka.",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-17T17:02:05.479949"
+    },
+    {
+      "english": "I want to buy a one-way ticket.",
+      "japanese": "片道のチケットを買いたいです。",
+      "transliteration": "Katamichi no chikketto o kaitai desu.",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-17T17:02:05.479949"
+    },
+    {
+      "english": "Where can I recheck my luggage?",
+      "japanese": "預け荷物の再チェックはどこですか。",
+      "transliteration": "Azuke nimotsu no sai chekku wa doko desu ka.",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-17T17:02:05.479949"
+    },
+    {
+      "english": "My baggage is missing, what now?",
+      "japanese": "荷物が見当たらないんですが、どうすればいいですか。",
+      "transliteration": "Nimotsu ga mientai taranai n desu ga, dou sureba ii desu ka.",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-17T17:02:05.479949"
+    },
+    {
+      "english": "I accept what you said.",
+      "japanese": "あなたの言葉を受け入れます。",
+      "transliteration": "Anata no kotoba o ukeiremasu.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-17T17:02:05.479949"
+    },
+    {
+      "english": "I forgive you, and that’s final.",
+      "japanese": "許すよ、それで終わりにしよう。",
+      "transliteration": "Yurusuyo, SORE de owarini shiyou.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-17T17:02:05.479949"
+    },
+    {
+      "english": "Let’s drop the anger, please.",
+      "japanese": "その怒りはやめよう。",
+      "transliteration": "Sono ikari wa yameyou.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-17T17:02:05.479949"
+    },
+    {
+      "english": "I won’t bring up your past mistake.",
+      "japanese": "過去の失敗は蒸し返さない。",
+      "transliteration": "Kako no shippai wa mushikaesanai.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-17T17:02:05.479949"
+    },
+    {
+      "english": "I’m ready to trust again.",
+      "japanese": "また信じてもいい？",
+      "transliteration": "Mata shinjite mo ii?",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-17T17:02:05.479949"
+    },
+    {
+      "english": "You can start fresh with me.",
+      "japanese": "これからは新しくやり直そう。",
+      "transliteration": "Korekara wa atarashiku yari-naosou.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-17T17:02:05.479949"
+    },
+    {
+      "english": "I forgive you, no explanations needed.",
+      "japanese": "許すから、説明はいらないよ。",
+      "transliteration": "Yurusu kara, setsumei wa iranai yo.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-17T17:02:05.479949"
     }
   ],
-  "last_updated": "2026-12-16T20:07:50.762704"
+  "last_updated": "2026-12-17T17:02:05.479949"
 }
