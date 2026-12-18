@@ -38141,7 +38141,399 @@
       "transliteration": "heya o SATTO katazukete, KIBUN ga karuku naru.",
       "category": "Daily Routine",
       "generated_at": "2026-12-18T16:34:52.820422"
+    },
+    {
+      "english": "I show up, no drama.",
+      "japanese": "ギクシャクせず、ちゃんと来る。",
+      "transliteration": "GIkuSHI KUZ u SEzu, CHAN to ku ru.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-18T22:52:23.014792"
+    },
+    {
+      "english": "I keep going, step by step.",
+      "japanese": "一歩ずつ進む、今日も。",
+      "transliteration": "IP po zu tsu susu mu, KYO u mo.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-18T22:52:23.014792"
+    },
+    {
+      "english": "I choose calm, then continue.",
+      "japanese": "焦らず、落ち着いて続ける。",
+      "transliteration": "A se ra zu, o CHI tsu i te TSUZ KE ru.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-18T22:52:23.014792"
+    },
+    {
+      "english": "No quitting, even when busy.",
+      "japanese": "忙しくても、投げない。",
+      "transliteration": "IS o ga shi ku te mo, NA GE NA I.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-18T22:52:23.014792"
+    },
+    {
+      "english": "I finish the small task first.",
+      "japanese": "まず小さいことを最後までやる。",
+      "transliteration": "MA zu chi i sa i koto o SA I go ma de ya ru.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-18T22:52:23.014792"
+    },
+    {
+      "english": "I can do it tired, too.",
+      "japanese": "疲れてても、やれる。",
+      "transliteration": "TSU KA re te te mo, YA re ru.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-18T22:52:23.014792"
+    },
+    {
+      "english": "I take the next right move.",
+      "japanese": "次の一手をちゃんと打つ。",
+      "transliteration": "TSU gi no HI t e o CHAN to u tsu.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-18T22:52:23.014792"
+    },
+    {
+      "english": "Hope is my private strength",
+      "japanese": "希望は私の内なる強さ",
+      "transliteration": "KIBOU wa watashi no uchi-naru tsuyosa",
+      "category": "Hope",
+      "generated_at": "2026-12-18T22:52:23.014792"
+    },
+    {
+      "english": "I choose hope, right now",
+      "japanese": "いま希望を選ぶよ",
+      "transliteration": "IMA kibou o erabu yo",
+      "category": "Hope",
+      "generated_at": "2026-12-18T22:52:23.014792"
+    },
+    {
+      "english": "Let hope meet you halfway",
+      "japanese": "希望で、あなたに歩み寄る",
+      "transliteration": "KIBOU de, anata ni ayumiyoru",
+      "category": "Hope",
+      "generated_at": "2026-12-18T22:52:23.014792"
+    },
+    {
+      "english": "My hope listens before speaking",
+      "japanese": "私の希望は話す前に聞く",
+      "transliteration": "WATASHI no kibou wa hanasu mae ni kiku",
+      "category": "Hope",
+      "generated_at": "2026-12-18T22:52:23.014792"
+    },
+    {
+      "english": "I hold hope for our team",
+      "japanese": "チームのために希望を持つ",
+      "transliteration": "CHIIMU no tame ni kibou o motsu",
+      "category": "Hope",
+      "generated_at": "2026-12-18T22:52:23.014792"
+    },
+    {
+      "english": "Hope says we can fix this",
+      "japanese": "希望は、これを直せるって言う",
+      "transliteration": "KIBOU wa, kore o naoseru tte iu",
+      "category": "Hope",
+      "generated_at": "2026-12-18T22:52:23.014792"
+    },
+    {
+      "english": "Hope keeps my phone from doom",
+      "japanese": "希望が、暗い考えを止める",
+      "transliteration": "KIBOU ga, kurai kangae o tomeru",
+      "category": "Hope",
+      "generated_at": "2026-12-18T22:52:23.014792"
+    },
+    {
+      "english": "Is the rain holding off?",
+      "japanese": "まだ雨は降りそうにないですか？",
+      "transliteration": "MADA ame wa furi-sou ni naidesu ka",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-18T22:52:23.014792"
+    },
+    {
+      "english": "The sky looks oddly gray.",
+      "japanese": "空がなんだか変に灰色だね。",
+      "transliteration": "SORA ga nanka hen ni haiiro da ne",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-18T22:52:23.014792"
+    },
+    {
+      "english": "How’s the visibility right now?",
+      "japanese": "今って視界はどんな感じ？",
+      "transliteration": "I TTE shikai wa donna kanji",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-18T22:52:23.014792"
+    },
+    {
+      "english": "Are we in for a storm?",
+      "japanese": "これから雷雨とか来るのかな？",
+      "transliteration": "KOREkara raiu toka kuru no kana",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-18T22:52:23.014792"
+    },
+    {
+      "english": "I think it’s about to drizzle.",
+      "japanese": "そろそろ小雨が降りそう。",
+      "transliteration": "SORO-soro shouu ga furi-sou",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-18T22:52:23.014792"
+    },
+    {
+      "english": "Does it feel windy near you?",
+      "japanese": "そっちは風強い？",
+      "transliteration": "SOcchi wa kaze tsuyoi",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-18T22:52:23.014792"
+    },
+    {
+      "english": "My hair’s getting frizzy.",
+      "japanese": "髪がパサついてきたね。",
+      "transliteration": "KAMI ga pAsatsu shite kita ne",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-18T22:52:23.014792"
+    },
+    {
+      "english": "Welcome, let s get things started",
+      "japanese": "いらっしゃい、いよいよ始めよう",
+      "transliteration": "irasshai, iyoiyo hajimeyou",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-18T22:52:23.014792"
+    },
+    {
+      "english": "I brought snacks, help yourself",
+      "japanese": "おつまみ持ってきたよ、どうぞ",
+      "transliteration": "otsumami mottekita yo, douzo",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-18T22:52:23.014792"
+    },
+    {
+      "english": "To love and laughter, cheers",
+      "japanese": "愛と笑いに乾杯",
+      "transliteration": "ai to warai ni kanpai",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-18T22:52:23.014792"
+    },
+    {
+      "english": "Where s the best spot to watch?",
+      "japanese": "いちばん見やすい場所どこだろう",
+      "transliteration": "ichiban miyasui basho doko darou",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-18T22:52:23.014792"
+    },
+    {
+      "english": "This song is our party anthem",
+      "japanese": "この曲、私たちのパーティーのテーマだね",
+      "transliteration": "kono kyoku, watashitachi no paatii no teema da ne",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-18T22:52:23.014792"
+    },
+    {
+      "english": "Party favors are so thoughtful, wow",
+      "japanese": "お土産、気が利いてるね、うれしい",
+      "transliteration": "omiyage, kiga kiiteru ne, ureshii",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-18T22:52:23.014792"
+    },
+    {
+      "english": "Did you save room for cake?",
+      "japanese": "ケーキ、食べる分は残してある",
+      "transliteration": "keeki, taberu bun wa nokoshite aru",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-18T22:52:23.014792"
+    },
+    {
+      "english": "I can talk, go ahead",
+      "japanese": "今話せます、どうぞ",
+      "transliteration": "IMA HANASEMASU, DOZO",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-18T22:52:23.014792"
+    },
+    {
+      "english": "Could you call after work?",
+      "japanese": "仕事のあとに電話してもらえますか",
+      "transliteration": "SHIGOTO no ATO ni denwa shite moraemasu ka",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-18T22:52:23.014792"
+    },
+    {
+      "english": "I message, you call later",
+      "japanese": "あとで電話するね、先にメッセージするよ",
+      "transliteration": "ATO de denwa suru ne, SAKI ni MESSEJI suru yo",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-18T22:52:23.014792"
+    },
+    {
+      "english": "What was that last text about?",
+      "japanese": "さっきのメッセージ、何のこと？",
+      "transliteration": "SAKKI no MESSEJI, NAN no KOTO?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-18T22:52:23.014792"
+    },
+    {
+      "english": "I’ll resend the details in a bit",
+      "japanese": "詳しくもう一回送りますね",
+      "transliteration": "KUASHIKU mou IKKAI okurimasu ne",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-18T22:52:23.014792"
+    },
+    {
+      "english": "I’m outside, can we reschedule?",
+      "japanese": "今外にいるんだ、予定を変えられる？",
+      "transliteration": "IMA soto ni IRU nda, YOTEI o KAERARERU?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-18T22:52:23.014792"
+    },
+    {
+      "english": "Call me back when you wake up",
+      "japanese": "起きたら折り返し電話して",
+      "transliteration": "OKITARA ORIKAESHI denwa shite",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-18T22:52:23.014792"
+    },
+    {
+      "english": "You make me want to try",
+      "japanese": "きみのせいで、いろいろ挑戦したくなる。",
+      "transliteration": "KIMI no sei de, IRORO koshin shita ku naru.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-18T22:52:23.014792"
+    },
+    {
+      "english": "Can I take you somewhere sweet?",
+      "japanese": "甘いもの好き？どこか連れていっていい？",
+      "transliteration": "AMAI mono zuki? DOKO ka tsurete itte ii?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-18T22:52:23.014792"
+    },
+    {
+      "english": "I’m looking forward to our date",
+      "japanese": "デート、ほんとに楽しみにしてる。",
+      "transliteration": "DEETO, HONTONI tanoshimi ni shiteru.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-18T22:52:23.014792"
+    },
+    {
+      "english": "Let’s make tonight a tradition",
+      "japanese": "今夜の感じ、またやろうね。",
+      "transliteration": "KONYA no kanji, mata yarou ne.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-18T22:52:23.014792"
+    },
+    {
+      "english": "I can’t stop thinking about you",
+      "japanese": "ずっときみのこと考えてる。",
+      "transliteration": "ZUTTO KIMI no koto kangaeteru.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-18T22:52:23.014792"
+    },
+    {
+      "english": "Come closer, I want to hear",
+      "japanese": "こっち来て、もっと話したい。",
+      "transliteration": "KOCCHI kite, MOTTOMO hanashitai.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-18T22:52:23.014792"
+    },
+    {
+      "english": "Your laugh is my favorite sound",
+      "japanese": "きみの笑い声、いちばん好き。",
+      "transliteration": "KIMI no waraigoe, ICHIBAN suki.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-18T22:52:23.014792"
+    },
+    {
+      "english": "Hi, I’m glad you’re here.",
+      "japanese": "こんにちは、来てくれてありがとう。",
+      "transliteration": "KONNICHIwa, KITEKURETE ARIGATOU.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-18T22:52:23.014792"
+    },
+    {
+      "english": "Thanks for getting together with me.",
+      "japanese": "一緒に会えてうれしいです。",
+      "transliteration": "ISSHO NI AETE URESHII DESU.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-18T22:52:23.014792"
+    },
+    {
+      "english": "Good to meet you, finally!",
+      "japanese": "やっと会えましたね。",
+      "transliteration": "YATTO AE MASHITA NE.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-18T22:52:23.014792"
+    },
+    {
+      "english": "Your message made my day, thanks.",
+      "japanese": "連絡してくれて、とても助かりました。",
+      "transliteration": "RENRAKU SHITE KURETE, TOTEMO TASUKARIMASHITA.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-18T22:52:23.014792"
+    },
+    {
+      "english": "Can we say hello properly first?",
+      "japanese": "まずはご挨拶からさせてください。",
+      "transliteration": "MAZU wa GO AISATSU KARA SASETE KUDASAI.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-18T22:52:23.014792"
+    },
+    {
+      "english": "I appreciate you taking the time.",
+      "japanese": "時間を作ってくださって、ありがとうございます。",
+      "transliteration": "JIKAN O TSUKUTTE KUDASATTE, ARIGATOU GOZAIMASU.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-18T22:52:23.014792"
+    },
+    {
+      "english": "How have you been lately, really?",
+      "japanese": "最近どうですか、ほんとうに。",
+      "transliteration": "SAIKIN DOU DESU KA, HONTOU NI.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-18T22:52:23.014792"
+    },
+    {
+      "english": "I notice my wins, even small ones",
+      "japanese": "小さな勝ちも、ちゃんと見つける",
+      "transliteration": "Chiisana kachi mo, chanto mitsukeru",
+      "category": "Positive Life",
+      "generated_at": "2026-12-18T22:52:23.014792"
+    },
+    {
+      "english": "I choose calm before I react",
+      "japanese": "反応する前に、落ち着きを選ぶ",
+      "transliteration": "Hanou suru mae ni, ochitsuki o erabu",
+      "category": "Positive Life",
+      "generated_at": "2026-12-18T22:52:23.014792"
+    },
+    {
+      "english": "I let my mind rest, not spiral",
+      "japanese": "考えすぎずに、心を休める",
+      "transliteration": "Kangaesugi zu ni, kokoro o yasumeru",
+      "category": "Positive Life",
+      "generated_at": "2026-12-18T22:52:23.014792"
+    },
+    {
+      "english": "I talk myself back to safety",
+      "japanese": "自分を安心できる方へ戻す",
+      "transliteration": "Jibun o anshin dekiru hou e modosu",
+      "category": "Positive Life",
+      "generated_at": "2026-12-18T22:52:23.014792"
+    },
+    {
+      "english": "Today, I do one thing fully",
+      "japanese": "今日は、一つのことに集中する",
+      "transliteration": "Kyou wa, hitotsu no koto ni shuusuu suru",
+      "category": "Positive Life",
+      "generated_at": "2026-12-18T22:52:23.014792"
+    },
+    {
+      "english": "I unclench my jaw and breathe",
+      "japanese": "あごの力を抜いて、呼吸する",
+      "transliteration": "Ago no chikara o nuite, kokyuu suru",
+      "category": "Positive Life",
+      "generated_at": "2026-12-18T22:52:23.014792"
+    },
+    {
+      "english": "I make room for surprise joy",
+      "japanese": "うれしい驚きが入る余白を作る",
+      "transliteration": "Ureshii odoro ki ga hairu yobaku o tsukuru",
+      "category": "Positive Life",
+      "generated_at": "2026-12-18T22:52:23.014792"
     }
   ],
-  "last_updated": "2026-12-18T16:34:52.820422"
+  "last_updated": "2026-12-18T22:52:23.014792"
 }
