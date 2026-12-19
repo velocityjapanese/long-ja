@@ -38533,7 +38533,399 @@
       "transliteration": "Ureshii odoro ki ga hairu yobaku o tsukuru",
       "category": "Positive Life",
       "generated_at": "2026-12-18T22:52:23.014792"
+    },
+    {
+      "english": "Ease into tasks, stay steady",
+      "japanese": "作業にゆっくり入って、落ち着いて進めよう。",
+      "transliteration": "SAgyou ni yukkuri haitte, ochitsuite susumeyou.",
+      "category": "Balance",
+      "generated_at": "2026-12-19T15:40:46.935567"
+    },
+    {
+      "english": "Balance effort with recovery time",
+      "japanese": "がんばる分だけ、ちゃんと休む時間も確保しよう。",
+      "transliteration": "Ganbaru bun dake, chanto yasumu jikan mo kakuhou shiyou.",
+      "category": "Balance",
+      "generated_at": "2026-12-19T15:40:46.935567"
+    },
+    {
+      "english": "Let your shoulders drop, then breathe",
+      "japanese": "肩の力を抜いて、それから深呼吸しよう。",
+      "transliteration": "Kata no chikara o nuite, sorekara shinkokyuu shiyou.",
+      "category": "Balance",
+      "generated_at": "2026-12-19T15:40:46.935567"
+    },
+    {
+      "english": "Sit tall, keep your spine happy",
+      "japanese": "背すじをまっすぐにして、気持ちいい姿勢を保とう。",
+      "transliteration": "Sesuji o massugu ni shite, kimochi ii shisei o tamochiyou.",
+      "category": "Balance",
+      "generated_at": "2026-12-19T15:40:46.935567"
+    },
+    {
+      "english": "Too much, pause. Too little, adjust",
+      "japanese": "やりすぎたら一回止めて、足りないなら少し足そう。",
+      "transliteration": "Yarisugita nara ikka tomete, tarinai nara sukoshi tasou.",
+      "category": "Balance",
+      "generated_at": "2026-12-19T15:40:46.935567"
+    },
+    {
+      "english": "Trade frantic scrolling for quiet minutes",
+      "japanese": "バタバタしたスクロールをやめて、静かな時間に戻そう。",
+      "transliteration": "Batabata shita sukurooru o yamete, shizukana jikan ni modosou.",
+      "category": "Balance",
+      "generated_at": "2026-12-19T15:40:46.935567"
+    },
+    {
+      "english": "Balance speed with clarity",
+      "japanese": "急いでも、要点がはっきり伝わる速さにしよう。",
+      "transliteration": "Isoide mo, youten ga hakkiri tsutawaru hayasani shiyou.",
+      "category": "Balance",
+      "generated_at": "2026-12-19T15:40:46.935567"
+    },
+    {
+      "english": "I saved you a seat, go ahead.",
+      "japanese": "席、用意しておいたよ、どうぞ。",
+      "transliteration": "SEKI, youi shite oita yo, douzo.",
+      "category": "Kindness",
+      "generated_at": "2026-12-19T15:40:46.935567"
+    },
+    {
+      "english": "No worries, I’ve got the timing.",
+      "japanese": "大丈夫、タイミングは私が見るね。",
+      "transliteration": "DAIJOUBU, TAIMINGU wa watashi ga miru ne.",
+      "category": "Kindness",
+      "generated_at": "2026-12-19T15:40:46.935567"
+    },
+    {
+      "english": "Want a quick breather? I’m here.",
+      "japanese": "ちょっと休む？ここにいるよ。",
+      "transliteration": "CHOTTO yasumu? KOKO ni iru yo.",
+      "category": "Kindness",
+      "generated_at": "2026-12-19T15:40:46.935567"
+    },
+    {
+      "english": "I’ll handle it, you just relax.",
+      "japanese": "私がやるから、あなたは休んでて。",
+      "transliteration": "WATASHI ga yaru kara, ANATA wa yasundete.",
+      "category": "Kindness",
+      "generated_at": "2026-12-19T15:40:46.935567"
+    },
+    {
+      "english": "I can drive, you rest your eyes.",
+      "japanese": "運転するよ、目を休ませて。",
+      "transliteration": "UNTEN suru yo, ME wo yasamasete.",
+      "category": "Kindness",
+      "generated_at": "2026-12-19T15:40:46.935567"
+    },
+    {
+      "english": "I won’t rush you, really.",
+      "japanese": "急かしたりしないよ、ほんとに。",
+      "transliteration": "ISEKASHTARInai yo, HON TON ni.",
+      "category": "Kindness",
+      "generated_at": "2026-12-19T15:40:46.935567"
+    },
+    {
+      "english": "Tell me what you need most.",
+      "japanese": "いちばんほしいの、何？教えて。",
+      "transliteration": "ICHI BAN hoshii no, NA N? oshiete.",
+      "category": "Kindness",
+      "generated_at": "2026-12-19T15:40:46.935567"
+    },
+    {
+      "english": "At weddings, we wait for blessings",
+      "japanese": "結婚式では祝福を受けるまで待ちます。",
+      "transliteration": "Kekkonshiki de wa shukufuku o uke ru made machimasu.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-19T15:40:46.935567"
+    },
+    {
+      "english": "We clap twice at shrine prayers",
+      "japanese": "神社ではお参りの前に二度手をたたきます。",
+      "transliteration": "Jinjya de wa omairi no mae ni nido te o tatakimasu.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-19T15:40:46.935567"
+    },
+    {
+      "english": "During Setsubun, we scatter beans loudly",
+      "japanese": "節分には豆をまいて、鬼は外と言います。",
+      "transliteration": "Setsubun ni wa mame o maite, oni wa soto to iimasu.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-19T15:40:46.935567"
+    },
+    {
+      "english": "On New Year, we watch the first sunrise",
+      "japanese": "元旦は初日の出を見に行きます。",
+      "transliteration": "Gantan wa hatsuhi no de o mi ni ikimasu.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-19T15:40:46.935567"
+    },
+    {
+      "english": "We wrap food neatly in furoshiki",
+      "japanese": "風呂敷で包むと、気持ちがきちんと伝わります。",
+      "transliteration": "Furoshiki de tsutsumu to, kimochi ga kichin to tsutawari masu.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-19T15:40:46.935567"
+    },
+    {
+      "english": "Every year we hang a new shimenawa",
+      "japanese": "門には新しいしめ縄をかけます。",
+      "transliteration": "Kado ni wa atarashii shimenawa o kake masu.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-19T15:40:46.935567"
+    },
+    {
+      "english": "At Obon, we welcome spirits home",
+      "japanese": "お盆には、お精霊さんを家に迎えます。",
+      "transliteration": "Obon ni wa, oseirei san o ie ni mukaemasu.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-19T15:40:46.935567"
+    },
+    {
+      "english": "Text me when you’re feeling low.",
+      "japanese": "しんどいときは、連絡してね。",
+      "transliteration": "Shindoi toki wa, RENRAKU shite ne.",
+      "category": "Friendship",
+      "generated_at": "2026-12-19T15:40:46.935567"
+    },
+    {
+      "english": "No advice unless you ask.",
+      "japanese": "聞いてくれない限り、アドバイスしないよ。",
+      "transliteration": "Kiite kurenai kagiri, ADOBAISU shinai yo.",
+      "category": "Friendship",
+      "generated_at": "2026-12-19T15:40:46.935567"
+    },
+    {
+      "english": "I’m in your corner, always.",
+      "japanese": "いつだって味方だよ。",
+      "transliteration": "Itsudatte MIKATA da yo.",
+      "category": "Friendship",
+      "generated_at": "2026-12-19T15:40:46.935567"
+    },
+    {
+      "english": "Want company while you run errands?",
+      "japanese": "用事の間、一緒にいてもいい？",
+      "transliteration": "Youji no aida, ISSHO ni ite mo ii?",
+      "category": "Friendship",
+      "generated_at": "2026-12-19T15:40:46.935567"
+    },
+    {
+      "english": "I’ll call, even if it’s brief.",
+      "japanese": "短くても、電話するね。",
+      "transliteration": "Mijikukute mo, DENWA suru ne.",
+      "category": "Friendship",
+      "generated_at": "2026-12-19T15:40:46.935567"
+    },
+    {
+      "english": "We’ll fix it step by step.",
+      "japanese": "一歩ずつ、いっしょに考えよう。",
+      "transliteration": "Ippozutsu, isSHO ni KANGAEyou.",
+      "category": "Friendship",
+      "generated_at": "2026-12-19T15:40:46.935567"
+    },
+    {
+      "english": "Let me know if you need help.",
+      "japanese": "手伝ってほしいなら、言ってね。",
+      "transliteration": "Tetsudatte hoshii nara, Itt e ne.",
+      "category": "Friendship",
+      "generated_at": "2026-12-19T15:40:46.935567"
+    },
+    {
+      "english": "Is there a hot spring on site?",
+      "japanese": "館内に温泉はありますか。",
+      "transliteration": "KANNai ni ONsen wa arimasu ka.",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-19T15:40:46.935567"
+    },
+    {
+      "english": "Can I request a higher floor?",
+      "japanese": "上の階にしてもらえますか。",
+      "transliteration": "Ue no kai ni shite moraemasu ka.",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-19T15:40:46.935567"
+    },
+    {
+      "english": "How late is the front desk open?",
+      "japanese": "フロントは何時まで営業していますか。",
+      "transliteration": "FURONto wa nanji made Eigyoo shite imasu ka.",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-19T15:40:46.935567"
+    },
+    {
+      "english": "Is there an onsen robe available?",
+      "japanese": "お風呂の浴衣はありますか。",
+      "transliteration": "Ofuro no YUKATA wa arimasu ka.",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-19T15:40:46.935567"
+    },
+    {
+      "english": "Do you have laundry detergent to borrow?",
+      "japanese": "洗剤は借りられますか。",
+      "transliteration": "SENzai wa kariremasu ka.",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-19T15:40:46.935567"
+    },
+    {
+      "english": "Can I rent a hair dryer here?",
+      "japanese": "ドライヤーは借りられますか。",
+      "transliteration": "DORAiyah- wa kariremasu ka.",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-19T15:40:46.935567"
+    },
+    {
+      "english": "Do rooms have blackout curtains?",
+      "japanese": "部屋は遮光カーテンありますか。",
+      "transliteration": "HEya wa Shakkoo KAaten arimasu ka.",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-19T15:40:46.935567"
+    },
+    {
+      "english": "How do I stop bank fees?",
+      "japanese": "この銀行手数料は止められますか。",
+      "transliteration": "kono ginkō tesūryō wa tomeraremasu ka",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-19T15:40:46.935567"
+    },
+    {
+      "english": "Can I change my debit card PIN?",
+      "japanese": "デビットカードの暗証番号を変更できますか。",
+      "transliteration": "debitto kādo no anshō bangō o henkō dekimasu ka",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-19T15:40:46.935567"
+    },
+    {
+      "english": "I want to avoid cash withdrawal limits.",
+      "japanese": "現金の引き出し限度額は上げられますか。",
+      "transliteration": "genkin no hikidashi gendo gaku wa ageraremasu ka",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-19T15:40:46.935567"
+    },
+    {
+      "english": "Is there a fee for incoming transfers?",
+      "japanese": "入金の振り込みにも手数料はかかりますか。",
+      "transliteration": "nyūkin no furikomi ni mo tesūryō wa kakarimasu ka",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-19T15:40:46.935567"
+    },
+    {
+      "english": "My card was declined, why?",
+      "japanese": "カードが使えなかったんですが、原因は何ですか。",
+      "transliteration": "kādo ga tsukaenakattan desu ga, gen'in wa nan desu ka",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-19T15:40:46.935567"
+    },
+    {
+      "english": "Can I set alerts for low balance?",
+      "japanese": "残高が少ないとき通知を出せますか。",
+      "transliteration": "zandaka ga sukunai toki tsūchi o dashimasu ka",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-19T15:40:46.935567"
+    },
+    {
+      "english": "Do you offer student banking?",
+      "japanese": "学生向けの口座はありますか。",
+      "transliteration": "gakusei muke no kōza wa arimasu ka",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-19T15:40:46.935567"
+    },
+    {
+      "english": "I’m here about my prescription renewal",
+      "japanese": "処方せんの更新について来ました",
+      "transliteration": "ShOHO-sen no kOshin ni tsuite kI-mashita",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-19T15:40:46.935567"
+    },
+    {
+      "english": "My doctor changed the dose last week",
+      "japanese": "先週、先生が用量を変えました",
+      "transliteration": "Sen shuu, sensei ga yOryou o kaemashita",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-19T15:40:46.935567"
+    },
+    {
+      "english": "Is this medicine okay with alcohol?",
+      "japanese": "この薬はお酒と一緒でも大丈夫ですか",
+      "transliteration": "Kono kusuri wa osake to issho de mo daijoubu desu ka",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-19T15:40:46.935567"
+    },
+    {
+      "english": "Can you explain the label directions?",
+      "japanese": "薬のラベルの見方を教えてください",
+      "transliteration": "Kusuri no raberu no mi-kata o oshiete kudasai",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-19T15:40:46.935567"
+    },
+    {
+      "english": "Do I take it in the morning?",
+      "japanese": "朝は何時ごろ飲めばいいですか",
+      "transliteration": "Asa wa nanji goro nomeba ii desu ka",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-19T15:40:46.935567"
+    },
+    {
+      "english": "I need to confirm the strength",
+      "japanese": "薬の強さが合っているか確認したいです",
+      "transliteration": "Kusuri no tsuyosa ga atte iru ka kakunin shitai desu",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-19T15:40:46.935567"
+    },
+    {
+      "english": "What’s the purpose of this medication?",
+      "japanese": "この薬は何のために使いますか",
+      "transliteration": "Kono kusuri wa nan no tame ni tsukaimasu ka",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-19T15:40:46.935567"
+    },
+    {
+      "english": "How do I get to this bus stop?",
+      "japanese": "このバス停まで、どう行けばいいですか。",
+      "transliteration": "KONO basu tei made, dOU ikeba ii desu ka.",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-19T15:40:46.935567"
+    },
+    {
+      "english": "Is there a safe way to cross?",
+      "japanese": "安全に渡れる道はありますか。",
+      "transliteration": "ANZEN ni wa terareru michi wa arimasu ka.",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-19T15:40:46.935567"
+    },
+    {
+      "english": "Can you point me to the station?",
+      "japanese": "駅まで、指さしてもらえますか。",
+      "transliteration": "Eki made, yubi sASHi te morae masu ka.",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-19T15:40:46.935567"
+    },
+    {
+      "english": "What’s the quickest route from here?",
+      "japanese": "ここから一番早い道はどれですか。",
+      "transliteration": "KOKO kara ICHIBAN haya i michi wa dore desu ka.",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-19T15:40:46.935567"
+    },
+    {
+      "english": "Should I take the first street?",
+      "japanese": "いちばん最初の通りを曲がりますか。",
+      "transliteration": "ICHIBAN saisho no dOri o magarimasu ka.",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-19T15:40:46.935567"
+    },
+    {
+      "english": "Where is the nearest parking lot?",
+      "japanese": "いちばん近い駐車場はどこですか。",
+      "transliteration": "ICHIBAN chikai chuusha-jou wa doko desu ka.",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-19T15:40:46.935567"
+    },
+    {
+      "english": "Can I walk and avoid highways?",
+      "japanese": "高速は避けて歩けますか。",
+      "transliteration": "KOU soku wa sakete arukemasu ka.",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-19T15:40:46.935567"
     }
   ],
-  "last_updated": "2026-12-18T22:52:23.014792"
+  "last_updated": "2026-12-19T15:40:46.935567"
 }
