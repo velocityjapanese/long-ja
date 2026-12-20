@@ -38925,7 +38925,399 @@
       "transliteration": "KOU soku wa sakete arukemasu ka.",
       "category": "Asking for Directions",
       "generated_at": "2026-12-19T15:40:46.935567"
+    },
+    {
+      "english": "Use what you notice right away.",
+      "japanese": "気づいたことをすぐ使う。",
+      "transliteration": "KiZU ki ta ko to o su gu tsu ka u.",
+      "category": "Creativity",
+      "generated_at": "2026-12-20T15:56:14.720549"
+    },
+    {
+      "english": "Steal a structure, then change the story.",
+      "japanese": "型だけ借りて、話を変える。",
+      "transliteration": "Ka ta da ke ka ri te, ha na shi o kae ru.",
+      "category": "Creativity",
+      "generated_at": "2026-12-20T15:56:14.720549"
+    },
+    {
+      "english": "Make a list of three wild ideas.",
+      "japanese": "とにかく奇想天外を三つ書く。",
+      "transliteration": "To ni ka ku ki SO ten gai o mi tsu ka ku.",
+      "category": "Creativity",
+      "generated_at": "2026-12-20T15:56:14.720549"
+    },
+    {
+      "english": "Explain your idea like it is obvious.",
+      "japanese": "当たり前みたいに、アイデアを説明する。",
+      "transliteration": "AtA ri ma e mi tai ni, A i de a o se tsu me i su ru.",
+      "category": "Creativity",
+      "generated_at": "2026-12-20T15:56:14.720549"
+    },
+    {
+      "english": "Try reverse thinking, for ten minutes.",
+      "japanese": "逆から考えてみよう、十分だけ。",
+      "transliteration": "Sa ka ra ka N ga e mi you, ju pP uN da ke.",
+      "category": "Creativity",
+      "generated_at": "2026-12-20T15:56:14.720549"
+    },
+    {
+      "english": "Give yourself one weird rule.",
+      "japanese": "ひとつ変なルールを決める。",
+      "transliteration": "Hi to tsu he N na ru-ru-ru o ki me ru.",
+      "category": "Creativity",
+      "generated_at": "2026-12-20T15:56:14.720549"
+    },
+    {
+      "english": "Sketch by describing shapes, not details.",
+      "japanese": "細部じゃなくて、形を描写する。",
+      "transliteration": "Sai bu ja na ku te, ka ta chi o byo u-sho su ru.",
+      "category": "Creativity",
+      "generated_at": "2026-12-20T15:56:14.720549"
+    },
+    {
+      "english": "Breathe, then make the call",
+      "japanese": "深呼吸して、電話してみよう",
+      "transliteration": "shinkokyuu shite, denwa shite miyou",
+      "category": "Courage",
+      "generated_at": "2026-12-20T15:56:14.720549"
+    },
+    {
+      "english": "Stand up, even in silence",
+      "japanese": "黙ってても、立ち上がる勇気を出す",
+      "transliteration": "damatte temo, tachiagaru yuuki o dasu",
+      "category": "Courage",
+      "generated_at": "2026-12-20T15:56:14.720549"
+    },
+    {
+      "english": "Ask for help, no apology",
+      "japanese": "助けてください, ごめんなくてもいい",
+      "transliteration": "tasukete kudasai, gomen nakute mo ii",
+      "category": "Courage",
+      "generated_at": "2026-12-20T15:56:14.720549"
+    },
+    {
+      "english": "Leave the room, not the moment",
+      "japanese": "場を離れてもいい, その瞬間は逃げない",
+      "transliteration": "ba o hanarete mo ii, sono shunkan wa nigenai",
+      "category": "Courage",
+      "generated_at": "2026-12-20T15:56:14.720549"
+    },
+    {
+      "english": "Do it scared, but on time",
+      "japanese": "怖くても、時間どおりにやる",
+      "transliteration": "kowakute mo, jikan doori ni yaru",
+      "category": "Courage",
+      "generated_at": "2026-12-20T15:56:14.720549"
+    },
+    {
+      "english": "Say what you need, clearly",
+      "japanese": "必要なことを、はっきり言う",
+      "transliteration": "hitsuyou na koto o, hakkiri iu",
+      "category": "Courage",
+      "generated_at": "2026-12-20T15:56:14.720549"
+    },
+    {
+      "english": "Set your pace, start small today",
+      "japanese": "今日も小さく始めていい, 自分のペースで",
+      "transliteration": "kyou mo chiisaku hajimete ii, jibun no peesu de",
+      "category": "Courage",
+      "generated_at": "2026-12-20T15:56:14.720549"
+    },
+    {
+      "english": "Switch to tiny daily challenges",
+      "japanese": "毎日、小さなチャレンジに変える",
+      "transliteration": "MAI NICHI, chiisa na CHARENJI ni KAERU",
+      "category": "Growth",
+      "generated_at": "2026-12-20T15:56:14.720549"
+    },
+    {
+      "english": "Ask, then listen without planning",
+      "japanese": "質問したら、答えを考えずに聞く",
+      "transliteration": "SHITSUMON SHITARA, kotae wo KANGA E ZU ni KIKU",
+      "category": "Growth",
+      "generated_at": "2026-12-20T15:56:14.720549"
+    },
+    {
+      "english": "Warm up with one useful phrase",
+      "japanese": "役に立つ一文でウォームアップする",
+      "transliteration": "YAKU ni TATSU ICHIBUN de WOORUMUAPPU suru",
+      "category": "Growth",
+      "generated_at": "2026-12-20T15:56:14.720549"
+    },
+    {
+      "english": "Keep a growth journal, one line",
+      "japanese": "成長メモに、今日の一行を書く",
+      "transliteration": "SEICHO MEMO ni, KYO U no IKKOU kaku",
+      "category": "Growth",
+      "generated_at": "2026-12-20T15:56:14.720549"
+    },
+    {
+      "english": "Review mistakes, then forgive yourself",
+      "japanese": "ミスを見直して、それで自分を許す",
+      "transliteration": "MISU wo MIN AOSHI TE, sore de JIBUN wo YURUSU",
+      "category": "Growth",
+      "generated_at": "2026-12-20T15:56:14.720549"
+    },
+    {
+      "english": "Choose one habit to practice daily",
+      "japanese": "毎日続ける習慣を一つ選ぶ",
+      "transliteration": "MAI NICHI TSUZUKERU SHUUKAN wo HITOTSU ERABU",
+      "category": "Growth",
+      "generated_at": "2026-12-20T15:56:14.720549"
+    },
+    {
+      "english": "Speak up, even if it’s messy",
+      "japanese": "たとえぐちゃぐちゃでも、まず話してみる",
+      "transliteration": "TATOE GUCHYA GUCHYA demo, MAZU HANASHITE miru",
+      "category": "Growth",
+      "generated_at": "2026-12-20T15:56:14.720549"
+    },
+    {
+      "english": "I agree, and here’s the reason.",
+      "japanese": "同意だよ、理由はね。",
+      "transliteration": "doui DAYO, riyuu wa ne.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-20T15:56:14.720549"
+    },
+    {
+      "english": "Count me in, I’m for it.",
+      "japanese": "賛成だよ、その意見に乗る。",
+      "transliteration": "sanseI DAYO, sono iken ni noru.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-20T15:56:14.720549"
+    },
+    {
+      "english": "I’m with you on the direction.",
+      "japanese": "方向性は、あなたと一緒だよ。",
+      "transliteration": "houkou-sei wa, anata to issho da yo.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-20T15:56:14.720549"
+    },
+    {
+      "english": "That’s exactly what I was thinking.",
+      "japanese": "それ、まさに今そう思ってた。",
+      "transliteration": "sore, MASANI ima sou omotteta.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-20T15:56:14.720549"
+    },
+    {
+      "english": "I disagree, but I get your point.",
+      "japanese": "反対だけど、言いたいことはわかる。",
+      "transliteration": "hantai da kedo, iitai koto wa wakaru.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-20T15:56:14.720549"
+    },
+    {
+      "english": "Not for me, I’m against it.",
+      "japanese": "それは違うよ、私は反対。",
+      "transliteration": "sore wa chigau yo, watashi wa hantai.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-20T15:56:14.720549"
+    },
+    {
+      "english": "I’m sold on it, let’s proceed.",
+      "japanese": "それでいいと思う、進めよう。",
+      "transliteration": "sore de ii to omou, susumeyou.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-20T15:56:14.720549"
+    },
+    {
+      "english": "Do you have a moment now?",
+      "japanese": "今、少しお時間ありますか。",
+      "transliteration": "ima sukoshi otazugumi arimasu ka",
+      "category": "Work & Office",
+      "generated_at": "2026-12-20T15:56:14.720549"
+    },
+    {
+      "english": "I’ll be in the lobby soon.",
+      "japanese": "もうすぐロビーにいます。",
+      "transliteration": "mou sugu robooni imasu",
+      "category": "Work & Office",
+      "generated_at": "2026-12-20T15:56:14.720549"
+    },
+    {
+      "english": "Can we lock the meeting start?",
+      "japanese": "会議の開始時刻、確定してもいいですか。",
+      "transliteration": "kaigi no kaishi jikoku kakutei shite mo ii desu ka",
+      "category": "Work & Office",
+      "generated_at": "2026-12-20T15:56:14.720549"
+    },
+    {
+      "english": "Who handles HR for this?",
+      "japanese": "これの人事は誰が担当ですか。",
+      "transliteration": "kore no jinji wa dare ga tantou desu ka",
+      "category": "Work & Office",
+      "generated_at": "2026-12-20T15:56:14.720549"
+    },
+    {
+      "english": "I need your help with permissions.",
+      "japanese": "権限のことで、手伝ってもらえますか。",
+      "transliteration": "kengen no koto de tetsudatte moraemasu ka",
+      "category": "Work & Office",
+      "generated_at": "2026-12-20T15:56:14.720549"
+    },
+    {
+      "english": "Please move this to tomorrow.",
+      "japanese": "これ、明日に回してもらえますか。",
+      "transliteration": "kore ashita ni mawashite moraemasu ka",
+      "category": "Work & Office",
+      "generated_at": "2026-12-20T15:56:14.720549"
+    },
+    {
+      "english": "Can I get the latest file?",
+      "japanese": "最新のファイルをください。",
+      "transliteration": "saishin no fairu o kudasai",
+      "category": "Work & Office",
+      "generated_at": "2026-12-20T15:56:14.720549"
+    },
+    {
+      "english": "I speak clearly, even nervous.",
+      "japanese": "緊張してても、はっきり言う。",
+      "transliteration": "KINCHŌ shite mo, HAKKIRI iu.",
+      "category": "Strength",
+      "generated_at": "2026-12-20T15:56:14.720549"
+    },
+    {
+      "english": "My no is a complete answer.",
+      "japanese": "断るのは、それで十分だ。",
+      "transliteration": "KOTOWARU no wa, SORE de jūbun da.",
+      "category": "Strength",
+      "generated_at": "2026-12-20T15:56:14.720549"
+    },
+    {
+      "english": "I rest, then re-focus.",
+      "japanese": "休んでから、もう一度集中する。",
+      "transliteration": "YASUNDE kara, mō ichido SHŪCHŪ suru.",
+      "category": "Strength",
+      "generated_at": "2026-12-20T15:56:14.720549"
+    },
+    {
+      "english": "I stay kind, not compliant.",
+      "japanese": "やさしくても、迎合はしない。",
+      "transliteration": "YASASHIKUTE mo, GEIGŌ wa shinai.",
+      "category": "Strength",
+      "generated_at": "2026-12-20T15:56:14.720549"
+    },
+    {
+      "english": "I keep moving, even slowly.",
+      "japanese": "ゆっくりでもいいから、動き続ける。",
+      "transliteration": "YUKKURI demo ii kara, UGIKI tsuzukeru.",
+      "category": "Strength",
+      "generated_at": "2026-12-20T15:56:14.720549"
+    },
+    {
+      "english": "I choose calm over control.",
+      "japanese": "コントロールより、落ち着きを選ぶ。",
+      "transliteration": "KONTORŌRU yori, OCHITSUKI o erabu.",
+      "category": "Strength",
+      "generated_at": "2026-12-20T15:56:14.720549"
+    },
+    {
+      "english": "I protect my boundaries with love.",
+      "japanese": "やさしさを守るために、境界線を引く。",
+      "transliteration": "YASASHISA o mamoru tame ni, KYŌKAI sen o hiku.",
+      "category": "Strength",
+      "generated_at": "2026-12-20T15:56:14.720549"
+    },
+    {
+      "english": "A surprise joke makes my day.",
+      "japanese": "思わぬ冗談が、私の一日を明るくする。",
+      "transliteration": "omo-nu DAN-jou ga, wa-ta-shi no I-chi-nichi o a-ka-ku su-ru.",
+      "category": "Joy",
+      "generated_at": "2026-12-20T15:56:14.720549"
+    },
+    {
+      "english": "That compliment in the hallway stayed.",
+      "japanese": "廊下での褒め言葉が、ずっと残ってる。",
+      "transliteration": "RO-u-ka de no HO-me KO-to-ba ga, zutto NO-tte-ru.",
+      "category": "Joy",
+      "generated_at": "2026-12-20T15:56:14.720549"
+    },
+    {
+      "english": "I laughed so hard, I forgot stress.",
+      "japanese": "笑いすぎて、ストレスを忘れちゃった。",
+      "transliteration": "wa-ra-i su-gi-te, SU-to-re-su o WA-su-re chat-ta.",
+      "category": "Joy",
+      "generated_at": "2026-12-20T15:56:14.720549"
+    },
+    {
+      "english": "Finding money on the street felt lucky.",
+      "japanese": "道でお金を見つけて、ついてるって思った。",
+      "transliteration": "mi-chi de o-KI-n o mi-tsu-ke-te, TSu-i te-ru tte O-mo-at-ta.",
+      "category": "Joy",
+      "generated_at": "2026-12-20T15:56:14.720549"
+    },
+    {
+      "english": "The kettle whistling sounds like welcome.",
+      "japanese": "お湯が沸くピッ、あれって帰ってきた合図みたい。",
+      "transliteration": "o-yu ga wa-ku PI, a-re tte ka-e-tte ki-ta ai-zu mi-ta-i.",
+      "category": "Joy",
+      "generated_at": "2026-12-20T15:56:14.720549"
+    },
+    {
+      "english": "I love when coffee hits at the right time.",
+      "japanese": "ちょうどいいタイミングでコーヒーが来ると、うれしい。",
+      "transliteration": "cho-u-do i-i TA-i-mi-ngu de KO-o-hi-i ga ku-ru to, u-re-shii.",
+      "category": "Joy",
+      "generated_at": "2026-12-20T15:56:14.720549"
+    },
+    {
+      "english": "My playlist starts, and my shoulders drop.",
+      "japanese": "曲が始まると、肩の力がふっと抜ける。",
+      "transliteration": "kyoku ga HA-ji-ma-ru to, ka-ta no chi-ka-ra ga FUtto nu-ke-ru.",
+      "category": "Joy",
+      "generated_at": "2026-12-20T15:56:14.720549"
+    },
+    {
+      "english": "I feel lonely even with people.",
+      "japanese": "人がいても、なんだか寂しいです。",
+      "transliteration": "Hito ga ite mo, nandaka SABISHII desu.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-20T15:56:14.720549"
+    },
+    {
+      "english": "I’m relieved, honestly, it’s over.",
+      "japanese": "正直、終わってほっとしています。",
+      "transliteration": "Shōjiki, owatte HOTTO shite imasu.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-20T15:56:14.720549"
+    },
+    {
+      "english": "That made me feel hopeful again.",
+      "japanese": "それで、また希望が湧きました。",
+      "transliteration": "Sore de, mata KIBŌ ga waKimashita.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-20T15:56:14.720549"
+    },
+    {
+      "english": "I can’t shake this nervousness.",
+      "japanese": "このソワソワした不安が抜けません。",
+      "transliteration": "Kono sowasowa shita fuan ga nUKEmasen.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-20T15:56:14.720549"
+    },
+    {
+      "english": "I feel jealous when you succeed.",
+      "japanese": "あなたがうまくいくと、少しだけ妬いちゃいます。",
+      "transliteration": "Anata ga umaku iku to, sukoshi dake NECHIACHAIMASU.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-20T15:56:14.720549"
+    },
+    {
+      "english": "I’m proud, but I’m still learning.",
+      "japanese": "誇らしい気持ちはあるけど、まだ学んでます。",
+      "transliteration": "Hogorashii kimochi wa aru kedo, mada manande imasu.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-20T15:56:14.720549"
+    },
+    {
+      "english": "I feel stubborn about this decision.",
+      "japanese": "この決断には、ちょっと意地があります。",
+      "transliteration": "Kono ketsudan ni wa, chotto IJI ga arimasu.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-20T15:56:14.720549"
     }
   ],
-  "last_updated": "2026-12-19T15:40:46.935567"
+  "last_updated": "2026-12-20T15:56:14.720549"
 }
