@@ -39317,7 +39317,399 @@
       "transliteration": "Kono ketsudan ni wa, chotto IJI ga arimasu.",
       "category": "Feelings & Emotions",
       "generated_at": "2026-12-20T15:56:14.720549"
+    },
+    {
+      "english": "Your love makes me feel brave",
+      "japanese": "あなたの愛が私を勇気づける",
+      "transliteration": "anata no ai ga watashi o yuuki zukeru",
+      "category": "Love",
+      "generated_at": "2026-12-21T20:01:53.276856"
+    },
+    {
+      "english": "I want us to grow together",
+      "japanese": "一緒にちゃんと育っていきたい",
+      "transliteration": "issho ni chanto sodatte ikitai",
+      "category": "Love",
+      "generated_at": "2026-12-21T20:01:53.276856"
+    },
+    {
+      "english": "Thank you for loving me anyway",
+      "japanese": "どんな私でも愛してくれてありがとう",
+      "transliteration": "donna watashi demo aishite kurete arigatou",
+      "category": "Love",
+      "generated_at": "2026-12-21T20:01:53.276856"
+    },
+    {
+      "english": "I choose honesty with your love",
+      "japanese": "あなたへの愛には、正直がいちばん大事",
+      "transliteration": "anata e no ai ni wa, shoujiki ga ichiban daiji",
+      "category": "Love",
+      "generated_at": "2026-12-21T20:01:53.276856"
+    },
+    {
+      "english": "Hold me when my day breaks",
+      "japanese": "つらい一日が終わったら、ぎゅっとして",
+      "transliteration": "tsurai ichinichi ga owattara, gyutto shite",
+      "category": "Love",
+      "generated_at": "2026-12-21T20:01:53.276856"
+    },
+    {
+      "english": "You make my silence feel safe",
+      "japanese": "あなたは沈黙さえ安心にしてくれる",
+      "transliteration": "anata wa chinmoku sae anshin ni shite kureru",
+      "category": "Love",
+      "generated_at": "2026-12-21T20:01:53.276856"
+    },
+    {
+      "english": "I love how you forgive fast",
+      "japanese": "あなたがすぐ許してくれるのが好き",
+      "transliteration": "anata ga sugu yuru shite kureru no ga suki",
+      "category": "Love",
+      "generated_at": "2026-12-21T20:01:53.276856"
+    },
+    {
+      "english": "Where do I tap in?",
+      "japanese": "どこでタッチしますか。",
+      "transliteration": "doko de tacCHI shimasu ka",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-21T20:01:53.276856"
+    },
+    {
+      "english": "Is this bus wheelchair accessible?",
+      "japanese": "このバスは車いすで乗れますか。",
+      "transliteration": "kono basu wa kurai su de noremasu ka",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-21T20:01:53.276856"
+    },
+    {
+      "english": "Do buses run late tonight?",
+      "japanese": "今夜、バスは遅くまで動きますか。",
+      "transliteration": "kon'ya, basu wa osoku made ugokimasu ka",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-21T20:01:53.276856"
+    },
+    {
+      "english": "How late is the last train?",
+      "japanese": "最終電車は何時ですか。",
+      "transliteration": "saishuu densha wa nanji desu ka",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-21T20:01:53.276856"
+    },
+    {
+      "english": "Can I use my phone ticket?",
+      "japanese": "スマホのチケットで乗れますか。",
+      "transliteration": "sumaho no chiketto de noremasu ka",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-21T20:01:53.276856"
+    },
+    {
+      "english": "Do you have multilingual help?",
+      "japanese": "英語で案内はありますか。",
+      "transliteration": "eigo de annai wa arimasu ka",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-21T20:01:53.276856"
+    },
+    {
+      "english": "Where is the ticket refund counter?",
+      "japanese": "払い戻しはどこでできますか。",
+      "transliteration": "haraimodoshi wa doko de dekimasu ka",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-21T20:01:53.276856"
+    },
+    {
+      "english": "Notice your jaw loosening",
+      "japanese": "あごの力が抜けるのを感じて",
+      "transliteration": "ago no chikara ga nukeru no o kanjite",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-21T20:01:53.276856"
+    },
+    {
+      "english": "Let your breath be quiet",
+      "japanese": "呼吸を静かにしてみましょう",
+      "transliteration": "kokyū o shizuka ni shite mimashō",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-21T20:01:53.276856"
+    },
+    {
+      "english": "Count ten slow breaths",
+      "japanese": "ゆっくり息を数えて、十までいきましょう",
+      "transliteration": "yukkuri iki o kazoe te, jū made ikimashō",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-21T20:01:53.276856"
+    },
+    {
+      "english": "Exhale, then soften your shoulders",
+      "japanese": "吐いたあとで、肩の力をゆるめて",
+      "transliteration": "hakuita ato de, kata no chikara o yurumete",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-21T20:01:53.276856"
+    },
+    {
+      "english": "Feel your heartbeat in your chest",
+      "japanese": "胸の中で鼓動を感じて",
+      "transliteration": "mune no naka de kodō o kanjite",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-21T20:01:53.276856"
+    },
+    {
+      "english": "Notice your tongue tip right now",
+      "japanese": "舌先を今ここで感じて",
+      "transliteration": "zeshisaki o ima koko de kanjite",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-21T20:01:53.276856"
+    },
+    {
+      "english": "Observe your thoughts like weather",
+      "japanese": "考えを天気みたいに眺めてみよう",
+      "transliteration": "kangae o tenki mitai ni nagamete miyō",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-21T20:01:53.276856"
+    },
+    {
+      "english": "Order your day with tiny kindness",
+      "japanese": "小さなやさしさで一日を整える",
+      "transliteration": "Chiis na yasashisa de ichinichi o totonoeru",
+      "category": "Happiness",
+      "generated_at": "2026-12-21T20:01:53.276856"
+    },
+    {
+      "english": "Make room for play, not pressure",
+      "japanese": "プレッシャーじゃなく遊びの時間を作る",
+      "transliteration": "Pure-sha naku asobi no jikan o tsukuru",
+      "category": "Happiness",
+      "generated_at": "2026-12-21T20:01:53.276856"
+    },
+    {
+      "english": "Smile first, then let it spread",
+      "japanese": "まず笑って, その流れで広げる",
+      "transliteration": "Mazu wara te, sono nagare de hirogeru",
+      "category": "Happiness",
+      "generated_at": "2026-12-21T20:01:53.276856"
+    },
+    {
+      "english": "Say no kindly, protect your peace",
+      "japanese": "やさしく断って、自分の平和を守る",
+      "transliteration": "Yasashiku kotowatte, jibun no heiwa o mamoru",
+      "category": "Happiness",
+      "generated_at": "2026-12-21T20:01:53.276856"
+    },
+    {
+      "english": "Watch the sky, feel your worries fade",
+      "japanese": "空を見て, 心配が薄れていく",
+      "transliteration": "Sora o m i te, shinpai ga usurete iku",
+      "category": "Happiness",
+      "generated_at": "2026-12-21T20:01:53.276856"
+    },
+    {
+      "english": "Choose one deep breath before replying",
+      "japanese": "返事の前に, ひと呼吸ゆっくり",
+      "transliteration": "Henji no mae ni, hito kokyu yukkuri",
+      "category": "Happiness",
+      "generated_at": "2026-12-21T20:01:53.276856"
+    },
+    {
+      "english": "Put your shoes by the door",
+      "japanese": "靴を玄関にそろえて置く",
+      "transliteration": "Kutsu o genkan ni sor o ete oku",
+      "category": "Happiness",
+      "generated_at": "2026-12-21T20:01:53.276856"
+    },
+    {
+      "english": "I can handle the slow moment",
+      "japanese": "この遅さも受け入れられるよ",
+      "transliteration": "kono ososa mo ukeirerareru yo",
+      "category": "Patience",
+      "generated_at": "2026-12-21T20:01:53.276856"
+    },
+    {
+      "english": "I wait, then I keep my kindness",
+      "japanese": "待ってる間も優しさは手放さない",
+      "transliteration": "matteiru aida mo yasashisa wa tebanasanai",
+      "category": "Patience",
+      "generated_at": "2026-12-21T20:01:53.276856"
+    },
+    {
+      "english": "No blame, just steady practice",
+      "japanese": "責めずに、ただコツコツ練習する",
+      "transliteration": "semezuni, tada kotsukotsu renshuu suru",
+      "category": "Patience",
+      "generated_at": "2026-12-21T20:01:53.276856"
+    },
+    {
+      "english": "I trust the process, not the clock",
+      "japanese": "時計じゃなくて、プロセスを信じる",
+      "transliteration": "tokei janakute, purosesu o shinjeru",
+      "category": "Patience",
+      "generated_at": "2026-12-21T20:01:53.276856"
+    },
+    {
+      "english": "I can sit with discomfort",
+      "japanese": "気まずさも、そのまま受け止める",
+      "transliteration": "kimazusa mo, sono mama uketomeru",
+      "category": "Patience",
+      "generated_at": "2026-12-21T20:01:53.276856"
+    },
+    {
+      "english": "I pause, and reset my focus",
+      "japanese": "一回止まって、集中を立て直す",
+      "transliteration": "ikkai tomatte, shuuchuu o tate naosu",
+      "category": "Patience",
+      "generated_at": "2026-12-21T20:01:53.276856"
+    },
+    {
+      "english": "Small steps still build momentum",
+      "japanese": "小さな一歩でも、勢いは作れる",
+      "transliteration": "chiisana ippo demo, ikioi wa tsukureru",
+      "category": "Patience",
+      "generated_at": "2026-12-21T20:01:53.276856"
+    },
+    {
+      "english": "No cap, that was awesome",
+      "japanese": "マジで、めっちゃよかったわ",
+      "transliteration": "MAJI de, meccha yokatta wa",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-21T20:01:53.276856"
+    },
+    {
+      "english": "I’m about to bounce, brb",
+      "japanese": "ちょい抜けるわ、またあとでね",
+      "transliteration": "CHOI nugeru wa, mata ato de ne",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-21T20:01:53.276856"
+    },
+    {
+      "english": "You’re lowkey stressing me out",
+      "japanese": "なんか、地味に焦らされてる感じする",
+      "transliteration": "NANKA, JIMI ni ase ra sa rete ru kANJI suru",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-21T20:01:53.276856"
+    },
+    {
+      "english": "Just wing it, we’ll be fine",
+      "japanese": "まあ適当にやっとけば、大丈夫でしょ",
+      "transliteration": "MAA tekito ni yattoke ba, DAIJOUBU desho",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-21T20:01:53.276856"
+    },
+    {
+      "english": "That’s a whole mood",
+      "japanese": "それ、めっちゃわかる、その感じ",
+      "transliteration": "SORE, meccha wakaru, sono KANJI",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-21T20:01:53.276856"
+    },
+    {
+      "english": "Hold that thought, give me a sec",
+      "japanese": "ちょっと待って、いま確認する",
+      "transliteration": "CHOTTO matte, IMA kakunin suru",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-21T20:01:53.276856"
+    },
+    {
+      "english": "Not gonna lie, I’m tempted",
+      "japanese": "正直、ちょっとやりたいかも",
+      "transliteration": "SHOUJIKI, CHOTTO yari tai kamo",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-21T20:01:53.276856"
+    },
+    {
+      "english": "What s the goal for this?",
+      "japanese": "この計画のゴールは何ですか？",
+      "transliteration": "Kono keikaku no gōru wa nan desu ka?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-21T20:01:53.276856"
+    },
+    {
+      "english": "Let s decide on the next step.",
+      "japanese": "次の一手を決めましょう。",
+      "transliteration": "Tsugi no hitote o kimemashō.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-21T20:01:53.276856"
+    },
+    {
+      "english": "When should we start preparations?",
+      "japanese": "準備はいつから始めますか？",
+      "transliteration": "Junbi wa itsu kara hajimemasu ka?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-21T20:01:53.276856"
+    },
+    {
+      "english": "Let s check what s missing.",
+      "japanese": "何が足りないか確認しましょう。",
+      "transliteration": "Nani ga tarinai ka kakunin shimashō.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-21T20:01:53.276856"
+    },
+    {
+      "english": "What risks are we most worried about?",
+      "japanese": "いちばん心配なリスクは何ですか？",
+      "transliteration": "Ichiban shinpai na risuku wa nan desu ka?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-21T20:01:53.276856"
+    },
+    {
+      "english": "We need a simple plan for day one.",
+      "japanese": "初日はシンプルな段取りが必要です。",
+      "transliteration": "Sho nichi wa shinpuru na dandori ga hitsuyō desu.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-21T20:01:53.276856"
+    },
+    {
+      "english": "How do we keep momentum going?",
+      "japanese": "勢いを保つにはどうしますか？",
+      "transliteration": "Ikioi o tamotsu ni wa dō shimasu ka?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-21T20:01:53.276856"
+    },
+    {
+      "english": "One side of my face droops",
+      "japanese": "顔の片側がゆがんでいます、助けて。",
+      "transliteration": "Kao no kata-gawa ga YUGANDE IMASU, TASUKETE.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-21T20:01:53.276856"
+    },
+    {
+      "english": "My chest pain is crushing",
+      "japanese": "胸がぎゅっと押されるように痛いです。",
+      "transliteration": "Mune ga GYUTTO osareru yō ni ITAI desu.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-21T20:01:53.276856"
+    },
+    {
+      "english": "Call an ambulance, right now",
+      "japanese": "救急車を呼んでください、今すぐです。",
+      "transliteration": "Kyūkyūsha o YONDE KUDASAI, IMASUGU desu.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-21T20:01:53.276856"
+    },
+    {
+      "english": "I swallowed pills by mistake",
+      "japanese": "間違えて薬を飲んでしまいました。",
+      "transliteration": "Machigaete Kusuri o NONDE SHIMAI MASHITA.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-21T20:01:53.276856"
+    },
+    {
+      "english": "I took too much medicine",
+      "japanese": "薬を飲みすぎました、助けてください。",
+      "transliteration": "Kusuri o NOMISUGIMASHITA, TASUKETE KUDASAI.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-21T20:01:53.276856"
+    },
+    {
+      "english": "My breathing hurts, I can't breathe",
+      "japanese": "息を吸うと痛くて、うまく息ができません。",
+      "transliteration": "Iki o SUUTO itakute, umaku IKI ga dekimasen.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-21T20:01:53.276856"
+    },
+    {
+      "english": "Severe back pain, sudden onset",
+      "japanese": "突然、ひどい背中の痛みがします。",
+      "transliteration": "Totsuzen, hidoi senaka no ITAMI ga shimasu.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-21T20:01:53.276856"
     }
   ],
-  "last_updated": "2026-12-20T15:56:14.720549"
+  "last_updated": "2026-12-21T20:01:53.276856"
 }
