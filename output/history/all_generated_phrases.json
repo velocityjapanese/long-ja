@@ -39709,7 +39709,399 @@
       "transliteration": "Totsuzen, hidoi senaka no ITAMI ga shimasu.",
       "category": "Emergency & Health",
       "generated_at": "2026-12-21T20:01:53.276856"
+    },
+    {
+      "english": "I can say my honest opinion.",
+      "japanese": "本音で意見を言っていい。",
+      "transliteration": "Honne de iken o itte ii.",
+      "category": "Confidence",
+      "generated_at": "2026-12-22T17:48:37.528127"
+    },
+    {
+      "english": "I belong at this table, too.",
+      "japanese": "この場に私もいていい。",
+      "transliteration": "Kono ba ni watashi mo ite ii.",
+      "category": "Confidence",
+      "generated_at": "2026-12-22T17:48:37.528127"
+    },
+    {
+      "english": "I’ll own my pace, no rush.",
+      "japanese": "自分のペースで進めばいい。",
+      "transliteration": "Jibun no pēsu de susumeba ii.",
+      "category": "Confidence",
+      "generated_at": "2026-12-22T17:48:37.528127"
+    },
+    {
+      "english": "I can ask, and be direct.",
+      "japanese": "はっきり聞いても大丈夫。",
+      "transliteration": "Hakkiri kiite mo daijōbu.",
+      "category": "Confidence",
+      "generated_at": "2026-12-22T17:48:37.528127"
+    },
+    {
+      "english": "I can start small, then expand.",
+      "japanese": "小さく始めて、ちゃんと広げられる。",
+      "transliteration": "Chīsaku hajimete, chanto hirogerareru.",
+      "category": "Confidence",
+      "generated_at": "2026-12-22T17:48:37.528127"
+    },
+    {
+      "english": "My strengths show when I act.",
+      "japanese": "行動すると強みが出る。",
+      "transliteration": "Kōdō suru to tsuyomi ga deru.",
+      "category": "Confidence",
+      "generated_at": "2026-12-22T17:48:37.528127"
+    },
+    {
+      "english": "I trust myself to figure it out.",
+      "japanese": "どうにかできると信じてる。",
+      "transliteration": "Dōnika dekiru to shinjiteru.",
+      "category": "Confidence",
+      "generated_at": "2026-12-22T17:48:37.528127"
+    },
+    {
+      "english": "Do you have weekend specials?",
+      "japanese": "週末の特売はありますか。",
+      "transliteration": "Shuumatsu no tokubai wa arimasu ka.",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-22T17:48:37.528127"
+    },
+    {
+      "english": "Can I get a cheaper equivalent?",
+      "japanese": "同じくらいのもので、もっと安いのはありますか。",
+      "transliteration": "Onaji kurai no mono de, motto yasui no wa arimasu ka.",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-22T17:48:37.528127"
+    },
+    {
+      "english": "How much is tax included?",
+      "japanese": "税込みの金額はいくらですか。",
+      "transliteration": "Zeikomi no kingaku wa ikura desu ka.",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-22T17:48:37.528127"
+    },
+    {
+      "english": "Is this price including VAT?",
+      "japanese": "消費税は込みの値段ですか。",
+      "transliteration": "Shouhizei wa komi no nedan desu ka.",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-22T17:48:37.528127"
+    },
+    {
+      "english": "Does this item come with a warranty?",
+      "japanese": "これは保証がつきますか。",
+      "transliteration": "Kore wa hoshou ga tsukimasu ka.",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-22T17:48:37.528127"
+    },
+    {
+      "english": "Can I return if it breaks?",
+      "japanese": "壊れたら返品や交換はできますか。",
+      "transliteration": "Koware tara henpin ya kōkan wa dekimasu ka.",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-22T17:48:37.528127"
+    },
+    {
+      "english": "Is there a discount for points signup?",
+      "japanese": "ポイント会員登録で割引になりますか。",
+      "transliteration": "Pointo kaiin tōroku de waribiki ni narimasu ka.",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-22T17:48:37.528127"
+    },
+    {
+      "english": "I soften into the moment.",
+      "japanese": "いまの瞬間に ゆるやかに入る。",
+      "transliteration": "ima no shunkan ni YURUYAKA ni iru",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-22T17:48:37.528127"
+    },
+    {
+      "english": "Quiet is allowed, even today.",
+      "japanese": "今日でも静けさは許される。",
+      "transliteration": "kyou demo SHIZUKESA wa yurusareru",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-22T17:48:37.528127"
+    },
+    {
+      "english": "My thoughts can pass by.",
+      "japanese": "考えはただ通り過ぎる。",
+      "transliteration": "kangae wa tada TOORI SUGIRU",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-22T17:48:37.528127"
+    },
+    {
+      "english": "I let worry lose its grip.",
+      "japanese": "心配が手から離れていく。",
+      "transliteration": "shinpai ga te kara hanarete iku",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-22T17:48:37.528127"
+    },
+    {
+      "english": "I choose ease over urgency.",
+      "japanese": "焦りより ほっとする方へ。",
+      "transliteration": "ase ri yori HOTTOSURU hou e",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-22T17:48:37.528127"
+    },
+    {
+      "english": "I’m here, and that’s enough.",
+      "japanese": "私はここにいて、それで十分。",
+      "transliteration": "watashi wa koko ni ite, SORE de jūbun",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-22T17:48:37.528127"
+    },
+    {
+      "english": "My body knows how to calm.",
+      "japanese": "体は落ち着く方法を知ってる。",
+      "transliteration": "karada wa ochitsuku houhou o shitteru",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-22T17:48:37.528127"
+    },
+    {
+      "english": "Do I need gym shoes?",
+      "japanese": "ジムのシューズは必要ですか？",
+      "transliteration": "Jim-no shūzu wa hitsuyō desu ka?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-22T17:48:37.528127"
+    },
+    {
+      "english": "Are showers available for members?",
+      "japanese": "シャワーは利用できますか？",
+      "transliteration": "Shāwā wa riyō dekimasu ka?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-22T17:48:37.528127"
+    },
+    {
+      "english": "Can I book a personal session?",
+      "japanese": "パーソナルレッスンは予約できますか？",
+      "transliteration": "Pāsonaru ressun wa yoyaku dekimasu ka?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-22T17:48:37.528127"
+    },
+    {
+      "english": "What classes use kettlebells?",
+      "japanese": "ケトルベルを使うクラスはありますか？",
+      "transliteration": "Ketoruberu o tsukau kurasu wa arimasu ka?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-22T17:48:37.528127"
+    },
+    {
+      "english": "How do I start weightlifting safely?",
+      "japanese": "安全に筋トレを始めるにはどうしたらいいですか？",
+      "transliteration": "Anzen ni kintore o hajimeru ni wa dō shitara ii desu ka?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-22T17:48:37.528127"
+    },
+    {
+      "english": "Is the studio crowded at 6 pm?",
+      "japanese": "午後6時はスタジオが混みますか？",
+      "transliteration": "Gozen san-ji wa sutajio ga komimasu ka?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-22T17:48:37.528127"
+    },
+    {
+      "english": "Can I try a mobility workout?",
+      "japanese": "モビリティのレッスンもできますか？",
+      "transliteration": "Mobiritei no resson mo dekimasu ka?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-22T17:48:37.528127"
+    },
+    {
+      "english": "I want it with less sugar.",
+      "japanese": "甘さ控えめでお願いします。",
+      "transliteration": "Amasa hiRAME de oneGAI shimasu.",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-22T17:48:37.528127"
+    },
+    {
+      "english": "Do you have whole wheat bread?",
+      "japanese": "全粒粉のパンはありますか？",
+      "transliteration": "ZENryuUFUN no PAN wa aRIMASU ka?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-22T17:48:37.528127"
+    },
+    {
+      "english": "Can I get it with cinnamon?",
+      "japanese": "シナモンもかけてもらえますか？",
+      "transliteration": "SHI na mon mo kaKEte moraeMASU ka?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-22T17:48:37.528127"
+    },
+    {
+      "english": "Is there vegan butter for pastries?",
+      "japanese": "ヴィーガンバターはありますか？",
+      "transliteration": "VEEgan BAtaa wa aRIMASU ka?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-22T17:48:37.528127"
+    },
+    {
+      "english": "Do you have dairy-free yogurt?",
+      "japanese": "乳なしのヨーグルトはありますか？",
+      "transliteration": "NU shi na no YOOguruto wa aRIMASU ka?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-22T17:48:37.528127"
+    },
+    {
+      "english": "I’ll take the warm roll, please.",
+      "japanese": "温かいロールパンをお願いします。",
+      "transliteration": "ATAta kai ROOru pan o oneGAI shimasu.",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-22T17:48:37.528127"
+    },
+    {
+      "english": "What’s your rye option today?",
+      "japanese": "今日はライ麦パンありますか？",
+      "transliteration": "KYO u wa RAImai pan aRIMASU ka?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-22T17:48:37.528127"
+    },
+    {
+      "english": "Save the weird thought, tonight.",
+      "japanese": "変なひらめきを今夜メモしておこう。",
+      "transliteration": "HEN na hirameki o KONYA MEMO shite okou.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-22T17:48:37.528127"
+    },
+    {
+      "english": "Try a two-minute brainstorm, no judging.",
+      "japanese": "ジャッジなしで二分だけ発想してみよう。",
+      "transliteration": "JAIJI nashi de NI fun dake hassou shite miyou.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-22T17:48:37.528127"
+    },
+    {
+      "english": "Text back, even one sentence.",
+      "japanese": "一文だけでもいいから返事しよう。",
+      "transliteration": "ICHIBUN dake demo ii kara HENJI shiyou.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-22T17:48:37.528127"
+    },
+    {
+      "english": "Change your shoes, change the mood.",
+      "japanese": "靴を変えたら気分も動くよ。",
+      "transliteration": "KUTSU o KAETA ra kibun mo UGOKU yo.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-22T17:48:37.528127"
+    },
+    {
+      "english": "Ask, what if it fails gently?",
+      "japanese": "失敗しても、やさしく終わったらどうする？",
+      "transliteration": "SHIPPai shite mo, YASASHIKU owattara dou suru?",
+      "category": "Inspiration",
+      "generated_at": "2026-12-22T17:48:37.528127"
+    },
+    {
+      "english": "Open a blank doc, just begin.",
+      "japanese": "白紙の画面を開いて、まず書き出そう。",
+      "transliteration": "HAKushiki no GAMEN o hiraite, MAZU kaki dashiyou.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-22T17:48:37.528127"
+    },
+    {
+      "english": "Walk and narrate your thoughts aloud.",
+      "japanese": "歩きながら、考えを声に出してみて。",
+      "transliteration": "ARUKI nagara, kangae o KOE ni dashite mite.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-22T17:48:37.528127"
+    },
+    {
+      "english": "Where is security screening?",
+      "japanese": "セキュリティ検査はどこですか。",
+      "transliteration": "sekiyuritei kensa wa doko desu ka",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-22T17:48:37.528127"
+    },
+    {
+      "english": "Do I need to take shoes off?",
+      "japanese": "靴は脱いだほうがいいですか。",
+      "transliteration": "kutsu wa nuida hou ga ii desu ka",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-22T17:48:37.528127"
+    },
+    {
+      "english": "Where can I buy duty free?",
+      "japanese": "免税店はどこで買えますか。",
+      "transliteration": "menzei ten wa doko de kaemasu ka",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-22T17:48:37.528127"
+    },
+    {
+      "english": "I lost my boarding pass, help.",
+      "japanese": "搭乗券をなくしました、助けてください。",
+      "transliteration": "toushoken o nakushimashita, tasukete kudasai",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-22T17:48:37.528127"
+    },
+    {
+      "english": "Can I print my ticket here?",
+      "japanese": "ここでチケットを印刷できますか。",
+      "transliteration": "koko de chiketto o insatsu dekimasu ka",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-22T17:48:37.528127"
+    },
+    {
+      "english": "How much is the excess baggage fee?",
+      "japanese": "超過手荷物の料金はいくらですか。",
+      "transliteration": "chouka nimotsu no ryokin wa ikura desu ka",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-22T17:48:37.528127"
+    },
+    {
+      "english": "Where is the baggage weighing station?",
+      "japanese": "手荷物の計量所はどこですか。",
+      "transliteration": "te nimotsu no keiryousho wa doko desu ka",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-22T17:48:37.528127"
+    },
+    {
+      "english": "Quick, whose sock is this?",
+      "japanese": "これ、だれの靴下だっけ？",
+      "transliteration": "KORE, da-re no KUtsu shita kke?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-22T17:48:37.528127"
+    },
+    {
+      "english": "I set out tomorrow’s lunch boxes.",
+      "japanese": "明日の弁当を先に用意したよ。",
+      "transliteration": "ASHi no benTOu o saKI ni YO-i shi ta yo",
+      "category": "Family & Home",
+      "generated_at": "2026-12-22T17:48:37.528127"
+    },
+    {
+      "english": "Family meeting, five minutes, go.",
+      "japanese": "家族会議、五分でいいから始めよう。",
+      "transliteration": "KA-zoku kaigi, go-fun de ii ka-ra HA-ji-me you",
+      "category": "Family & Home",
+      "generated_at": "2026-12-22T17:48:37.528127"
+    },
+    {
+      "english": "Who wants to help with dishes?",
+      "japanese": "皿洗い、だれ手伝ってくれる？",
+      "transliteration": "Sara-aRAi, da-re TE-tsu da tte ku re-ru?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-22T17:48:37.528127"
+    },
+    {
+      "english": "Let’s decide tonight’s movie together.",
+      "japanese": "今夜の映画、いっしょに決めよう。",
+      "transliteration": "konYA no Eiga, isSHO ni KI me you",
+      "category": "Family & Home",
+      "generated_at": "2026-12-22T17:48:37.528127"
+    },
+    {
+      "english": "I’m taking the kids to the park.",
+      "japanese": "子どもたちを公園に連れて行くね。",
+      "transliteration": "ko-do-mo ta chi o KOU-en ni tsu-re-te yu ku ne",
+      "category": "Family & Home",
+      "generated_at": "2026-12-22T17:48:37.528127"
+    },
+    {
+      "english": "Could you check the school forms?",
+      "japanese": "学校の書類、確認してもらえる？",
+      "transliteration": "Gak-kou no shoRU-i, ka-kunIN shi te mo-ra-e-ru?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-22T17:48:37.528127"
     }
   ],
-  "last_updated": "2026-12-21T20:01:53.276856"
+  "last_updated": "2026-12-22T17:48:37.528127"
 }
