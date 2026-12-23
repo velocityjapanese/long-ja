@@ -40101,7 +40101,399 @@
       "transliteration": "Gak-kou no shoRU-i, ka-kunIN shi te mo-ra-e-ru?",
       "category": "Family & Home",
       "generated_at": "2026-12-22T17:48:37.528127"
+    },
+    {
+      "english": "No more blame, just peace.",
+      "japanese": "もう責めないで、ただ平和にしよう。",
+      "transliteration": "Moo semenai de, tada heiwa ni shiyoo.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-23T17:41:54.895961"
+    },
+    {
+      "english": "I hear you, and I choose mercy.",
+      "japanese": "あなたの気持ちは分かったよ、でも私は赦しを選ぶ。",
+      "transliteration": "Anata no kimochi wa wakatta yo, demo watashi wa YU…SHi o erabu.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-23T17:41:54.895961"
+    },
+    {
+      "english": "Let’s talk again, gently.",
+      "japanese": "また話そう、やさしくね。",
+      "transliteration": "Mata hanasoo, yasashiku ne.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-23T17:41:54.895961"
+    },
+    {
+      "english": "I forgive you, even with hurt.",
+      "japanese": "傷はあるけど、許すよ。",
+      "transliteration": "Kizu wa aru kedo, YU…s u su yo.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-23T17:41:54.895961"
+    },
+    {
+      "english": "I’m ready to soften my heart.",
+      "japanese": "心をゆるめる準備はできてる。",
+      "transliteration": "Kokoro o yurumeru junbi wa dekiteru.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-23T17:41:54.895961"
+    },
+    {
+      "english": "We’ll rebuild trust, not just words.",
+      "japanese": "言葉だけじゃなく、信頼を積み直そう。",
+      "transliteration": "Kotoba dake janaku, shinrai o tsumi naosoo.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-23T17:41:54.895961"
+    },
+    {
+      "english": "I can let this rest now.",
+      "japanese": "もうこれ以上、引きずらないでいいね。",
+      "transliteration": "Moo kore ijoo, hiki zura naide ii nee.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-23T17:41:54.895961"
+    },
+    {
+      "english": "I write tomorrow’s first step now",
+      "japanese": "あしたの最初の一歩を今書く",
+      "transliteration": "ASHITA no saisho no IPPO o ima kaku",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-23T17:41:54.895961"
+    },
+    {
+      "english": "I pause, then choose the next action",
+      "japanese": "いったん止まって、次の行動を選ぶ",
+      "transliteration": "ITTAN TOMATTE, TSUGI no KODOU o erabu",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-23T17:41:54.895961"
+    },
+    {
+      "english": "I turn worry into a concrete checklist",
+      "japanese": "不安を具体的なチェックリストに変える",
+      "transliteration": "Fuan o GUTAI-tekina CHEKKU RISUTO ni KAERU",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-23T17:41:54.895961"
+    },
+    {
+      "english": "I practice saying no kindly",
+      "japanese": "やさしく断る練習をする",
+      "transliteration": "YASASHIKU KOTOWARU renshuu o suru",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-23T17:41:54.895961"
+    },
+    {
+      "english": "I ask, what would help me feel safe?",
+      "japanese": "自分が安心できるのは何だろうと考える",
+      "transliteration": "JIBUN ga ANSHIN dekiru no wa nan darou to kangaeru",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-23T17:41:54.895961"
+    },
+    {
+      "english": "I face one small mess, right away",
+      "japanese": "小さなごちゃごちゃをすぐ片づける",
+      "transliteration": "CHISAI na GYACHAGACHA o sugu katazukeru",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-23T17:41:54.895961"
+    },
+    {
+      "english": "I keep my promises by lowering the bar",
+      "japanese": "ハードルを下げて約束を守る",
+      "transliteration": "HARDORU o sagete yakusoku o mamoru",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-23T17:41:54.895961"
+    },
+    {
+      "english": "I unwind with tabletop roleplaying",
+      "japanese": "テーブルゲームで役になりきって、心をほどく",
+      "transliteration": "te-buru ge-mu de yaku ni nari kitte, kokoro o hodoku",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-23T17:41:54.895961"
+    },
+    {
+      "english": "I rewatch comfort shows on weekends",
+      "japanese": "週末は、ほっとするドラマを何度も見返す",
+      "transliteration": "shuumatsu wa, hotto suru dorama o nando mo mikaesu",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-23T17:41:54.895961"
+    },
+    {
+      "english": "I practice calligraphy with real ink",
+      "japanese": "本物の墨で、書道をゆっくり楽しむ",
+      "transliteration": "honmono no sumi de, shodou o yukkuri tanoshimu",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-23T17:41:54.895961"
+    },
+    {
+      "english": "I try baking muffins, just because",
+      "japanese": "なんとなくマフィンを焼いて、気分転換する",
+      "transliteration": "nanto naku maphin o yaitte, kibun tenkan suru",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-23T17:41:54.895961"
+    },
+    {
+      "english": "I brew coffee and read the news lightly",
+      "japanese": "コーヒーを淹れて、ニュースは軽く読む",
+      "transliteration": "ko-hi- o irete, nyu-su wa karuku yomu",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-23T17:41:54.895961"
+    },
+    {
+      "english": "I walk to a thrift shop for fun",
+      "japanese": "気分転換に、古着屋までてくてく歩く",
+      "transliteration": "kibun tenkan ni, fuku-ya made tekuteku aruku",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-23T17:41:54.895961"
+    },
+    {
+      "english": "I do stretching, then I feel lighter",
+      "japanese": "ストレッチしてから、体が軽くなる",
+      "transliteration": "sutorecchi shite kara, karada ga karuku naru",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-23T17:41:54.895961"
+    },
+    {
+      "english": "Cheers! Thanks for inviting us",
+      "japanese": "乾杯！招待してくれてありがとう",
+      "transliteration": "KANpai! Shoutai shite kurete arigatou",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-23T17:41:54.895961"
+    },
+    {
+      "english": "Happy birthday, make a big wish",
+      "japanese": "お誕生日おめでとう、大きく願いごとしてね",
+      "transliteration": "Otanjoubi omedetou, ookiku negai goto shite ne",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-23T17:41:54.895961"
+    },
+    {
+      "english": "I brought flowers for the host",
+      "japanese": "ホストに花を持ってきたよ",
+      "transliteration": "Hosuto ni hana o motte kita yo",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-23T17:41:54.895961"
+    },
+    {
+      "english": "What’s the toast theme tonight",
+      "japanese": "今夜の乾杯は何のテーマにする？",
+      "transliteration": "Kon'ya no kanpai wa nani no TEEma ni suru?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-23T17:41:54.895961"
+    },
+    {
+      "english": "Your guests look so happy",
+      "japanese": "みんなすごく楽しそうだね",
+      "transliteration": "Minna sugoku tanoshi sou da ne",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-23T17:41:54.895961"
+    },
+    {
+      "english": "Mind if we take a selfie?",
+      "japanese": "一緒に写真撮ってもいい？",
+      "transliteration": "Issho ni shashin totte mo ii?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-23T17:41:54.895961"
+    },
+    {
+      "english": "Let me grab you another plate",
+      "japanese": "もう一皿取ってきますね",
+      "transliteration": "Mou ichi-zara totte kimasu ne",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-23T17:41:54.895961"
+    },
+    {
+      "english": "Hope is a warm yes, today",
+      "japanese": "希望は、温かいイエスです、今日",
+      "transliteration": "KIBOU wa, atatakai IESU desu, KYOU",
+      "category": "Hope",
+      "generated_at": "2026-12-23T17:41:54.895961"
+    },
+    {
+      "english": "I text hope before I scroll",
+      "japanese": "スクロールする前に、希望で返事する",
+      "transliteration": "SU-KU-RO-RU suru mae ni, KIBOU de HENJI suru",
+      "category": "Hope",
+      "generated_at": "2026-12-23T17:41:54.895961"
+    },
+    {
+      "english": "Hope makes my shoulders drop",
+      "japanese": "希望で、肩の力が抜ける",
+      "transliteration": "KIBOU de, KAta no chikara ga nukeRU",
+      "category": "Hope",
+      "generated_at": "2026-12-23T17:41:54.895961"
+    },
+    {
+      "english": "I choose hope in one small way",
+      "japanese": "希望を、一つの小さな行動で選ぶ",
+      "transliteration": "KIBOU o, HITOTSU no chiisana KOUdOU de ERABU",
+      "category": "Hope",
+      "generated_at": "2026-12-23T17:41:54.895961"
+    },
+    {
+      "english": "Hope nudges me toward better timing",
+      "japanese": "希望が、もっといいタイミングへ押してくれる",
+      "transliteration": "KIBOU ga, motto ii TAIMING e osHi te kureru",
+      "category": "Hope",
+      "generated_at": "2026-12-23T17:41:54.895961"
+    },
+    {
+      "english": "I keep hope on my desk",
+      "japanese": "希望を、机の上に置いておく",
+      "transliteration": "KIBOU o, TSUKUE no ue ni oite oku",
+      "category": "Hope",
+      "generated_at": "2026-12-23T17:41:54.895961"
+    },
+    {
+      "english": "Hope, even when the plan fails",
+      "japanese": "希望は、計画が外れても残る",
+      "transliteration": "KIBOU wa, KEIKAKU ga hazure te mo nokoru",
+      "category": "Hope",
+      "generated_at": "2026-12-23T17:41:54.895961"
+    },
+    {
+      "english": "I stay with it, even annoyed.",
+      "japanese": "イライラしても、続ける。",
+      "transliteration": "iraIRA shite mo, tsuzukeru.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-23T17:41:54.895961"
+    },
+    {
+      "english": "I keep my promises to myself.",
+      "japanese": "自分との約束を守る。",
+      "transliteration": "JIBUN to no yakusoku o mamoru.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-23T17:41:54.895961"
+    },
+    {
+      "english": "I choose effort over excitement today.",
+      "japanese": "今日はワクワクより努力を選ぶ。",
+      "transliteration": "kyoU wa wakuwaku yori doryoku o erabu.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-23T17:41:54.895961"
+    },
+    {
+      "english": "When it drags, I don’t quit.",
+      "japanese": "だるくても、やめない。",
+      "transliteration": "DARU kutemo, yamenai.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-23T17:41:54.895961"
+    },
+    {
+      "english": "I do it messy, then improve.",
+      "japanese": "ぐちゃぐちゃでもやって、あとで良くする。",
+      "transliteration": "GUCHA gu cha demo yatTe, ato de yoku suru.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-23T17:41:54.895961"
+    },
+    {
+      "english": "I wait, then try again right away.",
+      "japanese": "待ってから、すぐまたやり直す。",
+      "transliteration": "maTTE kara, sugu ma ta yarinaosu.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-23T17:41:54.895961"
+    },
+    {
+      "english": "My pace is mine, I persist.",
+      "japanese": "私のペースで、粘る。",
+      "transliteration": "wa ta shi no PEESU de, ne baru.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-23T17:41:54.895961"
+    },
+    {
+      "english": "Could I have chopsticks, please?",
+      "japanese": "箸をお願いします。",
+      "transliteration": "Hashi o onega i shimasu.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-23T17:41:54.895961"
+    },
+    {
+      "english": "Can I get water without ice?",
+      "japanese": "氷なしでお水をください。",
+      "transliteration": "Koori nashi de omizu o kudasai.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-23T17:41:54.895961"
+    },
+    {
+      "english": "Do you have non-alcoholic beer?",
+      "japanese": "ノンアルコールビールはありますか。",
+      "transliteration": "Non aruko-ru biiru wa arimasu ka.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-23T17:41:54.895961"
+    },
+    {
+      "english": "Could I get a side of rice?",
+      "japanese": "ご飯を単品でもらえますか。",
+      "transliteration": "Gohan o tanpin demo moraemasu ka.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-23T17:41:54.895961"
+    },
+    {
+      "english": "Can I add extra cheese?",
+      "japanese": "チーズを追加できますか。",
+      "transliteration": "Chiizu o tsuika dekimasu ka.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-23T17:41:54.895961"
+    },
+    {
+      "english": "Do you offer refills for tea?",
+      "japanese": "お茶のおかわりはできますか。",
+      "transliteration": "O-cha no okawari wa dekimasu ka.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-23T17:41:54.895961"
+    },
+    {
+      "english": "I’ll take the set for one.",
+      "japanese": "一人前のセットをお願いします。",
+      "transliteration": "Hitori-mae no setto o onega i shimasu.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-23T17:41:54.895961"
+    },
+    {
+      "english": "You called, what’s up?",
+      "japanese": "今電話くれたけど、用件は何だった？",
+      "transliteration": "Ima denwa kureta kedo, YOUKEN wa NANN DATTA?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-23T17:41:54.895961"
+    },
+    {
+      "english": "I’ll call you from my car",
+      "japanese": "車からかけ直すね。",
+      "transliteration": "KURUMA kara KAKE NAOSU ne.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-23T17:41:54.895961"
+    },
+    {
+      "english": "Can you text instead of calling?",
+      "japanese": "電話じゃなくて、メッセージでお願いできますか？",
+      "transliteration": "Denwa janakute, MESSEJI de ONEGAI dekimasu ka?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-23T17:41:54.895961"
+    },
+    {
+      "english": "Send me the screenshot if possible",
+      "japanese": "できれば、その画面のスクリーンショットを送って。",
+      "transliteration": "DEKI REBA, sono GAMEN no SUKURIIN SHOTTO o okutte.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-23T17:41:54.895961"
+    },
+    {
+      "english": "I’m stuck in a meeting",
+      "japanese": "会議中で、今すぐは出られません。",
+      "transliteration": "Kaigi chuu de, Ima sugu wa deraremasen.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-23T17:41:54.895961"
+    },
+    {
+      "english": "Where are you, I’m calling",
+      "japanese": "いまどこ？電話してるんだけど。",
+      "transliteration": "Ima doko? Denwa shiteru n da kedo.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-23T17:41:54.895961"
+    },
+    {
+      "english": "I sent it, check your inbox",
+      "japanese": "送ったので、受信箱を見てください。",
+      "transliteration": "Okutta node, JUSHINBAKO o MITE kudasai.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-23T17:41:54.895961"
     }
   ],
-  "last_updated": "2026-12-22T17:48:37.528127"
+  "last_updated": "2026-12-23T17:41:54.895961"
 }
