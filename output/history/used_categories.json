@@ -1475,7 +1475,39 @@
     {
       "category": "Success",
       "date": "2026-12-24"
+    },
+    {
+      "category": "Motivation",
+      "date": "2026-12-25"
+    },
+    {
+      "category": "Purpose",
+      "date": "2026-12-25"
+    },
+    {
+      "category": "Banking & Money",
+      "date": "2026-12-25"
+    },
+    {
+      "category": "Balance",
+      "date": "2026-12-25"
+    },
+    {
+      "category": "Hotel & Accommodation",
+      "date": "2026-12-25"
+    },
+    {
+      "category": "Doctor & Pharmacy",
+      "date": "2026-12-25"
+    },
+    {
+      "category": "Asking for Directions",
+      "date": "2026-12-25"
+    },
+    {
+      "category": "Kindness",
+      "date": "2026-12-25"
     }
   ],
-  "last_updated": "2026-12-24T17:31:41.915056"
+  "last_updated": "2026-12-25T17:28:40.029298"
 }
