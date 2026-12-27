@@ -41669,7 +41669,399 @@
       "transliteration": "Shoshinsha demo, chanto susumeru.",
       "category": "Growth",
       "generated_at": "2026-12-26T16:44:36.556360"
+    },
+    {
+      "english": "Could you fix my calendar invite?",
+      "japanese": "予定の招待を直してもらえますか、",
+      "transliteration": "yotei no shoutai o naoshite moraemasu ka,",
+      "category": "Work & Office",
+      "generated_at": "2026-12-27T17:12:53.367039"
+    },
+    {
+      "english": "I need to book a conference room.",
+      "japanese": "会議室を予約したいです、",
+      "transliteration": "kaigishitsu o yoyaku shitai desu,",
+      "category": "Work & Office",
+      "generated_at": "2026-12-27T17:12:53.367039"
+    },
+    {
+      "english": "Can you confirm our time today?",
+      "japanese": "今日の時間、確認してもらえますか、",
+      "transliteration": "kyou no jikan, kakunin shite moraemasu ka,",
+      "category": "Work & Office",
+      "generated_at": "2026-12-27T17:12:53.367039"
+    },
+    {
+      "english": "I’m bringing a guest to the office.",
+      "japanese": "会社にゲストを連れてきます、",
+      "transliteration": "kaisha ni gesuto o tsurete kimasu,",
+      "category": "Work & Office",
+      "generated_at": "2026-12-27T17:12:53.367039"
+    },
+    {
+      "english": "Where can I charge my phone here?",
+      "japanese": "このへんで携帯を充電できますか、",
+      "transliteration": "kono hen de keitai o juden dekimasu ka,",
+      "category": "Work & Office",
+      "generated_at": "2026-12-27T17:12:53.367039"
+    },
+    {
+      "english": "Please forward this to the team.",
+      "japanese": "これをチームに転送してください、",
+      "transliteration": "kore o chiimu ni tensou shite kudasai,",
+      "category": "Work & Office",
+      "generated_at": "2026-12-27T17:12:53.367039"
+    },
+    {
+      "english": "I have to reschedule that meeting.",
+      "japanese": "その会議、日程を変更したいです、",
+      "transliteration": "sono kaigi, nichijou o henkou shitai desu,",
+      "category": "Work & Office",
+      "generated_at": "2026-12-27T17:12:53.367039"
+    },
+    {
+      "english": "Breathe, then answer honestly.",
+      "japanese": "息をして、正直に答えよう。",
+      "transliteration": "Iki o shite, SHOJIKI ni kotaeyou.",
+      "category": "Courage",
+      "generated_at": "2026-12-27T17:12:53.367039"
+    },
+    {
+      "english": "I can do this, even shaky.",
+      "japanese": "震えていても、やれる。",
+      "transliteration": "FURUete itemo, YARERU.",
+      "category": "Courage",
+      "generated_at": "2026-12-27T17:12:53.367039"
+    },
+    {
+      "english": "Say it kindly, no hiding.",
+      "japanese": "やさしく言って、隠さない。",
+      "transliteration": "YASASHIKU itte, KAKUSANAI.",
+      "category": "Courage",
+      "generated_at": "2026-12-27T17:12:53.367039"
+    },
+    {
+      "english": "Hold steady, ask the real question.",
+      "japanese": "落ち着いて、本当の質問をしよう。",
+      "transliteration": "Ochitsuite, HONTOU no SHITSUMON o shiyou.",
+      "category": "Courage",
+      "generated_at": "2026-12-27T17:12:53.367039"
+    },
+    {
+      "english": "Let your yes be real.",
+      "japanese": "本気のうなずきをしよう。",
+      "transliteration": "HONKI no UNAZUKI o shiyou.",
+      "category": "Courage",
+      "generated_at": "2026-12-27T17:12:53.367039"
+    },
+    {
+      "english": "Face it now, not later.",
+      "japanese": "今向き合って、あとにしない。",
+      "transliteration": "IMA mukia tte, ATO ni shinai.",
+      "category": "Courage",
+      "generated_at": "2026-12-27T17:12:53.367039"
+    },
+    {
+      "english": "Walk toward the awkward moment.",
+      "japanese": "気まずさの方へ歩こう。",
+      "transliteration": "KIMAZUSA no hou e arukou.",
+      "category": "Courage",
+      "generated_at": "2026-12-27T17:12:53.367039"
+    },
+    {
+      "english": "Where is the boarding gate?",
+      "japanese": "乗り場の改札はどこですか。",
+      "transliteration": "NORIba no KAISATSU wa doko desu ka.",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-27T17:12:53.367039"
+    },
+    {
+      "english": "Is this the right train for Saitama?",
+      "japanese": "さいたま行きは、こちらの電車ですか。",
+      "transliteration": "SAITAMA iki wa, kochira no DENSHA desu ka.",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-27T17:12:53.367039"
+    },
+    {
+      "english": "Does this line transfer to the subway?",
+      "japanese": "この路線は地下鉄に乗り換えできますか。",
+      "transliteration": "Kono ROSEN wa CHIKATETSU ni NORIKAEMASU ka.",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-27T17:12:53.367039"
+    },
+    {
+      "english": "What track or platform should I go to?",
+      "japanese": "何番線に行けばいいですか。",
+      "transliteration": "NAN-bansen ni ikereba ii desu ka.",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-27T17:12:53.367039"
+    },
+    {
+      "english": "Can I buy a day pass here?",
+      "japanese": "ここで一日乗車券は買えますか。",
+      "transliteration": "Koko de ICHINICHI JOSHAKEN wa kaemasu ka.",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-27T17:12:53.367039"
+    },
+    {
+      "english": "Do I need to reserve a seat?",
+      "japanese": "自由席と指定席、どっちですか。",
+      "transliteration": "JIYU-SEKI to SHITEI-SEKI, docchi desu ka.",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-27T17:12:53.367039"
+    },
+    {
+      "english": "Is there a rapid service option?",
+      "japanese": "急行に乗れますか。",
+      "transliteration": "KYUKŌ ni noremasu ka.",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-27T17:12:53.367039"
+    },
+    {
+      "english": "I choose patience, even now.",
+      "japanese": "今でも、私は忍耐を選ぶ。",
+      "transliteration": "Ima demo watashi wa nin- tai o erabu.",
+      "category": "Patience",
+      "generated_at": "2026-12-27T17:12:53.367039"
+    },
+    {
+      "english": "Answer slowly, let it settle.",
+      "japanese": "ゆっくり答えて、落ち着かせる。",
+      "transliteration": "Yukkuri kotaete, ochitsuka seru.",
+      "category": "Patience",
+      "generated_at": "2026-12-27T17:12:53.367039"
+    },
+    {
+      "english": "I wait, but I don’t stop.",
+      "japanese": "待っても、やめない。",
+      "transliteration": "Mattemo, yamenai.",
+      "category": "Patience",
+      "generated_at": "2026-12-27T17:12:53.367039"
+    },
+    {
+      "english": "It will click when it’s ready.",
+      "japanese": "準備ができたら、ちゃんと分かる。",
+      "transliteration": "Junbi ga dekita ra, chanto wakaru.",
+      "category": "Patience",
+      "generated_at": "2026-12-27T17:12:53.367039"
+    },
+    {
+      "english": "I stay calm through the awkward time.",
+      "japanese": "気まずい時間も、落ち着いている。",
+      "transliteration": "Kimagurai jikan mo, ochitsuite iru.",
+      "category": "Patience",
+      "generated_at": "2026-12-27T17:12:53.367039"
+    },
+    {
+      "english": "I can tolerate this slow pace.",
+      "japanese": "このゆっくりした流れも、耐えられる。",
+      "transliteration": "Kono yukkuri shita nagare mo, tae rareru.",
+      "category": "Patience",
+      "generated_at": "2026-12-27T17:12:53.367039"
+    },
+    {
+      "english": "I breathe, then wait without fear.",
+      "japanese": "息をしてから、怖がらず待つ。",
+      "transliteration": "Iki o shite kara, kobigara zu matsu.",
+      "category": "Patience",
+      "generated_at": "2026-12-27T17:12:53.367039"
+    },
+    {
+      "english": "Text, then ask how you are",
+      "japanese": "送って、元気？って聞いてみて",
+      "transliteration": "SOU TTE, GEN KI? TTE KIITE MI TE",
+      "category": "Happiness",
+      "generated_at": "2026-12-27T17:12:53.367039"
+    },
+    {
+      "english": "Leave a sticky note for kindness",
+      "japanese": "やさしさの付箋をひとつ残して",
+      "transliteration": "YA SA SHI SA NO FU SEN O HITOTSU NO KO SHI TE",
+      "category": "Happiness",
+      "generated_at": "2026-12-27T17:12:53.367039"
+    },
+    {
+      "english": "Choose one honest thank-you today",
+      "japanese": "正直なありがとうをひとつ選んで",
+      "transliteration": "SHOU JI KI NA A RI GA TOU O HITOTSU E RA N DE",
+      "category": "Happiness",
+      "generated_at": "2026-12-27T17:12:53.367039"
+    },
+    {
+      "english": "Compliment the small thing you notice",
+      "japanese": "気づいた小さなことを褒めて",
+      "transliteration": "KI DU I TA CHI I SA NA KO TO O HO ME TE",
+      "category": "Happiness",
+      "generated_at": "2026-12-27T17:12:53.367039"
+    },
+    {
+      "english": "Walk slower, feel your feet",
+      "japanese": "少しゆっくり歩いて、足を感じて",
+      "transliteration": "SU KO SHI YU KKU RI A RU I TE, A SHI O KA N JI TE",
+      "category": "Happiness",
+      "generated_at": "2026-12-27T17:12:53.367039"
+    },
+    {
+      "english": "Put on music, clean one space",
+      "japanese": "音楽を流して、ひとつだけ片づけて",
+      "transliteration": "ON GA KU O NA GA SHI TE, HI TO TSU DA KE KA TA ZU KE TE",
+      "category": "Happiness",
+      "generated_at": "2026-12-27T17:12:53.367039"
+    },
+    {
+      "english": "Ask one question, listen fully",
+      "japanese": "ひとつ質問して、ちゃんと聞いて",
+      "transliteration": "HI TO TSU SHI TSU MO N SHI TE, CHAN TO KI I TE",
+      "category": "Happiness",
+      "generated_at": "2026-12-27T17:12:53.367039"
+    },
+    {
+      "english": "Your laugh makes everything lighter",
+      "japanese": "あなたの笑い声で、すべて軽くなる",
+      "transliteration": "Anata no waraigoe de, subete karuku naru",
+      "category": "Love",
+      "generated_at": "2026-12-27T17:12:53.367039"
+    },
+    {
+      "english": "I love when you text back",
+      "japanese": "あなたが返事をくれると嬉しい",
+      "transliteration": "Anata ga henji o kureru to ureshii",
+      "category": "Love",
+      "generated_at": "2026-12-27T17:12:53.367039"
+    },
+    {
+      "english": "I want to build with you",
+      "japanese": "一緒に未来を作っていきたい",
+      "transliteration": "Issho ni mirai o tsukutte ikitai",
+      "category": "Love",
+      "generated_at": "2026-12-27T17:12:53.367039"
+    },
+    {
+      "english": "Let’s choose us, even quietly",
+      "japanese": "静かでも、私たちを選び続けたい",
+      "transliteration": "Shizuka demo, watashitachi o erabitsuzuketai",
+      "category": "Love",
+      "generated_at": "2026-12-27T17:12:53.367039"
+    },
+    {
+      "english": "I’m proud to be your partner",
+      "japanese": "あなたのパートナーでいられて誇らしい",
+      "transliteration": "Anata no paatonaa de irarete hokorashii",
+      "category": "Love",
+      "generated_at": "2026-12-27T17:12:53.367039"
+    },
+    {
+      "english": "Hold me, I’ll hold you back",
+      "japanese": "抱きしめて、私もあなたを抱きしめる",
+      "transliteration": "Dakishimete, watashi mo anata o dakishimeru",
+      "category": "Love",
+      "generated_at": "2026-12-27T17:12:53.367039"
+    },
+    {
+      "english": "You make my worries feel smaller",
+      "japanese": "あなたがいると、不安が小さくなる",
+      "transliteration": "Anata ga iru to, fuan ga chiisaku naru",
+      "category": "Love",
+      "generated_at": "2026-12-27T17:12:53.367039"
+    },
+    {
+      "english": "My arm is numb right now",
+      "japanese": "今、腕がしびれています。",
+      "transliteration": "IMA, UDE ga SHIBIRETE IMASU.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-27T17:12:53.367039"
+    },
+    {
+      "english": "I have trouble speaking suddenly",
+      "japanese": "突然、話すのがむずかしいです。",
+      "transliteration": "TOTSUZEN, HANASU no ga MUZUKASHII DESU.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-27T17:12:53.367039"
+    },
+    {
+      "english": "I feel confused and disoriented",
+      "japanese": "混乱していて、何が起きてるか分かりません。",
+      "transliteration": "KONRAN shite ite, NANI ga okiteru ka WAKARIMASEN.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-27T17:12:53.367039"
+    },
+    {
+      "english": "I have chest tightness, please help",
+      "japanese": "胸が苦しくてたまりません、助けてください。",
+      "transliteration": "MUNE ga KUSHIKUTE TAMARIMASEN, TASUKETE KUDASAI.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-27T17:12:53.367039"
+    },
+    {
+      "english": "My asthma is flaring badly",
+      "japanese": "ぜんそくがひどくなっています。",
+      "transliteration": "ZEN SOKU ga HIDOKU NATTE IMASU.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-27T17:12:53.367039"
+    },
+    {
+      "english": "I can not catch my breath",
+      "japanese": "息が吸えません、助けてください。",
+      "transliteration": "IKI ga SUENEMASEN, TASUKETE KUDASAI.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-27T17:12:53.367039"
+    },
+    {
+      "english": "I need my inhaler now",
+      "japanese": "いま吸入薬をください。",
+      "transliteration": "IMA SHYUUNYA KUSURl O KUDASAI.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-27T17:12:53.367039"
+    },
+    {
+      "english": "Feel your shoulders settle, right now.",
+      "japanese": "今、肩をふわっと落とします。",
+      "transliteration": "Ima, kata o fuwatto otoshimasu.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-27T17:12:53.367039"
+    },
+    {
+      "english": "Relax your belly, just for a moment.",
+      "japanese": "お腹の力を抜いてみてください。",
+      "transliteration": "Onaka no chikara o nuite mite kudasai.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-27T17:12:53.367039"
+    },
+    {
+      "english": "Notice your breath at your nose.",
+      "japanese": "鼻先の息づかいを感じましょう。",
+      "transliteration": "Hanazaki no ikizukai o kanji mashou.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-27T17:12:53.367039"
+    },
+    {
+      "english": "Name what you feel, quietly.",
+      "japanese": "感じていることを静かに言葉にします。",
+      "transliteration": "Kanjite iru koto o shizuka ni kotoba ni shimasu.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-27T17:12:53.367039"
+    },
+    {
+      "english": "Let your gaze soften on one object.",
+      "japanese": "ひとつのものを見つめて、目をやわらげます。",
+      "transliteration": "Hitotsu no mono o mitsumete, me o yawaragese masu.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-27T17:12:53.367039"
+    },
+    {
+      "english": "Hear your own breath behind everything.",
+      "japanese": "すべての音の奥にある呼吸に気づきます。",
+      "transliteration": "Subete no oto no oku ni aru kokyū ni kizukimasu.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-27T17:12:53.367039"
+    },
+    {
+      "english": "Feel your hands warm, then rest.",
+      "japanese": "手の温かさを感じて、ゆるめたままにします。",
+      "transliteration": "Te no atsukasa o kanjite, yurumeta mama ni shimasu.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-27T17:12:53.367039"
     }
   ],
-  "last_updated": "2026-12-26T16:44:36.556360"
+  "last_updated": "2026-12-27T17:12:53.367039"
 }
