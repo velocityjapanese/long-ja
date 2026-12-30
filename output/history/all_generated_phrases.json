@@ -42845,7 +42845,399 @@
       "transliteration": "Min'na, ISSHIREZU tsu KE-ki doozo!",
       "category": "Celebrations & Parties",
       "generated_at": "2026-12-29T18:27:16.641179"
+    },
+    {
+      "english": "What comes with the meal?",
+      "japanese": "このセットには何が付きますか。",
+      "transliteration": "Kono setto ni wa nani ga tsukimasu ka.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-30T18:13:02.009113"
+    },
+    {
+      "english": "I need it for one person.",
+      "japanese": "一人前でお願いします。",
+      "transliteration": "Hitori mae de onegaishimasu.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-30T18:13:02.009113"
+    },
+    {
+      "english": "What are the day specials today?",
+      "japanese": "今日のおすすめは何ですか。",
+      "transliteration": "Kyou no osusume wa nan desu ka.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-30T18:13:02.009113"
+    },
+    {
+      "english": "Could I have the menu in English?",
+      "japanese": "英語のメニューはありますか。",
+      "transliteration": "Eigo no menyuu wa arimasu ka.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-30T18:13:02.009113"
+    },
+    {
+      "english": "Is there a kids’ meal available?",
+      "japanese": "子ども向けのメニューはありますか。",
+      "transliteration": "Kodomo muke no menyuu wa arimasu ka.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-30T18:13:02.009113"
+    },
+    {
+      "english": "Can I order half and half?",
+      "japanese": "味を半分ずつにできますか。",
+      "transliteration": "Aji o hanbun zutsu ni dekimasu ka.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-30T18:13:02.009113"
+    },
+    {
+      "english": "Do you offer dish modifications?",
+      "japanese": "調整はできますか。",
+      "transliteration": "Chousei wa dekimasu ka.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-30T18:13:02.009113"
+    },
+    {
+      "english": "I keep my word, daily.",
+      "japanese": "毎日、約束を守り続けます。",
+      "transliteration": "MAI NICHI, YAKUSOKU o MAMORI TSUZUKEMASU.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-30T18:13:02.009113"
+    },
+    {
+      "english": "I don’t quit mid-task, ever.",
+      "japanese": "途中でやめない、いつもやり切る。",
+      "transliteration": "TOCHUU de YAMENAI, ITSUMO YARI KIRU.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-30T18:13:02.009113"
+    },
+    {
+      "english": "I return, even after a slip.",
+      "japanese": "一度つまずいても、また戻ります。",
+      "transliteration": "ICHIDO TSUMAZUITE mo, MATA MODORIMASU.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-30T18:13:02.009113"
+    },
+    {
+      "english": "I stay steady when it’s boring.",
+      "japanese": "退屈でも、ペースを落とさない。",
+      "transliteration": "TAIKUTSU demo, PEESU o OTOSANAI.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-30T18:13:02.009113"
+    },
+    {
+      "english": "I finish, even when nobody notices.",
+      "japanese": "誰にも見られていなくても、終わらせる。",
+      "transliteration": "DARE ni mo MIRARETEINAKUTE mo, OWARASERU.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-30T18:13:02.009113"
+    },
+    {
+      "english": "I choose small progress over comfort.",
+      "japanese": "楽より、小さな前進を選ぶ。",
+      "transliteration": "RAKU yori, CHIISANA ZENSHIN o ERABU.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-30T18:13:02.009113"
+    },
+    {
+      "english": "I keep going, one minute at a time.",
+      "japanese": "一分ずつでも、続けます。",
+      "transliteration": "IPPUN ZUTSU demo, TSUZUKEMASU.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-30T18:13:02.009113"
+    },
+    {
+      "english": "I rinse my mug, then go",
+      "japanese": "マグカップをさっと洗ってから出ます。",
+      "transliteration": "Ma gu kappu o sa ssto a ra tte kara de masu.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-30T18:13:02.009113"
+    },
+    {
+      "english": "I start coffee, breathe, and wait",
+      "japanese": "コーヒーをセットして、深呼吸して待ちます。",
+      "transliteration": "Ko hi i o se tto shite, shi n ko kyu u shite ma chi masu.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-30T18:13:02.009113"
+    },
+    {
+      "english": "I check the lock, quietly",
+      "japanese": "ドアの鍵を確かめてから静かに出ます。",
+      "transliteration": "Do a no ka gi o ta shi ka me te kara shi zu ka ni de masu.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-30T18:13:02.009113"
+    },
+    {
+      "english": "I take the stairs, no rush",
+      "japanese": "エレベーターじゃなくて階段で行きます。",
+      "transliteration": "E re bee ta a janaku te ka i dan de i ki masu.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-30T18:13:02.009113"
+    },
+    {
+      "english": "I reply to one message first",
+      "japanese": "まずはメッセージを一件だけ返します。",
+      "transliteration": "Ma zu wa mes se e ji o i k ken dake ka e shi masu.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-30T18:13:02.009113"
+    },
+    {
+      "english": "I refill my pen before meetings",
+      "japanese": "会議の前にペンの芯を確認します。",
+      "transliteration": "Ka i gi no mae ni pen no shi n o ka ku nin shimasu.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-30T18:13:02.009113"
+    },
+    {
+      "english": "I clear notifications for focus",
+      "japanese": "集中したいので通知を一度オフにします。",
+      "transliteration": "Shu u chu u shi tai node tsu u chi o i chi do o fu ni shi masu.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-30T18:13:02.009113"
+    },
+    {
+      "english": "Pause, then ask, what’s wise here?",
+      "japanese": "立ち止まって、今ここで何が知恵か考える。",
+      "transliteration": "tachi tomatte, ima koko de nani ga CHIE ka kangaeru.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-30T18:13:02.009113"
+    },
+    {
+      "english": "Trade certainty for listening, quietly.",
+      "japanese": "確信より、静かに聞くことを選ぶ。",
+      "transliteration": "kakushin yori, shizuka ni kiku koto o erabu.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-30T18:13:02.009113"
+    },
+    {
+      "english": "Let your past teach, not trap.",
+      "japanese": "過去は学びにして、足かせにしない。",
+      "transliteration": "kako wa manabi ni shite, asikaseni shinai.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-30T18:13:02.009113"
+    },
+    {
+      "english": "Ask, what would I regret later?",
+      "japanese": "あとで後悔しそうな選択はどれ？と自分に聞く。",
+      "transliteration": "ato de kōkai shi sō na sentaku wa dore? to jibun ni kiku.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-30T18:13:02.009113"
+    },
+    {
+      "english": "Use one tiny test before big decisions.",
+      "japanese": "大きな決断の前に、小さく一度試してみる。",
+      "transliteration": "ōkina ketsudan no mae ni, chiisaku ichido tameshite miru.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-30T18:13:02.009113"
+    },
+    {
+      "english": "Turn stubbornness into a question.",
+      "japanese": "頑固さを、そのまま質問に変える。",
+      "transliteration": "ganko sa o, sono mama shitsumon ni kaeru.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-30T18:13:02.009113"
+    },
+    {
+      "english": "If it’s urgent, clarify the timer.",
+      "japanese": "急ぐなら、期限をはっきりさせる。",
+      "transliteration": "iso gu nara, kigen o hakkiri saseru.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-30T18:13:02.009113"
+    },
+    {
+      "english": "Is the forecast changing today?",
+      "japanese": "今日、予報変わってない？",
+      "transliteration": "kyou, yohou kawatte nai?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-30T18:13:02.009113"
+    },
+    {
+      "english": "Feels like spring air, right?",
+      "japanese": "春みたいな空気だね。",
+      "transliteration": "haru mitai na kuuki da ne",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-30T18:13:02.009113"
+    },
+    {
+      "english": "Will it get muggy later?",
+      "japanese": "あとからムシっとしそう？",
+      "transliteration": "ato kara mushitto shi sou?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-30T18:13:02.009113"
+    },
+    {
+      "english": "The wind is gentle today.",
+      "japanese": "今日は風がやさしいね。",
+      "transliteration": "kyou wa kaze ga yasashii ne",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-30T18:13:02.009113"
+    },
+    {
+      "english": "My hands are so dry.",
+      "japanese": "手がカラカラに乾いてる。",
+      "transliteration": "te ga kara kara ni kawaitteru",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-30T18:13:02.009113"
+    },
+    {
+      "english": "Do you smell dust in the air?",
+      "japanese": "空気がちょっとホコリっぽい。",
+      "transliteration": "kuuki ga chotto hokori ppOi",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-30T18:13:02.009113"
+    },
+    {
+      "english": "It s warming up fast, wow.",
+      "japanese": "どんどん暖かくなってるね。",
+      "transliteration": "don don atatakaku natte ru ne",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-30T18:13:02.009113"
+    },
+    {
+      "english": "Want to grab dessert first?",
+      "japanese": "まずデザートいこっか。",
+      "transliteration": "MASU DEZAATO IKOKKA.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-30T18:13:02.009113"
+    },
+    {
+      "english": "I like how you move, honestly.",
+      "japanese": "あなたの動き、なんか好き。",
+      "transliteration": "ANATA NO UGOKI, NANKA SUKI.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-30T18:13:02.009113"
+    },
+    {
+      "english": "No pressure, but I want you.",
+      "japanese": "無理はしないで、でも好きだよ。",
+      "transliteration": "MURI WA SHINAIDE, DEMO SUKI DA YO.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-30T18:13:02.009113"
+    },
+    {
+      "english": "Pick a place, I’ll follow.",
+      "japanese": "行きたいとこ決めて、私はついていく。",
+      "transliteration": "IKITAI TOKO KIMETE, WATASHI WA TSUITEIKU.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-30T18:13:02.009113"
+    },
+    {
+      "english": "Let’s talk like we mean it.",
+      "japanese": "本気で話そう、ちゃんと。",
+      "transliteration": "HONKI DE HANASOU, CHANTO.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-30T18:13:02.009113"
+    },
+    {
+      "english": "I’m curious, what’s your type?",
+      "japanese": "ねえ、あなたの恋の好みってなに？",
+      "transliteration": "NEE, ANATA NO KOI NO KINMI TTE NANII?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-30T18:13:02.009113"
+    },
+    {
+      "english": "Hold on, I’m getting butterflies.",
+      "japanese": "待って、胸がきゅってする。",
+      "transliteration": "MATT E, MUNE GA KYU TTE SURU.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-30T18:13:02.009113"
+    },
+    {
+      "english": "I practice gratitude, then act",
+      "japanese": "感謝してから、行動する",
+      "transliteration": "KANSHA shite kara, KOUDOU suru",
+      "category": "Positive Life",
+      "generated_at": "2026-12-30T18:13:02.009113"
+    },
+    {
+      "english": "I choose progress over perfect",
+      "japanese": "完璧より、前進を選ぶ",
+      "transliteration": "KANPEKI yori, ZENSHIN o erabu",
+      "category": "Positive Life",
+      "generated_at": "2026-12-30T18:13:02.009113"
+    },
+    {
+      "english": "I let my day be simple",
+      "japanese": "今日はシンプルでいい",
+      "transliteration": "KYOU wa SHINPURU de ii",
+      "category": "Positive Life",
+      "generated_at": "2026-12-30T18:13:02.009113"
+    },
+    {
+      "english": "I notice tension, then loosen it",
+      "japanese": "緊張に気づいたら、ゆるめる",
+      "transliteration": "KINCHOU ni kizuita ra, YURUMERU",
+      "category": "Positive Life",
+      "generated_at": "2026-12-30T18:13:02.009113"
+    },
+    {
+      "english": "I make space for my feelings",
+      "japanese": "気持ちの居場所を作る",
+      "transliteration": "KIMOCHI no IBAsho o tsukuru",
+      "category": "Positive Life",
+      "generated_at": "2026-12-30T18:13:02.009113"
+    },
+    {
+      "english": "Small risks, big strength grows",
+      "japanese": "小さな挑戦が、力になる",
+      "transliteration": "CHIISANA CHOUSEN ga, CHIKARA ni naru",
+      "category": "Positive Life",
+      "generated_at": "2026-12-30T18:13:02.009113"
+    },
+    {
+      "english": "I thank myself for trying",
+      "japanese": "挑戦した自分にありがとう",
+      "transliteration": "CHOUSEI shita JIBUN ni ARIGATOU",
+      "category": "Positive Life",
+      "generated_at": "2026-12-30T18:13:02.009113"
+    },
+    {
+      "english": "Keep going, even if it takes longer",
+      "japanese": "時間がかかっても、続けるんだ。",
+      "transliteration": "Jikan ga kakatt mo, tsuzukeru n da.",
+      "category": "Success",
+      "generated_at": "2026-12-30T18:13:02.009113"
+    },
+    {
+      "english": "Make progress on purpose today",
+      "japanese": "今日は意図して前進する。",
+      "transliteration": "Kyou wa ito shite zenshin suru.",
+      "category": "Success",
+      "generated_at": "2026-12-30T18:13:02.009113"
+    },
+    {
+      "english": "Small wins, then ask for feedback",
+      "japanese": "小さな勝ちのあと、フィードバックをもらう。",
+      "transliteration": "Chiisana kachi no ato, fiidobakku o mora u.",
+      "category": "Success",
+      "generated_at": "2026-12-30T18:13:02.009113"
+    },
+    {
+      "english": "Let your calendar protect your goals",
+      "japanese": "カレンダーが目標を守ってくれる。",
+      "transliteration": "Kareendaa ga mokuhyou o mamotte kureru.",
+      "category": "Success",
+      "generated_at": "2026-12-30T18:13:02.009113"
+    },
+    {
+      "english": "Focus on inputs, results follow",
+      "japanese": "成果は後からついてくる、まずはインプット。",
+      "transliteration": "Seika wa ato kara tsuite kuru, mazu wa inputto.",
+      "category": "Success",
+      "generated_at": "2026-12-30T18:13:02.009113"
+    },
+    {
+      "english": "Your standards create your results",
+      "japanese": "基準を上げると、結果も変わる。",
+      "transliteration": "Kijun o ageru to, kekka mo kawaru.",
+      "category": "Success",
+      "generated_at": "2026-12-30T18:13:02.009113"
+    },
+    {
+      "english": "Do the next thing, then repeat",
+      "japanese": "次の一つをやって、また繰り返す。",
+      "transliteration": "Tsugi no hitotsu o yatte, mata kurikaesu.",
+      "category": "Success",
+      "generated_at": "2026-12-30T18:13:02.009113"
     }
   ],
-  "last_updated": "2026-12-29T18:27:16.641179"
+  "last_updated": "2026-12-30T18:13:02.009113"
 }
