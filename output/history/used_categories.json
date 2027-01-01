@@ -1699,7 +1699,39 @@
     {
       "category": "Banking & Money",
       "date": "2026-12-31"
+    },
+    {
+      "category": "Doctor & Pharmacy",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Asking for Directions",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Growth",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Strength",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Agreeing & Disagreeing",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Creativity",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Cultural Traditions",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Friendship",
+      "date": "2027-01-01"
     }
   ],
-  "last_updated": "2026-12-31T18:21:08.724120"
+  "last_updated": "2027-01-01T18:41:10.512993"
 }
